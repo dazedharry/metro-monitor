@@ -1,10 +1,196 @@
 {
- "generated_at": "2026-11-29T01:21:39.603976Z",
+ "generated_at": "2026-11-29T08:53:19.069116Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 662,
+ "count": 673,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/11/29/netflix-viewers-may-soon-start-paying-tv-licence-fee-29826616/",
+   "title": "Netflix viewers may soon have to start paying TV licence fee",
+   "published": "2026-11-29T08:21:46Z",
+   "author": "Ryan Prosser",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "BBC",
+    "Lisa Nandy",
+    "Netflix"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-11-29T08:53:19.069116Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/29/told-police-officer-raped-14-said-exemplary-record-29801730/",
+   "title": "I told the police an officer raped me at 14 – they said he had an ‘exemplary record’",
+   "published": "2026-11-29T08:00:00Z",
+   "author": "Anonymous",
+   "categories": [
+    "Lifestyle",
+    "First Person",
+    "Mental health",
+    "Sarah Everard",
+    "Sexual Violence",
+    "This is Not Right"
+   ],
+   "summary": "I froze in fear, praying every second that my family would come home and stop the torture.",
+   "image": null,
+   "first_seen": "2026-11-29T08:53:19.069116Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/29/jack-lisowski-rejuvenated-grueling-time-off-snooker-table-im-back-29826604/",
+   "title": "Jack Lisowski rejuvenated after grueling time on and off snooker table: ‘I’m back!’",
+   "published": "2026-11-29T07:30:11Z",
+   "author": "Phil Haigh",
+   "categories": [
+    "Snooker",
+    "Sport",
+    "Ronnie O'Sullivan"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-11-29T08:53:19.069116Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/29/dwp-services-still-offline-48-hours-cyber-attack-29826605/",
+   "title": "DWP services are still offline more than 48 hours after cyber attack",
+   "published": "2026-11-29T07:28:01Z",
+   "author": "Ryan Prosser",
+   "categories": [
+    "News",
+    "UK",
+    "Cybercrime",
+    "Department for Work and Pensions"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-11-29T08:53:19.069116Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/29/elizabeth-arden-black-friday-sale-get-40-off-bestselling-skincare-29806904/",
+   "title": "Elizabeth Arden’s Black Friday sale includes up to 40% off and a free full-size eye cream",
+   "published": "2026-11-29T07:00:00Z",
+   "author": "Scott Da Silva-Wells",
+   "categories": [
+    "Beauty",
+    "Lifestyle",
+    "Beauty Products",
+    "Black Friday",
+    "Deals",
+    "Metro newspaper",
+    "Skincare"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-11-29T08:53:19.069116Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/29/christmas-shopping-just-got-easier-thanks-gymsharks-50-off-sale-29803926/",
+   "title": "Gymshark Black Friday sale is live with up to 50% off leggings, hoodies and more",
+   "published": "2026-11-29T07:00:00Z",
+   "author": "Scott Da Silva-Wells",
+   "categories": [
+    "Lifestyle",
+    "Shopping",
+    "Black Friday",
+    "Deals",
+    "Fashion",
+    "Fitness",
+    "High Street"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-11-29T08:53:19.069116Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/29/chickens-poo-among-dead-hen-bodies-free-range-farms-29769660/",
+   "title": "‘Chickens defecate on each other among bodies of dead hens’ at free-range egg farms",
+   "published": "2026-11-29T07:00:00Z",
+   "author": "Josh Milton",
+   "categories": [
+    "News",
+    "UK",
+    "Animal rights",
+    "Animals",
+    "RSPCA"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-11-29T08:53:19.069116Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/29/ronnie-osullivan-opens-f-ing-horrible-snooker-struggles-its-hell-29826599/",
+   "title": "Ronnie O’Sullivan opens up on ‘f***ing horrible’ snooker struggles: ‘It’s been hell’",
+   "published": "2026-11-29T06:30:18Z",
+   "author": "Phil Haigh",
+   "categories": [
+    "Snooker",
+    "Sport",
+    "Ronnie O'Sullivan"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-11-29T08:53:19.069116Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/29/im-a-sex-worker-this-one-thing-means-never-business-29824151/",
+   "title": "I’m a sex worker, this is the one thing I do that means I’ll never be out of business",
+   "published": "2026-11-29T05:00:00Z",
+   "author": "Melissa Todd",
+   "categories": [
+    "Lifestyle",
+    "Sex",
+    "On Call",
+    "Sex work"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-11-29T08:53:19.069116Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/29/weekly-tarot-horoscope-reading-november-30-december-6-2026-29823875/",
+   "title": "Your star sign’s weekly tarot horoscope reading for November 30 to December 6",
+   "published": "2026-11-29T04:00:00Z",
+   "author": "Kerry King",
+   "categories": [
+    "Horoscopes",
+    "Lifestyle",
+    "Aquarius",
+    "Aries",
+    "Astrology",
+    "Cancer (star sign)",
+    "Capricorn",
+    "Gemini",
+    "Leo",
+    "Libra",
+    "Pisces",
+    "Sagittarius",
+    "Scorpio",
+    "Tarot",
+    "Taurus",
+    "Virgo"
+   ],
+   "summary": "Get ready for a new week.",
+   "image": null,
+   "first_seen": "2026-11-29T08:53:19.069116Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/29/worry-gta-6-going-make-90-standard-new-games-readers-feature-29825896/",
+   "title": "I worry GTA 6 is going to make £90 the standard for new games – Reader’s Feature",
+   "published": "2026-11-29T02:00:00Z",
+   "author": "GameCentral",
+   "categories": [
+    "Entertainment",
+    "Gaming",
+    "GTA 6",
+    "PlayStation 6",
+    "Reader's Feature"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-11-29T08:53:19.069116Z"
+  },
   {
    "link": "https://metro.co.uk/2026/11/29/call-duty-goes-going-take-xbox-readers-feature-29825891/",
    "title": "If Call Of Duty goes down it’s going to take all of Xbox with it – Reader’s Feature",
@@ -315,7 +501,7 @@
   },
   {
    "link": "https://metro.co.uk/2026/11/28/girl-16-found-murdered-east-london-man-48-arrested-stansted-29826275/",
-   "title": "Girl, 16, found ‘murdered’ in east London with man, 48, arrested at Stansted",
+   "title": "Mother ‘asked whether her daughter was alive’ moments before she was found dead at home",
    "published": "2026-11-28T14:25:10Z",
    "author": "Sam Corbishley",
    "categories": [
