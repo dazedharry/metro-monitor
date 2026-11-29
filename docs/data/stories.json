@@ -1,10 +1,119 @@
 {
- "generated_at": "2026-11-28T20:12:20.932982Z",
+ "generated_at": "2026-11-29T01:21:39.603976Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 656,
+ "count": 662,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/11/29/call-duty-goes-going-take-xbox-readers-feature-29825891/",
+   "title": "If Call Of Duty goes down it’s going to take all of Xbox with it – Reader’s Feature",
+   "published": "2026-11-29T01:00:00Z",
+   "author": "GameCentral",
+   "categories": [
+    "Entertainment",
+    "Gaming",
+    "Call of Duty",
+    "Microsoft",
+    "Reader's Feature",
+    "Xbox"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-11-29T01:21:39.603976Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/29/daily-horoscope-november-29-2026-predictions-star-sign-29825790/",
+   "title": "Daily horoscope November 29, 2026: Today’s predictions for your star sign",
+   "published": "2026-11-29T00:01:00Z",
+   "author": "Patrick Arundell",
+   "categories": [
+    "Horoscopes",
+    "Lifestyle",
+    "Aquarius",
+    "Aries",
+    "Astrology",
+    "Cancer (star sign)",
+    "Capricorn",
+    "Gemini",
+    "Leo",
+    "Libra",
+    "Pisces",
+    "Sagittarius",
+    "Scorpio",
+    "Taurus",
+    "Virgo"
+   ],
+   "summary": "Check your November 29, 2026 daily horoscope for every star sign, plus how to get personalised zodiac readings in your inbox.",
+   "image": null,
+   "first_seen": "2026-11-29T01:21:39.603976Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/28/joanna-page-says-martin-freeman-reason-appeared-love-actually-29826488/",
+   "title": "Joanna Page reveals Martin Freeman is why she accepted raunchy Love Actually role",
+   "published": "2026-11-28T22:20:00Z",
+   "author": "Joel Harley",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "I'm A Celebrity",
+    "ITV",
+    "ITVX",
+    "Joanna Page",
+    "Martin Freeman"
+   ],
+   "summary": "'He’s just been in The Office, so he can’t be a pervert,' she said of Martin, 'so that was the reason why I took the part.'",
+   "image": null,
+   "first_seen": "2026-11-29T01:21:39.603976Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/28/blessed-eastenders-star-confirms-exit-filming-ends-29826551/",
+   "title": "‘Blessed’ EastEnders star confirms exit as filming ends",
+   "published": "2026-11-28T21:34:43Z",
+   "author": "Duncan Lindsay",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Danny Hatchard",
+    "Kellie Bright",
+    "Lee Carter"
+   ],
+   "summary": "The role proved to be very important to her.",
+   "image": null,
+   "first_seen": "2026-11-29T01:21:39.603976Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/28/james-bond-bosses-eye-david-mitchell-legendary-role-new-film-29826519/",
+   "title": "James Bond bosses eye up David Mitchell for legendary role in new film",
+   "published": "2026-11-28T20:57:18Z",
+   "author": "Joel Harley",
+   "categories": [
+    "Entertainment",
+    "Film",
+    "David Mitchell",
+    "James Bond",
+    "Robert Pattinson"
+   ],
+   "summary": "'Four martinis, Bond? That's insane!'",
+   "image": null,
+   "first_seen": "2026-11-29T01:21:39.603976Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/28/strictly-star-hailed-incredible-recovers-disastrous-wardrobe-malfunction-29826527/",
+   "title": "Strictly star hailed as ‘incredible’ as she recovers from disastrous wardrobe malfunction",
+   "published": "2026-11-28T20:29:57Z",
+   "author": "Joel Harley",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "BBC",
+    "Cach Mercer",
+    "Strictly Come Dancing"
+   ],
+   "summary": "The Stictly professional's dance almost ended in disaster",
+   "image": null,
+   "first_seen": "2026-11-29T01:21:39.603976Z"
+  },
   {
    "link": "https://metro.co.uk/2026/11/28/coronation-street-confirms-takes-idris-not-carla-29817658/",
    "title": "Coronation Street confirms who takes down Idris – and it’s not Carla",
