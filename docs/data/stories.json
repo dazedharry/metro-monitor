@@ -1,10 +1,199 @@
 {
- "generated_at": "2026-11-29T17:56:09.154382Z",
+ "generated_at": "2026-11-30T00:23:14.320818Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 701,
+ "count": 711,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/11/30/daily-horoscope-november-30-2026-predictions-star-sign-29825792/",
+   "title": "Daily horoscope November 30, 2026: Today’s predictions for your star sign",
+   "published": "2026-11-30T00:01:00Z",
+   "author": "Patrick Arundell",
+   "categories": [
+    "Horoscopes",
+    "Lifestyle",
+    "Aquarius",
+    "Aries",
+    "Astrology",
+    "Cancer (star sign)",
+    "Capricorn",
+    "Gemini",
+    "Leo",
+    "Libra",
+    "Pisces",
+    "Sagittarius",
+    "Scorpio",
+    "Taurus",
+    "Virgo"
+   ],
+   "summary": "Read today’s horoscope for November 30, 2026, with star sign forecasts and links to personalised daily readings.",
+   "image": null,
+   "first_seen": "2026-11-30T00:23:14.320818Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/29/ailing-denise-devastated-christmas-setback-eastenders-29807497/",
+   "title": "Ailing Denise devastated by Christmas setback in EastEnders",
+   "published": "2026-11-29T21:00:00Z",
+   "author": "Calli Kitson",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Denise Fox",
+    "Diane Parish"
+   ],
+   "summary": "It's the worst news.",
+   "image": null,
+   "first_seen": "2026-11-30T00:23:14.320818Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/29/man-city-release-statement-demand-full-explanation-arsenal-draw-29827445/",
+   "title": "Manchester City release statement and demand ‘full explanation’ after Arsenal draw",
+   "published": "2026-11-29T20:39:47Z",
+   "author": "James Goldman",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Manchester City FC",
+    "Premier League"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-11-30T00:23:14.320818Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/29/tom-takes-dangerous-risk-yet-three-new-emmerdale-spoiler-videos-29824220/",
+   "title": "Tom takes his most dangerous risk yet in three new Emmerdale spoiler videos",
+   "published": "2026-11-29T20:29:12Z",
+   "author": "Joshua Halm",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Cain Dingle",
+    "Caleb Miligan",
+    "Dominic Brunt",
+    "James Chase",
+    "Mark Charnock",
+    "Marlon Dingle",
+    "Paddy Kirk",
+    "Tom King",
+    "William Ash"
+   ],
+   "summary": "There's trouble all over the village!",
+   "image": null,
+   "first_seen": "2026-11-30T00:23:14.320818Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/29/strictly-come-dancing-viewers-say-was-time-ninth-couple-eliminated-29826962/",
+   "title": "Strictly Come Dancing viewers say it ‘was their time’ as ninth couple eliminated",
+   "published": "2026-11-29T20:00:00Z",
+   "author": "Izzie Price",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Anton Du Beke",
+    "BBC",
+    "Craig Revel Horwood",
+    "Dance",
+    "Dani Dyer",
+    "Graeme Hall",
+    "Motsi Mabuse",
+    "Shirley Ballas",
+    "Strictly Come Dancing"
+   ],
+   "summary": "Graeme Hall and partner Lauren Oakley became the ninth couple to be eliminated in this year’s competition.",
+   "image": null,
+   "first_seen": "2026-11-30T00:23:14.320818Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/29/ross-avoids-getting-caught-vile-marco-revenge-coronation-street-spoilers-reveal-next-29827001/",
+   "title": "Ross avoids getting caught and vile revenge on Marco confirmed as Coronation Street spoilers reveal what’s next",
+   "published": "2026-11-29T19:45:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Gary Windass",
+    "Ian Burfield",
+    "Maria Connor",
+    "Mikey North",
+    "Ross Wilkes",
+    "Samia Longchambon"
+   ],
+   "summary": "What Ross does next is shockingly bad.",
+   "image": null,
+   "first_seen": "2026-11-30T00:23:14.320818Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/29/grahams-act-will-save-many-emmerdale-spoilers-reveal-happens-next-29823776/",
+   "title": "Graham’s unexpected act will save many but not for long as Emmerdale spoilers reveal what happens next",
+   "published": "2026-11-29T19:30:00Z",
+   "author": "Calli Kitson",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Andrew Scarborough",
+    "Caleb Miligan",
+    "Graham Foster",
+    "William Ash"
+   ],
+   "summary": "Secrets never stay hidden in the village.",
+   "image": null,
+   "first_seen": "2026-11-30T00:23:14.320818Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/29/ian-wright-claims-arsenal-star-didnt-seem-himself-man-city-draw-29827431/",
+   "title": "Ian Wright claims Arsenal star ‘didn’t seem himself’ in Man City draw",
+   "published": "2026-11-29T19:23:33Z",
+   "author": "James Goldman",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "David Raya",
+    "Ian Wright",
+    "Premier League"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-11-30T00:23:14.320818Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/29/var-said-deny-man-city-penalty-arsenal-29827401/",
+   "title": "What VAR said to deny Man City penalty against Arsenal",
+   "published": "2026-11-29T19:04:43Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Enzo Maresca",
+    "Manchester City FC",
+    "Mikel Arteta",
+    "Premier League",
+    "Viktor Gyokeres"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-11-30T00:23:14.320818Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/29/micah-richard-slams-disgraceful-viktor-gyokeres-handball-penalty-decision-29827392/",
+   "title": "Micah Richards slams ‘disgraceful’ Viktor Gyokeres handball penalty decision",
+   "published": "2026-11-29T18:45:53Z",
+   "author": "James Goldman",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Manchester City FC",
+    "Viktor Gyokeres"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-11-30T00:23:14.320818Z"
+  },
   {
    "link": "https://metro.co.uk/2026/11/29/premier-league-explain-jurrien-timber-not-given-a-red-card-man-city-29827290/",
    "title": "Premier League explain why Jurrien Timber was not given a red card against Man City",
