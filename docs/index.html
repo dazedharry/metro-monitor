@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<title>Metro Watch Tower</title>
+<title>Metro.co.uk Watch Tower</title>
 <style>
 :root{
   --bg:#F4F1E8; --card:#FBF9F3; --fg:#26241F; --muted:#6F6B60; --line:#E3DDCE; --soft:#EEEADD;
@@ -156,7 +156,7 @@ details p{margin-top:8px;color:var(--muted)}
   <header>
     <div>
       <p class="eyebrow">Daily monitor · public RSS</p>
-      <h1>Metro Watch Tower</h1>
+      <h1>Metro.co.uk Watch Tower</h1>
     </div>
     <div class="status" id="status" role="status">Loading…</div>
   </header>
@@ -172,7 +172,7 @@ details p{margin-top:8px;color:var(--muted)}
     <div class="tiles" id="tiles"></div>
 
     <section class="card" aria-labelledby="h-ribbon">
-      <h2 id="h-ribbon">When Metro publishes</h2>
+      <h2 id="h-ribbon">When Metro.co.uk publishes</h2>
       <p class="sub">Each mark is one story, placed by publication time (UK time, hours 00 to 24) and coloured by category. The orange line marks now. Select a mark to open the story.</p>
       <div class="legend" id="legend"></div>
       <div id="ribbons"></div>
@@ -250,7 +250,7 @@ details p{margin-top:8px;color:var(--muted)}
 
     <section class="card about" id="about" aria-labelledby="h-about">
       <h2 id="h-about">About this data</h2>
-      <p>Everything here comes from Metro’s public RSS feed, which anyone can read. The page stores headline details only: title, link, publication time, byline, category tags and the short summary. It holds no page views, engagement or other private data, and it is not affiliated with Metro.</p>
+      <p>Everything here comes from Metro.co.uk’s public RSS feed, which anyone can read. The page stores headline details only: title, link, publication time, byline, category tags and the short summary. It holds no page views, engagement or other private data, and it is not affiliated with Metro.co.uk.</p>
       <p>The feed lists recent stories, so volumes show what the feed carries. Treat them as a floor and compare day with day, since the same rules apply to every day.</p>
       <dl id="about-facts"></dl>
       <details>
@@ -586,7 +586,7 @@ function applyFilters(){
 
 function renderAbout(C){
   const dl=$("about-facts");clear(dl);
-  const feeds=(DATA.feeds&&DATA.feeds.length?DATA.feeds:["https://metro.co.uk/feed"]);
+  const feeds=(DATA.feeds&&DATA.feeds.length?DATA.feeds:["https://Metro.co.uk/feed"]);
   const fe=h("dd");feeds.forEach((u,i)=>{if(i)fe.append(", ");fe.append(h("a",{href:safeHref(u),target:"_blank",rel:"noopener",text:u.replace(/^https?:\/\//,"")}));});
   [["Source",fe],["Collected","Automatically, about every hour"],["Archive",`${ALL.length} stories since ${dayLabel(C.earliest)}`],["Last update",dateTimeFmt.format(new Date(DATA.generated_at))+" UK time"],["Times","UK time throughout"]]
    .forEach(([k,v])=>{dl.append(h("dt",{text:k}));dl.append(typeof v==="string"?h("dd",{text:v}):v);});
