@@ -3,141 +3,260 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Metro.co.uk Watchtower</title>
+<meta name="color-scheme" content="light dark">
+<title>Metro Watch Tower</title>
 <style>
 :root{
-  --bg:#fff; --fg:#000; --muted:#5c5c5c; --line:#d9d9d9; --soft:#f2f2f2;
-  --news:#1f6feb; --ent:#e5197d; --sport:#1a9b4b; --life:#e8412f; --soaps:#8b5cc7; --tech:#d98a00; --opinion:#0b7285; --shopping:#c2410c; --puzzles:#6d8f00; --money:#b8860b; --property:#5b6b7b; --travel:#0e9fbc; --horoscopes:#9c36b5; --other:#808080;
+  --bg:#F4F1E8; --card:#FBF9F3; --fg:#26241F; --muted:#6F6B60; --line:#E3DDCE; --soft:#EEEADD;
+  --accent:#C0603F; --accent-soft:#F1DDD1; --heat:192,96,63;
+  --cat-news:#4F6F8F; --cat-entertainment:#B5667D; --cat-sport:#5F8B62; --cat-lifestyle:#D1A04E; --cat-soaps:#8169A1;
+  --cat-tech:#3F9092; --cat-opinion:#A65B3E; --cat-shopping:#CF8C66; --cat-puzzles:#95A25A; --cat-money:#8A7B52;
+  --cat-property:#8997A8; --cat-travel:#5F9DBA; --cat-horoscopes:#A881B9; --cat-other:#ADA798;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,Charter,Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
 }
 @media (prefers-color-scheme:dark){
-  :root{--bg:#000; --fg:#fff; --muted:#a8a8a8; --line:#333; --soft:#1a1a1a;
-        --news:#4d94ff; --ent:#ff4fa3; --sport:#35c46b; --life:#ff6a55; --soaps:#b08af0; --tech:#f0a91a; --opinion:#3bc0d8; --shopping:#ff8a4c; --puzzles:#a3d13a; --money:#e6b422; --property:#8fa1b3; --travel:#4cc9e4; --horoscopes:#d27ae8; --other:#9a9a9a;}
+  :root{
+    --bg:#1E1D1B; --card:#282725; --fg:#EFECE3; --muted:#A5A092; --line:#3A3833; --soft:#32302C;
+    --accent:#DE7C5A; --accent-soft:#40312B; --heat:222,124,90;
+    --cat-news:#7C9CBC; --cat-entertainment:#D58AA0; --cat-sport:#88B58B; --cat-lifestyle:#E2B866; --cat-soaps:#A692C4;
+    --cat-tech:#69B8BA; --cat-opinion:#CC8062; --cat-shopping:#E3A785; --cat-puzzles:#B7C47E; --cat-money:#B3A47A;
+    --cat-property:#AAB7C6; --cat-travel:#86BDD6; --cat-horoscopes:#C9A5D6; --cat-other:#8F8A7D;
+  }
 }
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 "Helvetica Neue",Arial,sans-serif}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
 a{color:inherit}
-:focus-visible{outline:3px solid var(--news);outline-offset:2px}
-.wrap{max-width:1120px;margin:0 auto;padding:0 20px 64px}
-header{padding:32px 0 20px;display:flex;flex-wrap:wrap;gap:8px 24px;align-items:baseline;justify-content:space-between;border-bottom:6px solid var(--fg)}
-h1{font:900 clamp(2.4rem,7vw,4.5rem)/.95 "Arial Black","Helvetica Neue",Arial,sans-serif;letter-spacing:-.03em;margin:0}
-.status{color:var(--muted);font-size:.9rem}
-.status.stale{color:var(--life);font-weight:700}
-h2{font:800 1.35rem/1.2 "Helvetica Neue",Arial,sans-serif;margin:0 0 4px}
-.sub{color:var(--muted);font-size:.9rem;margin:0 0 16px}
-section{padding:36px 0 0}
-.nums{display:flex;flex-wrap:wrap;gap:20px 48px;padding:24px 0 0}
-.num b{display:block;font:900 clamp(2rem,5vw,3rem)/1 "Arial Black",Arial,sans-serif;letter-spacing:-.02em}
-.num span{color:var(--muted);font-size:.9rem}
-.legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin:0 0 16px;font-size:.85rem}
-.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px 72px}
+header{padding:44px 0 28px;display:flex;flex-wrap:wrap;gap:14px 28px;align-items:flex-end;justify-content:space-between}
+.eyebrow{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600;margin:0 0 8px}
+h1{font:500 clamp(2.3rem,6vw,3.6rem)/1.02 var(--serif);letter-spacing:-.02em;margin:0}
+.status{display:inline-flex;align-items:center;gap:8px;font-size:.85rem;color:var(--muted);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px}
+.status::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--cat-sport)}
+.status.stale{color:var(--accent)}.status.stale::before{background:var(--accent)}
+h2{font:500 1.35rem/1.2 var(--serif);margin:0 0 4px;letter-spacing:-.01em}
+.sub{color:var(--muted);font-size:.88rem;margin:0 0 18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px 26px;margin-top:18px}
+.grid2{display:grid;grid-template-columns:1fr;gap:18px}
+@media(min-width:900px){.grid2{grid-template-columns:1fr 1fr}.grid2>.card{margin-top:0}.grid2{margin-top:18px}}
+.tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:18px}
+@media(min-width:800px){.tiles{grid-template-columns:repeat(4,1fr)}}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.tile .k{font-size:.78rem;color:var(--muted);letter-spacing:.04em}
+.tile b{display:block;font:500 clamp(1.9rem,4.5vw,2.6rem)/1.1 var(--serif);margin:6px 0 2px;letter-spacing:-.02em}
+.tile .d{font-size:.82rem;color:var(--muted)}
+.notes{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.notes li{padding-left:22px;position:relative;font-size:1.02rem}
+.notes li::before{content:"";position:absolute;left:2px;top:.62em;width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 8px;margin:0 0 16px}
+.chip{display:inline-flex;align-items:center;gap:7px;font-size:.8rem;color:var(--muted);background:var(--soft);border-radius:999px;padding:3px 11px 3px 9px}
+.chip i,.dot{display:inline-block;width:9px;height:9px;border-radius:50%;flex:none}
 
-/* day ribbons */
-.ribbon-row{display:grid;grid-template-columns:72px 1fr 36px;gap:10px;align-items:center;margin-bottom:6px}
-.ribbon-row .d{font-size:.85rem;color:var(--muted)}
-.ribbon-row .n{font-size:.85rem;text-align:right;font-variant-numeric:tabular-nums}
-.ribbon{position:relative;height:28px;background:var(--soft)}
-.ribbon a{position:absolute;top:2px;width:3px;height:24px;opacity:.9}
+/* ribbons */
+.ribbon-row{display:grid;grid-template-columns:68px 1fr 30px;gap:10px;align-items:center;margin-bottom:7px}
+.ribbon-row .d{font-size:.82rem;color:var(--muted)}
+.ribbon-row .n{font-size:.82rem;text-align:right;font-variant-numeric:tabular-nums;color:var(--muted)}
+.ribbon{position:relative;height:26px;background:var(--soft);border-radius:8px;overflow:hidden}
+.ribbon a{position:absolute;top:4px;width:4px;height:18px;border-radius:2px;opacity:.92}
 .ribbon a:hover,.ribbon a:focus-visible{opacity:1;outline:2px solid var(--fg);z-index:2}
-.axis{display:grid;grid-template-columns:72px 1fr 36px;gap:10px;font-size:.75rem;color:var(--muted)}
+.now{position:absolute;top:0;bottom:0;width:2px;background:var(--accent)}
+.axis{display:grid;grid-template-columns:68px 1fr 30px;gap:10px;font-size:.72rem;color:var(--muted)}
 .axis div{position:relative;height:16px}
 .axis span{position:absolute;transform:translateX(-50%)}
 .axis span:first-child{transform:none}.axis span:last-child{transform:translateX(-100%)}
-#caption{min-height:3.2em;margin:12px 0 0;font-size:.95rem}
+#caption{min-height:3.1em;margin:12px 0 0;font-size:.95rem}
 #caption small{color:var(--muted)}
 
-/* daily bars */
-.bars{display:flex;align-items:flex-end;gap:6px;height:200px;border-bottom:1px solid var(--fg)}
-.bar{flex:1;display:flex;flex-direction:column-reverse;min-width:0;position:relative}
-.bar div{width:100%}
-.bar .tot{position:absolute;top:-1.3em;left:0;right:0;text-align:center;font-size:.75rem;color:var(--muted)}
-.barlabels{display:flex;gap:6px;font-size:.72rem;color:var(--muted)}
-.barlabels span{flex:1;text-align:center;overflow:hidden;white-space:nowrap}
+/* daily chart */
+.toggle{display:inline-flex;background:var(--soft);border-radius:999px;padding:3px;margin-bottom:14px}
+.toggle button{font:inherit;font-size:.8rem;border:0;background:transparent;color:var(--muted);padding:4px 13px;border-radius:999px;cursor:pointer}
+.toggle button[aria-pressed=true]{background:var(--card);color:var(--fg);box-shadow:0 1px 2px rgba(0,0,0,.12)}
+.chart{position:relative;height:220px;border-bottom:1px solid var(--line)}
+.bars{position:absolute;inset:0;display:flex;align-items:flex-end;gap:3px}
+.bar{flex:1;height:100%;display:flex;flex-direction:column-reverse;min-width:0;position:relative}
+.bar div{width:100%;border-radius:2px 2px 0 0}
+.bar div+div{margin-bottom:1px}
+.bar .tot{position:absolute;left:-4px;right:-4px;text-align:center;font-size:.68rem;color:var(--muted);padding-bottom:3px}
+.ma{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.ma polyline{fill:none;stroke:var(--fg);stroke-width:2;vector-effect:non-scaling-stroke;stroke-linejoin:round;stroke-linecap:round}
+.xlabels{display:flex;gap:3px;font-size:.7rem;color:var(--muted);margin-top:6px}
+.xlabels span{flex:1;text-align:center;white-space:nowrap;overflow:visible;min-width:0}
+.key{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:.78rem;color:var(--muted);margin-top:10px}
+.key i{display:inline-block;width:18px;height:0;border-top:2px solid var(--fg);vertical-align:middle;margin-right:6px}
 
-table{width:100%;border-collapse:collapse;font-size:.95rem}
-th,td{text-align:left;padding:8px 10px 8px 0;border-bottom:1px solid var(--line);font-weight:400}
-th{font-weight:700;font-size:.85rem;color:var(--muted)}
+/* heatmap */
+.heat{display:grid;grid-template-columns:34px repeat(24,1fr);gap:2px;font-size:.7rem;color:var(--muted)}
+.heat .rl{display:flex;align-items:center}
+.heat .c{aspect-ratio:1;border-radius:3px;background:rgba(var(--heat),var(--a,0));min-width:0}
+.heat .c.empty{background:transparent;border:1px dashed var(--line)}
+.heat .hl{text-align:center;overflow:visible;white-space:nowrap}
+.scale{display:flex;align-items:center;gap:8px;font-size:.75rem;color:var(--muted);margin-top:12px}
+.scale span.g{width:120px;height:8px;border-radius:4px;background:linear-gradient(90deg,rgba(var(--heat),.06),rgba(var(--heat),1))}
+
+/* table */
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--line);font-weight:400;vertical-align:middle}
+tr:last-child td{border-bottom:0}
+th{font-size:.76rem;color:var(--muted);letter-spacing:.04em;font-weight:500}
 td.r,th.r{text-align:right;font-variant-numeric:tabular-nums}
-td i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px}
-.two{display:grid;grid-template-columns:1fr;gap:36px}
-@media(min-width:820px){.two{grid-template-columns:1fr 1fr;gap:48px}}
-.list{list-style:none;padding:0;margin:0}
-.list li{display:grid;grid-template-columns:1fr auto;gap:12px;padding:7px 0;border-bottom:1px solid var(--line);position:relative}
-.list li::before{content:"";position:absolute;left:0;bottom:-1px;height:3px;width:var(--w);background:var(--fg)}
-.list button{all:unset;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
-.list button:focus-visible{outline:3px solid var(--news)}
-.list .c{font-variant-numeric:tabular-nums;color:var(--muted)}
+td .dot{margin-right:9px}
+.share{display:inline-block;width:54px;height:6px;background:var(--soft);border-radius:3px;margin-right:8px;vertical-align:middle;overflow:hidden}
+.share i{display:block;height:100%;border-radius:3px}
+.hide-sm{display:none}@media(min-width:700px){.hide-sm{display:table-cell}}
+svg.spark{display:block}
 
-/* latest */
-.controls{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px}
-input,select{font:inherit;padding:8px 10px;border:1px solid var(--fg);background:var(--bg);color:var(--fg);border-radius:0}
+/* mix */
+.mixrow{display:grid;grid-template-columns:84px 1fr;gap:12px;align-items:center;margin-bottom:8px;font-size:.82rem;color:var(--muted)}
+.mixbar{display:flex;height:26px;border-radius:7px;overflow:hidden;gap:1px}
+.mixbar div{display:flex;align-items:center;justify-content:center;font-size:.68rem;color:#fff;min-width:0;overflow:hidden}
+
+/* lists */
+.list{list-style:none;padding:0;margin:0}
+.list li{display:grid;grid-template-columns:1fr auto;gap:12px;padding:8px 0;border-bottom:1px solid var(--line);position:relative}
+.list li:last-child{border-bottom:0}
+.list li::after{content:"";position:absolute;left:0;bottom:-1px;height:2px;width:var(--w);background:var(--accent);border-radius:2px;opacity:.7}
+.list li:last-child::after{display:none}
+.list button{all:unset;cursor:pointer;text-underline-offset:3px}
+.list button:hover{text-decoration:underline}
+.list button:focus-visible{outline:2px solid var(--accent);border-radius:4px}
+.list .c{font-variant-numeric:tabular-nums;color:var(--muted);font-size:.9rem}
+.mover{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid var(--line)}
+.mover:last-child{border-bottom:0}
+.up{color:var(--cat-sport)}.down{color:var(--accent)}
+.sechead{font-size:.76rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:2px 0 6px}
+.empty{color:var(--muted);font-size:.9rem;background:var(--soft);border-radius:10px;padding:14px 16px}
+
+/* stories */
+.controls{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:8px}
+input,select{font:inherit;font-size:.92rem;padding:9px 12px;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:10px}
 input{flex:1 1 220px}
-.story{display:grid;grid-template-columns:64px 1fr;gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}
-.story time{font-size:.85rem;color:var(--muted);font-variant-numeric:tabular-nums}
-.story h3{font:700 1.05rem/1.3 "Helvetica Neue",Arial,sans-serif;margin:0 0 2px}
-.story p{margin:0;font-size:.85rem;color:var(--muted)}
-.tag{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px}
-#err{padding:40px 0;font-size:1.05rem}
-#err code{background:var(--soft);padding:2px 6px}
-@media(prefers-reduced-motion:no-preference){.bar div{transition:height .3s}}
+.story{display:grid;grid-template-columns:62px 1fr;gap:14px;padding:13px 0;border-bottom:1px solid var(--line)}
+.story:last-child{border-bottom:0}
+.story time{font-size:.82rem;color:var(--muted);font-variant-numeric:tabular-nums;padding-top:2px}
+.story h3{font:500 1.04rem/1.35 var(--serif);margin:0 0 3px}
+.story h3 a{text-decoration:none}.story h3 a:hover{text-decoration:underline}
+.story p{margin:0;font-size:.82rem;color:var(--muted)}
+
+/* about */
+.about p{margin:0 0 10px;font-size:.92rem}
+.about dl{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;font-size:.88rem;margin:14px 0 0}
+.about dt{color:var(--muted)}.about dd{margin:0}
+details{margin-top:12px;font-size:.88rem}
+summary{cursor:pointer;color:var(--accent);font-weight:500}
+details p{margin-top:8px;color:var(--muted)}
+#err{padding:48px 0;font-size:1.05rem}
+#err code{background:var(--soft);padding:2px 6px;border-radius:5px}
+@media(prefers-reduced-motion:no-preference){.bar div,.heat .c{transition:opacity .2s}}
 </style>
 </head>
 <body>
 <div class="wrap">
   <header>
-    <h1>Metro.co.uk Watchtower</h1>
+    <div>
+      <p class="eyebrow">Daily monitor · public RSS</p>
+      <h1>Metro Watch Tower</h1>
+    </div>
     <div class="status" id="status" role="status">Loading…</div>
   </header>
   <div id="err" hidden></div>
   <main id="main" hidden>
-    <div class="nums" id="nums"></div>
 
-    <section aria-labelledby="h-ribbon">
+    <section class="card" aria-labelledby="h-notes">
+      <h2 id="h-notes">Today’s read</h2>
+      <p class="sub">Plain-English notes generated from the archive each time the page loads.</p>
+      <ul class="notes" id="notes"></ul>
+    </section>
+
+    <div class="tiles" id="tiles"></div>
+
+    <section class="card" aria-labelledby="h-ribbon">
       <h2 id="h-ribbon">When Metro publishes</h2>
-      <p class="sub">Each mark is one story, placed by publication time (UK time) and coloured by section. Select a mark to open it.</p>
+      <p class="sub">Each mark is one story, placed by publication time (UK time, hours 00 to 24) and coloured by category. The orange line marks now. Select a mark to open the story.</p>
       <div class="legend" id="legend"></div>
       <div id="ribbons"></div>
       <div class="axis"><div></div><div id="axis"></div><div></div></div>
       <p id="caption" aria-live="polite"><small>Hover or focus a mark to read the headline.</small></p>
     </section>
 
-    <section aria-labelledby="h-daily">
-      <h2 id="h-daily">Stories per day</h2>
-      <p class="sub" id="daily-sub"></p>
-      <div class="bars" id="bars" role="img" aria-label="Stacked bar chart of stories per day by section"></div>
-      <div class="barlabels" id="barlabels"></div>
-    </section>
+    <div class="grid2">
+      <section class="card" aria-labelledby="h-daily">
+        <h2 id="h-daily">Stories per day</h2>
+        <p class="sub" id="daily-sub"></p>
+        <div class="toggle" role="group" aria-label="Date range" id="range">
+          <button type="button" data-r="14" aria-pressed="true">14 days</button>
+          <button type="button" data-r="30" aria-pressed="false">30 days</button>
+          <button type="button" data-r="90" aria-pressed="false">90 days</button>
+        </div>
+        <div class="chart"><div class="bars" id="bars" role="img" aria-label="Stacked bars of stories per day by category with a seven-day average line"></div>
+          <svg class="ma" id="ma" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"></svg></div>
+        <div class="xlabels" id="xlabels"></div>
+        <div class="key"><span><i></i>Seven-day average</span></div>
+      </section>
 
-    <section aria-labelledby="h-sections">
-      <h2 id="h-sections">Sections</h2>
-      <p class="sub">Today so far against the average of the previous seven full days.</p>
+      <section class="card" aria-labelledby="h-heat">
+        <h2 id="h-heat">Weekly rhythm</h2>
+        <p class="sub" id="heat-sub"></p>
+        <div class="heat" id="heat" role="img" aria-label="Heatmap of average stories by weekday and hour"></div>
+        <div class="scale"><span>Quieter</span><span class="g"></span><span>Busier</span></div>
+      </section>
+    </div>
+
+    <section class="card" aria-labelledby="h-sections">
+      <h2 id="h-sections">Categories</h2>
+      <p class="sub">Today so far, the previous seven-day average, share of the last week and the last 14 days at a glance.</p>
       <table>
-        <thead><tr><th>Section</th><th class="r">Today</th><th class="r">Daily avg</th><th class="r">Share of 7 days</th></tr></thead>
+        <thead><tr><th>Category</th><th class="r">Today</th><th class="r">Daily avg</th><th class="r hide-sm">Share of 7 days</th><th class="r hide-sm">Last 14 days</th></tr></thead>
         <tbody id="sections"></tbody>
       </table>
-      <p class="sub" id="unmapped" style="margin-top:12px"></p>
     </section>
 
-    <section class="two">
-      <div aria-labelledby="h-auth">
-        <h2 id="h-auth">Most published bylines</h2>
+    <div class="grid2">
+      <section class="card" aria-labelledby="h-mix">
+        <h2 id="h-mix">Category mix by week</h2>
+        <p class="sub" id="mix-sub"></p>
+        <div id="mix"></div>
+      </section>
+      <section class="card" aria-labelledby="h-move">
+        <h2 id="h-move">Rising and fading terms</h2>
+        <p class="sub" id="move-sub"></p>
+        <div id="movers"></div>
+      </section>
+    </div>
+
+    <div class="grid2">
+      <section class="card">
+        <h2>Most published bylines</h2>
         <p class="sub">Last 7 days. Select a name to filter the story list.</p>
         <ul class="list" id="authors"></ul>
-      </div>
-      <div aria-labelledby="h-terms">
-        <h2 id="h-terms">Recurring headline terms</h2>
-        <p class="sub">Words and pairs appearing in two or more headlines, last 7 days.</p>
+      </section>
+      <section class="card">
+        <h2>Recurring headline terms</h2>
+        <p class="sub">Words and pairs in two or more headlines, last 7 days.</p>
         <ul class="list" id="terms"></ul>
-      </div>
-    </section>
+      </section>
+    </div>
 
-    <section aria-labelledby="h-latest">
+    <section class="card" aria-labelledby="h-latest">
       <h2 id="h-latest">Latest stories</h2>
       <p class="sub" id="latest-sub"></p>
       <div class="controls">
         <input id="q" type="search" placeholder="Search headlines, bylines, summaries" aria-label="Search stories">
-        <select id="sec" aria-label="Filter by section"></select>
+        <select id="sec" aria-label="Filter by category"></select>
       </div>
       <div id="latest"></div>
+    </section>
+
+    <section class="card about" id="about" aria-labelledby="h-about">
+      <h2 id="h-about">About this data</h2>
+      <p>Everything here comes from Metro’s public RSS feed, which anyone can read. The page stores headline details only: title, link, publication time, byline, category tags and the short summary. It holds no page views, engagement or other private data, and it is not affiliated with Metro.</p>
+      <p>The feed lists recent stories, so volumes show what the feed carries. Treat them as a floor and compare day with day, since the same rules apply to every day.</p>
+      <dl id="about-facts"></dl>
+      <details>
+        <summary>How categories are assigned</summary>
+        <p>Named shows (EastEnders, Emmerdale, Coronation Street and similar) go to Soaps, and named sports (snooker, boxing, darts, tennis and similar) go to Sport, whatever the feed tag says. Every other story takes the first feed tag that maps onto the category list: News, Entertainment, Sport, Lifestyle, Soaps, Opinion, Shopping, Puzzles, Money, Property, Travel, Horoscopes, Tech and Gaming, with anything unmatched in Other.</p>
+      </details>
     </section>
   </main>
 </div>
@@ -147,19 +266,21 @@ input{flex:1 1 220px}
 "use strict";
 const TZ="Europe/London";
 const partsFmt=new Intl.DateTimeFormat("en-GB",{timeZone:TZ,year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23"});
-function ukParts(date){
-  const o={};partsFmt.formatToParts(date).forEach(p=>{o[p.type]=p.value});
-  return {day:`${o.year}-${o.month}-${o.day}`,hour:+o.hour,min:+o.minute};
-}
+function ukParts(d){const o={};partsFmt.formatToParts(d).forEach(p=>{o[p.type]=p.value});return {day:`${o.year}-${o.month}-${o.day}`,hour:+o.hour,min:+o.minute};}
 const dayLabelFmt=new Intl.DateTimeFormat("en-GB",{timeZone:TZ,weekday:"short",day:"numeric",month:"short"});
+const shortFmt=new Intl.DateTimeFormat("en-GB",{timeZone:TZ,day:"numeric",month:"short"});
 const timeFmt=new Intl.DateTimeFormat("en-GB",{timeZone:TZ,hour:"2-digit",minute:"2-digit",hourCycle:"h23"});
 const dateTimeFmt=new Intl.DateTimeFormat("en-GB",{timeZone:TZ,weekday:"short",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit",hourCycle:"h23"});
-function dayLabel(dayStr){return dayLabelFmt.format(new Date(dayStr+"T12:00:00Z"));}
-function shiftDay(dayStr,n){const d=new Date(dayStr+"T12:00:00Z");d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10);}
+const noon=d=>new Date(d+"T12:00:00Z");
+const dayLabel=d=>dayLabelFmt.format(noon(d));
+const shortLabel=d=>shortFmt.format(noon(d));
+function shiftDay(d,n){const x=noon(d);x.setUTCDate(x.getUTCDate()+n);return x.toISOString().slice(0,10);}
+function wdayMon0(d){return (noon(d).getUTCDay()+6)%7;}
+const WD=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
 
-const MASTER=["News","Entertainment","Sport","Lifestyle","Soaps","Opinion","Shopping","Puzzles","Money","Property","Travel","Horoscopes","Tech and Gaming","Other"];
-const COLOURS={News:"var(--news)",Entertainment:"var(--ent)",Sport:"var(--sport)",Lifestyle:"var(--life)",Soaps:"var(--soaps)",Opinion:"var(--opinion)",Shopping:"var(--shopping)",Puzzles:"var(--puzzles)",Money:"var(--money)",Property:"var(--property)",Travel:"var(--travel)",Horoscopes:"var(--horoscopes)","Tech and Gaming":"var(--tech)",Other:"var(--other)"};
-function colourOf(section){return COLOURS[section]||"var(--other)";}
+const CAT_VAR={"News":"news","Entertainment":"entertainment","Sport":"sport","Lifestyle":"lifestyle","Soaps":"soaps","Opinion":"opinion","Shopping":"shopping","Puzzles":"puzzles","Money":"money","Property":"property","Travel":"travel","Horoscopes":"horoscopes","Tech and Gaming":"tech","Other":"other"};
+function colourOf(s){return `var(--cat-${CAT_VAR[s]||"other"})`;}
+
 const rx=list=>new RegExp("\\b(?:"+list.join("|")+")\\b","i");
 
 /* Pass 1: named shows and sports override the feed's own tags.
@@ -196,200 +317,304 @@ function sectionOf(s){
   }
   return "Other";
 }
-function safeHref(u){return /^https?:\/\//i.test(u)?u:"#";}
 
+
+function safeHref(u){return /^https?:\/\//i.test(u)?u:"#";}
 function h(tag,attrs,...kids){
   const el=document.createElement(tag);
   for(const k in (attrs||{})){
-    if(k==="class")el.className=attrs[k];
-    else if(k==="text")el.textContent=attrs[k];
-    else if(k==="style")el.setAttribute("style",attrs[k]);
-    else el.setAttribute(k,attrs[k]);
+    if(k==="class")el.className=attrs[k];else if(k==="text")el.textContent=attrs[k];
+    else if(k==="style")el.setAttribute("style",attrs[k]);else el.setAttribute(k,attrs[k]);
   }
   kids.flat().forEach(c=>{if(c!=null)el.append(c.nodeType?c:document.createTextNode(c));});
   return el;
 }
+function svg(tag,attrs){const e=document.createElementNS("http://www.w3.org/2000/svg",tag);for(const k in (attrs||{}))e.setAttribute(k,attrs[k]);return e;}
 const $=id=>document.getElementById(id);
 function clear(el){while(el.firstChild)el.removeChild(el.firstChild);}
+const sum=a=>a.reduce((x,y)=>x+y,0);
 
-const STOP=new Set("the a an and or but of to in on at for with from by as is are was were be been it its this that these those he she they his her their him them you your we our i my me not no after before over under into out up down off new says say said will would could can may just more most than then now how why what when who whom which about back first one two three amid against during while also still all any get gets got has have had having do does did doing been being here there very much many some such only own same so too if their theirs ever even again once until because between through above below further both each other few nor off s t".split(" "));
-function tokens(title){
-  return title.toLowerCase().replace(/[’']s\b/g,"").replace(/[^a-z0-9£$%\s-]/g," ").split(/\s+/).filter(Boolean);
+const STOP=new Set("the a an and or but of to in on at for with from by as is are was were be been it its this that these those he she they his her their him them you your we our i my me not no after before over under into out up down off new says say said will would could can may just more most than then now how why what when who whom which about back first one two three amid against during while also still all any get gets got has have had having do does did doing here there very much many some such only own same so too if ever even again once until because between through above below further both each other few nor".split(" "));
+function tokens(t){return t.toLowerCase().replace(/[’']s\b/g,"").replace(/[^a-z0-9£$%\s-]/g," ").split(/\s+/).filter(Boolean);}
+function termsOf(title){
+  const raw=tokens(title);const set=new Set(raw.filter(t=>!STOP.has(t)&&t.length>2));
+  for(let i=0;i<raw.length-1;i++){const a=raw[i],b=raw[i+1];if(!STOP.has(a)&&!STOP.has(b)&&a.length>2&&b.length>2)set.add(a+" "+b);}
+  return set;
 }
 
-let DATA=null,ALL=[],today="";
+let DATA=null,ALL=[],today="",range=14;
 
 function enrich(raw){
   return raw.map(s=>{
-    const d=new Date(s.published);
-    const p=ukParts(d);
-    return Object.assign({},s,{date:d,day:p.day,hourF:p.hour+p.min/60,section:sectionOf(s)});
+    const d=new Date(s.published),p=ukParts(d);
+    return Object.assign({},s,{date:d,day:p.day,hourF:p.hour+p.min/60,hour:p.hour,section:sectionOf(s)});
   });
 }
 
-function render(){
-  const now=new Date();
-  today=ukParts(now).day;
-  const p=ukParts(now);
-  const nowHourF=p.hour+p.min/60;
-  const gen=new Date(DATA.generated_at);
-  const ageH=(now-gen)/36e5;
-  const st=$("status");
-  st.textContent=`Archive updated ${dateTimeFmt.format(gen)} UK time · ${ALL.length} stories stored`;
+function build(){
+  const now=new Date(),pn=ukParts(now);
+  const C={now,today:pn.day,nowHourF:pn.hour+pn.min/60};
+  today=C.today;
+  C.byDay={};ALL.forEach(s=>{(C.byDay[s.day]=C.byDay[s.day]||[]).push(s);});
+  C.earliest=ALL.length?ALL[ALL.length-1].day:today;
+  C.archiveDays=Math.round((noon(today)-noon(C.earliest))/864e5)+1;
+  C.prev7=[];for(let i=1;i<=7;i++){const d=shiftDay(today,-i);if(d>=C.earliest)C.prev7.push(d);}
+  C.days7=[];for(let i=0;i<7;i++)C.days7.push(shiftDay(today,-i));
+  C.cToday={};C.c7={};
+  (C.byDay[today]||[]).forEach(s=>{C.cToday[s.section]=(C.cToday[s.section]||0)+1;});
+  C.prev7.forEach(d=>(C.byDay[d]||[]).forEach(s=>{C.c7[s.section]=(C.c7[s.section]||0)+1;}));
+  C.cats=[...new Set(ALL.map(s=>s.section))];
+  C.total7=sum(Object.values(C.c7));
+  C.byVol=C.cats.slice().sort((a,b)=>((C.c7[b]||0)+(C.cToday[b]||0))-((C.c7[a]||0)+(C.cToday[a]||0)));
+  return C;
+}
+
+function sameTime(C,day,cat){return (C.byDay[day]||[]).filter(s=>s.hourF<=C.nowHourF&&(!cat||s.section===cat)).length;}
+
+function renderStatus(C){
+  const gen=new Date(DATA.generated_at),ageH=(C.now-gen)/36e5,st=$("status");
+  st.textContent=`Updated ${dateTimeFmt.format(gen)} UK time · ${ALL.length} stories`+(ageH>8?` · no update for ${Math.floor(ageH)} hours`:"");
   st.className="status"+(ageH>8?" stale":"");
-  if(ageH>8)st.textContent+=` · No update for ${Math.floor(ageH)} hours, check the workflow`;
+}
 
-  const byDay={};
-  ALL.forEach(s=>{(byDay[s.day]=byDay[s.day]||[]).push(s);});
-  const earliest=ALL.length?ALL[ALL.length-1].day:today;
-  const prev7=[];for(let i=1;i<=7;i++){const d=shiftDay(today,-i);if(d>=earliest)prev7.push(d);}
+function renderNotes(C){
+  const ul=$("notes");clear(ul);const notes=[];
+  const todayList=C.byDay[today]||[],todayN=todayList.length;
+  if(C.prev7.length>=3){
+    const avgSame=sum(C.prev7.map(d=>sameTime(C,d)))/C.prev7.length;
+    if(avgSame>=1){
+      const pct=Math.round((todayN-avgSame)/avgSame*100);
+      notes.push(Math.abs(pct)<5?`${todayN} stories so far today, in line with the usual pace at this time of day (about ${Math.round(avgSame)}).`
+        :`${todayN} stories so far today, ${Math.abs(pct)}% ${pct>0?"ahead of":"behind"} the usual pace at this time of day (about ${Math.round(avgSame)}).`);
+    }
+  }else notes.push(`${todayN} stories so far today. Pace comparisons begin once the archive holds a few full days.`);
+  if(todayN>=5){const top=Object.entries(C.cToday).sort((a,b)=>b[1]-a[1])[0];notes.push(`${top[0]} leads today with ${top[1]} of ${todayN} stories (${Math.round(top[1]/todayN*100)}%).`);}
+  if(C.prev7.length>=3){
+    let best=null;
+    Object.keys(C.cToday).forEach(c=>{const t=sameTime(C,today,c),avg=sum(C.prev7.map(d=>sameTime(C,d,c)))/C.prev7.length;if(t>=3&&avg>0){const r=t/avg;if(r>=1.5&&(!best||r>best.r))best={c,r,t};}});
+    if(best)notes.push(`${best.c} is running at ${best.r.toFixed(1)}× its usual pace today (${best.t} stories so far).`);
+  }
+  const ac={};todayList.forEach(s=>{if(s.author)ac[s.author]=(ac[s.author]||0)+1;});
+  const ta=Object.entries(ac).sort((a,b)=>b[1]-a[1])[0];
+  if(ta&&ta[1]>=3)notes.push(`${ta[0]} has the most bylines today (${ta[1]}).`);
+  if(C.prev7.length>=3){const hc=Array(24).fill(0);C.prev7.forEach(d=>(C.byDay[d]||[]).forEach(s=>{hc[s.hour]++;}));const pk=hc.indexOf(Math.max(...hc));notes.push(`Output peaks around ${String(pk).padStart(2,"0")}:00 UK time across the last ${C.prev7.length} full days.`);}
+  notes.forEach(n=>ul.append(h("li",{text:n})));
+}
 
-  // section totals
-  const secCountsToday={},secCounts7={};
-  (byDay[today]||[]).forEach(s=>{secCountsToday[s.section]=(secCountsToday[s.section]||0)+1;});
-  prev7.forEach(d=>(byDay[d]||[]).forEach(s=>{secCounts7[s.section]=(secCounts7[s.section]||0)+1;}));
-  const allSections=[...new Set([...Object.keys(secCountsToday),...Object.keys(secCounts7)])];
-  const total7=Object.values(secCounts7).reduce((a,b)=>a+b,0);
+function renderTiles(C){
+  const t=$("tiles");clear(t);
+  const todayList=C.byDay[today]||[],todayN=todayList.length;
+  const avg=C.prev7.length?sum(C.prev7.map(d=>(C.byDay[d]||[]).length))/C.prev7.length:null;
+  let sub="builds with more data";
+  if(C.prev7.length>=3){const a=sum(C.prev7.map(d=>sameTime(C,d)))/C.prev7.length;if(a>=1){const p=Math.round((todayN-a)/a*100);sub=(p>=0?"+":"−")+Math.abs(p)+"% against usual pace";}}
+  const hc=Array(24).fill(0);C.prev7.forEach(d=>(C.byDay[d]||[]).forEach(s=>{hc[s.hour]++;}));
+  const pk=hc.indexOf(Math.max(...hc));
+  const ac={};todayList.forEach(s=>{if(s.author)ac[s.author]=(ac[s.author]||0)+1;});
+  const ta=Object.entries(ac).sort((a,b)=>b[1]-a[1])[0];
+  [["Stories today",String(todayN),sub],
+   ["Daily average",avg==null?"–":avg.toFixed(0),`last ${C.prev7.length||0} full days`],
+   ["Busiest hour",C.prev7.length?String(pk).padStart(2,"0")+":00":"–","UK time, typical day"],
+   ["Bylines today",String(Object.keys(ac).length),ta?`most: ${ta[0]} (${ta[1]})`:"no bylines yet"]]
+  .forEach(([k,v,d])=>t.append(h("div",{class:"tile"},h("div",{class:"k",text:k}),h("b",{text:v}),h("div",{class:"d",text:d}))));
+}
 
-  // headline numbers
-  const todayN=(byDay[today]||[]).length;
-  const avg=prev7.length?prev7.reduce((a,d)=>a+(byDay[d]||[]).length,0)/prev7.length:null;
-  const hourCounts=Array(24).fill(0);
-  prev7.forEach(d=>(byDay[d]||[]).forEach(s=>{hourCounts[Math.floor(s.hourF)]++;}));
-  const peak=hourCounts.indexOf(Math.max(...hourCounts));
-  const authorsToday=new Set((byDay[today]||[]).map(s=>s.author).filter(Boolean)).size;
-  const nums=$("nums");clear(nums);
-  [[todayN,"stories today so far"],[avg==null?"–":avg.toFixed(0),`average per day, last ${prev7.length||0} full days`],
-   [total7?`${String(peak).padStart(2,"0")}:00`:"–","busiest hour of the day"],[authorsToday,"bylines active today"]]
-   .forEach(([n,l])=>nums.append(h("div",{class:"num"},h("b",{text:String(n)}),h("span",{text:l}))));
-
-  // legend
+function renderRibbons(C){
   const legend=$("legend");clear(legend);
-  const sectionsByVol=allSections.slice().sort((a,b)=>((secCounts7[b]||0)+(secCountsToday[b]||0))-((secCounts7[a]||0)+(secCountsToday[a]||0)));
-  sectionsByVol.slice(0,10).forEach(sn=>legend.append(h("span",{},h("i",{style:`background:${colourOf(sn)}`}),sn)));
-
-  // ribbons: today + previous 6 days
-  const ribbons=$("ribbons");clear(ribbons);
-  const days=[];for(let i=0;i<7;i++)days.push(shiftDay(today,-i));
-  days.forEach((d,i)=>{
-    const list=byDay[d]||[];
-    const track=h("div",{class:"ribbon"});
+  C.byVol.forEach(c=>legend.append(h("span",{class:"chip"},h("i",{style:`background:${colourOf(c)}`}),c)));
+  const box=$("ribbons");clear(box);
+  C.days7.forEach((d,i)=>{
+    const list=C.byDay[d]||[],track=h("div",{class:"ribbon"});
     list.forEach(s=>{
-      const a=h("a",{href:safeHref(s.link),target:"_blank",rel:"noopener",style:`left:${(s.hourF/24*100).toFixed(3)}%;background:${colourOf(s.section)}`,"aria-label":`${timeFmt.format(s.date)} ${s.section}: ${s.title}`});
+      const a=h("a",{href:safeHref(s.link),target:"_blank",rel:"noopener",style:`left:calc(${(s.hourF/24*100).toFixed(3)}% - 2px);background:${colourOf(s.section)}`,"aria-label":`${timeFmt.format(s.date)} ${s.section}: ${s.title}`});
       const show=()=>{const cap=$("caption");clear(cap);cap.append(h("strong",{text:s.title}),h("br"),h("small",{text:`${timeFmt.format(s.date)} · ${s.section}${s.author?" · "+s.author:""}`}));};
-      a.addEventListener("mouseenter",show);a.addEventListener("focus",show);
-      track.append(a);
+      a.addEventListener("mouseenter",show);a.addEventListener("focus",show);track.append(a);
     });
-    if(i===0){const nowMark=h("div",{style:`position:absolute;left:${(nowHourF/24*100).toFixed(2)}%;top:0;bottom:0;width:2px;background:var(--fg)`,"aria-hidden":"true"});track.append(nowMark);}
-    ribbons.append(h("div",{class:"ribbon-row"},h("div",{class:"d",text:i===0?"Today":dayLabel(d)}),track,h("div",{class:"n",text:String(list.length)})));
+    if(i===0)track.append(h("div",{class:"now",style:`left:${(C.nowHourF/24*100).toFixed(2)}%`,"aria-hidden":"true"}));
+    box.append(h("div",{class:"ribbon-row"},h("div",{class:"d",text:i===0?"Today":dayLabel(d)}),track,h("div",{class:"n",text:String(list.length)})));
   });
   const axis=$("axis");clear(axis);
-  [0,6,12,18,24].forEach(hr=>axis.append(h("span",{style:`left:${hr/24*100}%`,text:String(hr).padStart(2,"0")+":00"})));
+  [0,6,12,18,24].forEach(hr=>axis.append(h("span",{style:`left:${hr/24*100}%`,text:String(hr).padStart(2,"0")})));
+}
 
-  // daily bars: last 14 days
-  const n=14;const dayList=[];for(let i=n-1;i>=0;i--)dayList.push(shiftDay(today,-i));
-  const max=Math.max(1,...dayList.map(d=>(byDay[d]||[]).length));
-  const bars=$("bars");clear(bars);const bl=$("barlabels");clear(bl);
-  dayList.forEach(d=>{
-    const list=byDay[d]||[];
-    const col=h("div",{class:"bar",title:`${dayLabel(d)}: ${list.length} stories`});
-    const counts={};list.forEach(s=>{counts[s.section]=(counts[s.section]||0)+1;});
-    sectionsByVol.forEach(sn=>{if(counts[sn])col.append(h("div",{style:`height:${(counts[sn]/max*180).toFixed(1)}px;background:${colourOf(sn)}`,title:`${sn}: ${counts[sn]}`}));});
-    col.append(h("span",{class:"tot",text:list.length?String(list.length):""}));
+function renderDaily(C){
+  const n=range,list=[];for(let i=n-1;i>=0;i--)list.push(shiftDay(today,-i));
+  const counts=list.map(d=>(C.byDay[d]||[]).length);
+  const maOf=d=>{if(d>=today)return null;const ds=[];for(let i=0;i<7;i++)ds.push(shiftDay(d,-i));if(ds[6]<shiftDay(C.earliest,1))return null;return sum(ds.map(x=>(C.byDay[x]||[]).length))/7;};
+  const ma=list.map(maOf);
+  const max=Math.max(1,...counts,...ma.filter(v=>v!=null))*1.1;
+  const bars=$("bars");clear(bars);
+  list.forEach((d,i)=>{
+    const l=C.byDay[d]||[],col=h("div",{class:"bar",title:`${dayLabel(d)}: ${l.length} stories`});
+    const cc={};l.forEach(s=>{cc[s.section]=(cc[s.section]||0)+1;});
+    C.byVol.forEach(c=>{if(cc[c])col.append(h("div",{style:`height:${(cc[c]/max*100).toFixed(2)}%;background:${colourOf(c)}`,title:`${c}: ${cc[c]}`}));});
+    if(n<=14&&l.length)col.append(h("span",{class:"tot",style:`bottom:${(l.length/max*100).toFixed(2)}%`,text:String(l.length)}));
     bars.append(col);
-    bl.append(h("span",{text:d===today?"Today":dayLabel(d).split(" ")[0]+" "+d.slice(8)}));
   });
-  $("daily-sub").textContent=`Last 14 days. The archive starts ${dayLabel(earliest)}, so earlier days stay blank. Today is incomplete.`;
+  const line=$("ma");clear(line);
+  const pts=ma.map((v,i)=>v==null?null:`${((i+.5)/n*100).toFixed(2)},${(100-v/max*100).toFixed(2)}`).filter(Boolean);
+  if(pts.length>=2)line.append(svg("polyline",{points:pts.join(" ")}));
+  const xl=$("xlabels");clear(xl);const step=n<=14?1:(n<=30?5:15);
+  list.forEach((d,i)=>{const show=(n-1-i)%step===0;xl.append(h("span",{text:show?String(+d.slice(8)):""}));});
+  $("daily-sub").textContent=`${shortLabel(list[0])} to ${shortLabel(today)}, by category. The line is the seven-day average of full days. The archive began ${shortLabel(C.earliest)}, and that first day and today are partial.`;
+  document.querySelectorAll("#range button").forEach(b=>b.setAttribute("aria-pressed",String(+b.dataset.r===range)));
+}
 
-  // sections table
+function renderHeat(C){
+  const grid=$("heat");clear(grid);
+  const comp=[];for(let d=shiftDay(C.earliest,1);d<today;d=shiftDay(d,1))comp.push(d);
+  if(comp.length<3){
+    $("heat-sub").textContent="Average stories per hour by weekday.";
+    grid.className="";grid.append(h("div",{class:"empty",text:`This builds as the archive grows. ${comp.length} full day${comp.length===1?"":"s"} so far, and three are needed.`}));
+    return;
+  }
+  grid.className="heat";
+  const occ=Array(7).fill(0),cnt=Array.from({length:7},()=>Array(24).fill(0));
+  comp.forEach(d=>{const w=wdayMon0(d);occ[w]++;(C.byDay[d]||[]).forEach(s=>{cnt[w][s.hour]++;});});
+  let max=0;const val=cnt.map((r,w)=>r.map(c=>{const v=occ[w]?c/occ[w]:null;if(v!=null&&v>max)max=v;return v;}));
+  grid.append(h("div"));
+  for(let hr=0;hr<24;hr++)grid.append(h("div",{class:"hl",text:hr%6===0?String(hr).padStart(2,"0"):""}));
+  WD.forEach((name,w)=>{
+    grid.append(h("div",{class:"rl",text:name}));
+    for(let hr=0;hr<24;hr++){
+      const v=val[w][hr];
+      const cell=h("div",{class:"c"+(v==null?" empty":""),title:v==null?`${name} ${hr}:00, no full day yet`:`${name} ${String(hr).padStart(2,"0")}:00, average ${v.toFixed(1)} stories`});
+      if(v!=null)cell.setAttribute("style",`--a:${max?(0.05+0.95*v/max).toFixed(2):0}`);
+      grid.append(cell);
+    }
+  });
+  $("heat-sub").textContent=`Average stories per hour by weekday, UK time, across ${comp.length} full days.`+(comp.length<28?" An early reading that firms up as weeks accumulate.":"");
+}
+
+function spark(C,cat){
+  const days=[];for(let i=13;i>=0;i--)days.push(shiftDay(today,-i));
+  const v=days.map(d=>(C.byDay[d]||[]).filter(s=>s.section===cat).length),m=Math.max(1,...v);
+  const el=svg("svg",{class:"spark",width:"84",height:"22",viewBox:"0 0 84 22","aria-hidden":"true"});
+  v.forEach((x,i)=>{const hh=Math.max(x?2:0,x/m*20);el.append(svg("rect",{x:i*6,y:22-hh,width:4,height:hh,rx:1,fill:colourOf(cat),opacity:i===13?.5:1}));});
+  return el;
+}
+
+function renderCategories(C){
   const tb=$("sections");clear(tb);
-  sectionsByVol.forEach(sn=>{
-    const a7=prev7.length?(secCounts7[sn]||0)/prev7.length:0;
-    tb.append(h("tr",{},h("td",{},h("i",{style:`background:${colourOf(sn)}`}),sn),h("td",{class:"r",text:String(secCountsToday[sn]||0)}),h("td",{class:"r",text:a7.toFixed(1)}),h("td",{class:"r",text:total7?Math.round((secCounts7[sn]||0)/total7*100)+"%":"–"})));
+  C.byVol.forEach(c=>{
+    const a7=C.prev7.length?(C.c7[c]||0)/C.prev7.length:0,share=C.total7?(C.c7[c]||0)/C.total7*100:0;
+    tb.append(h("tr",{},
+      h("td",{},h("span",{class:"dot",style:`background:${colourOf(c)}`}),c),
+      h("td",{class:"r",text:String(C.cToday[c]||0)}),
+      h("td",{class:"r",text:a7.toFixed(1)}),
+      h("td",{class:"r hide-sm"},h("span",{class:"share"},h("i",{style:`width:${share.toFixed(0)}%;background:${colourOf(c)}`})),Math.round(share)+"%"),
+      h("td",{class:"r hide-sm"},spark(C,c))));
   });
+}
 
-  // tags behind stories that landed in Other, to spot gaps in the mapping
-  const oc={};ALL.filter(x=>x.section==="Other").forEach(x=>{const t=(x.categories&&x.categories[0])||"(no tag)";oc[t]=(oc[t]||0)+1;});
-  const ot=Object.entries(oc).sort((a,b)=>b[1]-a[1]).slice(0,8);
-  $("unmapped").textContent=ot.length?"Most common tags in Other: "+ot.map(([t,c])=>t+" ("+c+")").join(", ")+".":"Every story is mapped to a section.";
-
-  // last-7-day pool (today + previous 6)
-  const pool=days.flatMap(d=>byDay[d]||[]);
-  // authors
-  const ac={};pool.forEach(s=>{if(s.author)ac[s.author]=(ac[s.author]||0)+1;});
-  const topA=Object.entries(ac).sort((a,b)=>b[1]-a[1]).slice(0,10);
-  fillList($("authors"),topA,v=>{$("q").value=v;applyFilters();$("h-latest").scrollIntoView({behavior:"smooth"});});
-  // terms
-  const tc={};
-  pool.forEach(s=>{
-    const toks=tokens(s.title).filter(t=>!STOP.has(t)&&t.length>2);
-    const seen=new Set(toks);
-    const raw=tokens(s.title);
-    for(let i=0;i<raw.length-1;i++){const a=raw[i],b=raw[i+1];if(!STOP.has(a)&&!STOP.has(b)&&a.length>2&&b.length>2)seen.add(a+" "+b);}
-    seen.forEach(t=>{tc[t]=(tc[t]||0)+1;});
+function mondayOf(d){return shiftDay(d,-wdayMon0(d));}
+function renderMix(C){
+  const box=$("mix");clear(box);
+  const weeks={};ALL.forEach(s=>{const k=mondayOf(s.day);(weeks[k]=weeks[k]||{}) [s.section]=((weeks[k]||{})[s.section]||0)+1;});
+  const keys=Object.keys(weeks).sort().reverse().slice(0,8);
+  if(Object.keys(weeks).length<2){
+    $("mix-sub").textContent="Each bar shows how a week’s stories split across categories.";
+    box.append(h("div",{class:"empty",text:`This builds as the archive grows. It needs two weeks, and the archive holds ${C.archiveDays} day${C.archiveDays===1?"":"s"} so far.`}));return;
+  }
+  $("mix-sub").textContent="Each bar shows how a week’s stories split across categories, newest week first. Hover a segment for the exact share.";
+  keys.forEach(k=>{
+    const w=weeks[k],tot=sum(Object.values(w));
+    const start=k<C.earliest?C.earliest:k,end=shiftDay(k,6)>today?today:shiftDay(k,6);
+    const cov=Math.round((noon(end)-noon(start))/864e5)+1,part=cov<7;
+    const bar=h("div",{class:"mixbar"});
+    C.byVol.forEach(c=>{if(w[c])bar.append(h("div",{style:`flex:${w[c]} 1 0;background:${colourOf(c)}`,title:`${c}: ${w[c]} of ${tot} (${Math.round(w[c]/tot*100)}%)`}));});
+    box.append(h("div",{class:"mixrow"},h("div",{text:"w/c "+shortLabel(k)+(part?" (part)":"")}),bar));
   });
-  let terms=Object.entries(tc).filter(([,c])=>c>=2).sort((a,b)=>b[1]-a[1]||b[0].length-a[0].length);
-  // drop single words that only appear inside a pair with the same count
-  const pairs=terms.filter(([t])=>t.includes(" "));
-  terms=terms.filter(([t,c])=>t.includes(" ")||!pairs.some(([p,pc])=>p.split(" ").includes(t)&&pc===c)).slice(0,12);
-  fillList($("terms"),terms,v=>{$("q").value=v;applyFilters();$("h-latest").scrollIntoView({behavior:"smooth"});});
+}
 
-  // section filter
-  const sel=$("sec");const keep=sel.value;clear(sel);
-  sel.append(h("option",{value:"",text:"All sections"}));
-  sectionsByVol.forEach(sn=>sel.append(h("option",{value:sn,text:sn})));
-  sel.value=keep;
-  applyFilters();
+function renderMovers(C){
+  const box=$("movers");clear(box);
+  if(C.archiveDays<16){
+    $("move-sub").textContent="Headline terms in the last 7 days against the 7 days before.";
+    box.append(h("div",{class:"empty",text:`This needs two full weeks of data. The archive holds ${C.archiveDays} day${C.archiveDays===1?"":"s"} so far.`}));return;
+  }
+  const A={},B={};
+  const add=(map,d)=>(C.byDay[d]||[]).forEach(s=>termsOf(s.title).forEach(t=>{map[t]=(map[t]||0)+1;}));
+  for(let i=1;i<=7;i++)add(A,shiftDay(today,-i));
+  for(let i=8;i<=14;i++)add(B,shiftDay(today,-i));
+  const all=[...new Set([...Object.keys(A),...Object.keys(B)])].map(t=>({t,a:A[t]||0,b:B[t]||0})).filter(x=>x.a+x.b>=4);
+  const prune=l=>l.filter(x=>x.t.includes(" ")||!all.some(y=>y.t.includes(" ")&&y.t.split(" ").includes(x.t)&&y.a===x.a&&y.b===x.b));
+  const rise=prune(all.filter(x=>x.a-x.b>=2)).sort((p,q)=>(q.a-q.b)-(p.a-p.b)||q.a-p.a).slice(0,6);
+  const fade=prune(all.filter(x=>x.b-x.a>=2)).sort((p,q)=>(q.b-q.a)-(p.b-p.a)||q.b-p.b).slice(0,6);
+  $("move-sub").textContent="Headline terms in the last 7 days against the 7 days before.";
+  const sec=(title,list,cls)=>{
+    box.append(h("div",{class:"sechead",text:title}));
+    if(!list.length)box.append(h("div",{class:"empty",text:"Nothing stands out yet."}));
+    list.forEach(x=>box.append(h("div",{class:"mover"},h("span",{text:x.t}),h("span",{class:cls,text:`${x.b} → ${x.a}`}))));
+  };
+  sec("Rising",rise,"up");box.append(h("div",{style:"height:12px"}));sec("Fading",fade,"down");
 }
 
 function fillList(ul,entries,onPick){
   clear(ul);
   if(!entries.length){ul.append(h("li",{style:"--w:0"},"Not enough data yet."));return;}
   const max=entries[0][1];
-  entries.forEach(([name,c])=>{
-    const b=h("button",{type:"button",text:name});
-    b.addEventListener("click",()=>onPick(name));
-    ul.append(h("li",{style:`--w:${(c/max*100).toFixed(0)}%`},b,h("span",{class:"c",text:String(c)})));
-  });
+  entries.forEach(([name,c])=>{const b=h("button",{type:"button",text:name});b.addEventListener("click",()=>onPick(name));ul.append(h("li",{style:`--w:${(c/max*100).toFixed(0)}%`},b,h("span",{class:"c",text:String(c)})));});
+}
+
+function renderLists(C){
+  const pool=C.days7.flatMap(d=>C.byDay[d]||[]);
+  const pick=v=>{$("q").value=v;applyFilters();$("h-latest").scrollIntoView({behavior:"smooth"});};
+  const ac={};pool.forEach(s=>{if(s.author)ac[s.author]=(ac[s.author]||0)+1;});
+  fillList($("authors"),Object.entries(ac).sort((a,b)=>b[1]-a[1]).slice(0,10),pick);
+  const tc={};pool.forEach(s=>termsOf(s.title).forEach(t=>{tc[t]=(tc[t]||0)+1;}));
+  let terms=Object.entries(tc).filter(([,c])=>c>=2).sort((a,b)=>b[1]-a[1]||b[0].length-a[0].length);
+  const pairs=terms.filter(([t])=>t.includes(" "));
+  terms=terms.filter(([t,c])=>t.includes(" ")||!pairs.some(([p,pc])=>p.split(" ").includes(t)&&pc===c)).slice(0,12);
+  fillList($("terms"),terms,pick);
+  const sel=$("sec"),keep=sel.value;clear(sel);
+  sel.append(h("option",{value:"",text:"All categories"}));C.byVol.forEach(c=>sel.append(h("option",{value:c,text:c})));sel.value=keep;
 }
 
 function applyFilters(){
-  const q=$("q").value.trim().toLowerCase();
-  const sec=$("sec").value;
+  const q=$("q").value.trim().toLowerCase(),sec=$("sec").value;
   const rows=ALL.filter(s=>(!sec||s.section===sec)&&(!q||(s.title+" "+(s.author||"")+" "+(s.summary||"")).toLowerCase().includes(q)));
   const box=$("latest");clear(box);
-  rows.slice(0,60).forEach(s=>{
+  rows.slice(0,50).forEach(s=>{
     box.append(h("div",{class:"story"},
-      h("time",{datetime:s.published,text:s.day===today?timeFmt.format(s.date):dayLabel(s.day).split(" ").slice(0,2).join(" ")}),
-      h("div",{},
-        h("h3",{},h("a",{href:safeHref(s.link),target:"_blank",rel:"noopener",text:s.title})),
-        h("p",{},h("span",{class:"tag",style:`background:${colourOf(s.section)}`}),`${s.section}${s.author?" · "+s.author:""}`))));
+      h("time",{datetime:s.published,text:s.day===today?timeFmt.format(s.date):shortLabel(s.day)}),
+      h("div",{},h("h3",{},h("a",{href:safeHref(s.link),target:"_blank",rel:"noopener",text:s.title})),
+        h("p",{},h("span",{class:"dot",style:`background:${colourOf(s.section)};margin-right:7px`}),`${s.section}${s.author?" · "+s.author:""}`))));
   });
-  if(!rows.length)box.append(h("p",{class:"sub",text:"No stories match."}));
-  $("latest-sub").textContent=`Showing ${Math.min(60,rows.length)} of ${rows.length} matching stories, newest first.`;
+  if(!rows.length)box.append(h("div",{class:"empty",text:"No stories match."}));
+  $("latest-sub").textContent=`Showing ${Math.min(50,rows.length)} of ${rows.length} matching stories, newest first.`;
+}
+
+function renderAbout(C){
+  const dl=$("about-facts");clear(dl);
+  const feeds=(DATA.feeds&&DATA.feeds.length?DATA.feeds:["https://metro.co.uk/feed"]);
+  const fe=h("dd");feeds.forEach((u,i)=>{if(i)fe.append(", ");fe.append(h("a",{href:safeHref(u),target:"_blank",rel:"noopener",text:u.replace(/^https?:\/\//,"")}));});
+  [["Source",fe],["Collected","Automatically, about every hour"],["Archive",`${ALL.length} stories since ${dayLabel(C.earliest)}`],["Last update",dateTimeFmt.format(new Date(DATA.generated_at))+" UK time"],["Times","UK time throughout"]]
+   .forEach(([k,v])=>{dl.append(h("dt",{text:k}));dl.append(typeof v==="string"?h("dd",{text:v}):v);});
+}
+
+function render(){
+  const C=build();
+  renderStatus(C);renderNotes(C);renderTiles(C);renderRibbons(C);renderDaily(C);renderHeat(C);
+  renderCategories(C);renderMix(C);renderMovers(C);renderLists(C);applyFilters();renderAbout(C);
+  window.__C=C;
 }
 
 async function load(){
   try{
     const res=await fetch("data/stories.json",{cache:"no-store"});
     if(!res.ok)throw new Error("HTTP "+res.status);
-    DATA=await res.json();
-    ALL=enrich(DATA.stories||[]);
+    DATA=await res.json();ALL=enrich(DATA.stories||[]);
     if(!ALL.length)throw new Error("empty");
-    $("err").hidden=true;$("main").hidden=false;
-    render();
+    $("err").hidden=true;$("main").hidden=false;render();
   }catch(e){
-const err=$("err");err.hidden=false;$("main").hidden=true;
-    $("status").textContent="No data";
-    clear(err);
+    const err=$("err");err.hidden=false;$("main").hidden=true;$("status").textContent="No data";clear(err);
     err.append(h("p",{text:"The story archive could not be loaded."}),
       h("p",{},"Run ",h("code",{text:"python fetch_feed.py"})," first. When viewing locally, serve the docs folder with ",h("code",{text:"python -m http.server --directory docs"})," because browsers block file loading from a file address."));
   }
 }
-$("q").addEventListener("input",applyFilters);
-$("sec").addEventListener("change",applyFilters);
-load();
-setInterval(load,15*60*1000);
+$("q").addEventListener("input",applyFilters);$("sec").addEventListener("change",applyFilters);
+document.querySelectorAll("#range button").forEach(b=>b.addEventListener("click",()=>{range=+b.dataset.r;if(window.__C)renderDaily(window.__C);}));
+load();setInterval(load,15*60*1000);
 })();
 </script>
 </body>
