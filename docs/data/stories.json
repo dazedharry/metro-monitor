@@ -1,10 +1,189 @@
 {
- "generated_at": "2026-11-30T08:08:29.871499Z",
+ "generated_at": "2026-11-30T09:55:30.288043Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 719,
+ "count": 730,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/11/30/huw-edwards-asked-abuse-pictures-sickening-exchange-29827534/",
+   "title": "Huw Edwards ‘asked for more abuse pictures’ in sickening exchange with paedophile",
+   "published": "2026-11-30T09:38:32Z",
+   "author": "Tom Percival",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "BBC",
+    "Huw Edwards"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-11-30T09:55:30.288043Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/30/ian-wright-urges-arsenal-take-83-5m-ttransfer-risk-man-city-draw-29827773/",
+   "title": "Ian Wright urges Arsenal to take £83.5m January transfer’ risk’ after Man City draw",
+   "published": "2026-11-30T09:38:07Z",
+   "author": "James Goldman",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Arsenal transfer news",
+    "Ian Wright",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-11-30T09:55:30.288043Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/30/20-primark-outfit-making-expensive-looking-autumn-style-easy-29822883/",
+   "title": "Primark’s £20 knitted co-ord is the chic autumn outfit shoppers need to see",
+   "published": "2026-11-30T09:35:41Z",
+   "author": "Scott Da Silva-Wells",
+   "categories": [
+    "Lifestyle",
+    "Shopping",
+    "Deals",
+    "Fashion",
+    "High Street",
+    "Metro newspaper",
+    "Primark"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-11-30T09:55:30.288043Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/30/eastenders-baby-ethan-secret-finally-exposed-real-dad-reels-29827737/",
+   "title": "EastEnders’ baby Ethan secret finally exposed as real dad reels",
+   "published": "2026-11-30T09:35:16Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Elijah Holloway",
+    "Francesca Henry",
+    "Gina Knight",
+    "Harry Mitchell",
+    "Kitty Castledine",
+    "Penny Branning"
+   ],
+   "summary": "The truth explodes.",
+   "image": null,
+   "first_seen": "2026-11-30T09:55:30.288043Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/30/russell-brand-reads-bible-birds-prison-says-wife-29827596/",
+   "title": "Russell Brand ‘reads the Bible to birds in prison’, says wife",
+   "published": "2026-11-30T09:23:17Z",
+   "author": "Josh Milton",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Russell Brand"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-11-30T09:55:30.288043Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/30/sunday-brunchs-tim-lovejoy-58-suffered-stroke-three-week-absence-29827649/",
+   "title": "Sunday Brunch’s Tim Lovejoy, 58, suffered stroke during three-week absence",
+   "published": "2026-11-30T09:05:02Z",
+   "author": "Tom Percival",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Channel 4",
+    "Sunday Brunch"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-11-30T09:55:30.288043Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/30/lily-pays-price-coronation-street-deadly-david-revelation-29827609/",
+   "title": "Terrified Lily pays the price in Coronation Street after deadly David revelation",
+   "published": "2026-11-30T09:02:55Z",
+   "author": "Calli Kitson",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "David Platt",
+    "Jack P. Shepherd",
+    "Jodie Ramsey",
+    "Olivia Frances-Brown"
+   ],
+   "summary": "Lily is still trapped.",
+   "image": null,
+   "first_seen": "2026-11-30T09:55:30.288043Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/30/coronation-streets-lucy-confesses-truth-mums-murder-29813819/",
+   "title": "Lucy finally confesses the truth over her mum’s murder in Coronation Street but the ordeal isn’t over",
+   "published": "2026-11-30T09:00:00Z",
+   "author": "Calli Kitson",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Anya Dewin",
+    "Lucy Parkinson"
+   ],
+   "summary": "The answers at last.",
+   "image": null,
+   "first_seen": "2026-11-30T09:55:30.288043Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/30/gary-neville-names-man-city-summer-signing-better-arsenal-rival-29827561/",
+   "title": "Gary Neville names Man City summer signing as better than Arsenal rival",
+   "published": "2026-11-30T08:48:51Z",
+   "author": "Phil Haigh",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Gary Neville",
+    "Jamie Carragher",
+    "Josko Gvardiol",
+    "Manchester City FC",
+    "Viktor Gyokeres"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-11-30T09:55:30.288043Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/30/coronation-street-emmerdale-icon-dicken-ashworth-dies-aged-80-29827652/",
+   "title": "Coronation Street and Emmerdale icon Dicken Ashworth dies aged 80",
+   "published": "2026-11-30T08:39:29Z",
+   "author": "Joshua Halm",
+   "categories": [
+    "Soaps",
+    "Soaps Showbiz"
+   ],
+   "summary": "Incredibly sad news.",
+   "image": null,
+   "first_seen": "2026-11-30T09:55:30.288043Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/30/ljungberg-singles-messi-esque-star-arsenal-draw-man-city-29827533/",
+   "title": "Ljungberg singles out ‘Messi-esque’ star after Arsenal draw with Man City",
+   "published": "2026-11-30T08:10:31Z",
+   "author": "Metro Sport Reporter",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Freddie Ljungberg",
+    "Manchester City FC",
+    "Premier League"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-11-30T09:55:30.288043Z"
+  },
   {
    "link": "https://metro.co.uk/2026/11/30/rail-routes-affected-heavy-rain-across-uk-29827536/",
    "title": "All the rail routes affected by heavy rain across the UK",
@@ -125,7 +304,7 @@
   },
   {
    "link": "https://metro.co.uk/2026/11/30/today-marks-end-video-game-coverage-metro-29827367/",
-   "title": "Today marks the end of video game coverage on Metro",
+   "title": "Today marks the end of GameCentral",
    "published": "2026-11-30T01:00:00Z",
    "author": "GameCentral",
    "categories": [
