@@ -1,10 +1,366 @@
 {
- "generated_at": "2026-11-30T09:55:30.288043Z",
+ "generated_at": "2026-11-30T15:52:15.451265Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 730,
+ "count": 751,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/11/30/michael-beckwith-5-favourite-video-games-last-16-years-29827762/",
+   "title": "Michael Beckwith – My 5 favourite video games of the last 16 years",
+   "published": "2026-11-30T15:44:50Z",
+   "author": "Michael Beckwith",
+   "categories": [
+    "Entertainment",
+    "Gaming",
+    "Capcom",
+    "Games news",
+    "Nintendo",
+    "Nintendo Switch",
+    "Nintendo Switch 2",
+    "PC Games",
+    "PlayStation 4",
+    "PlayStation 5",
+    "Sega",
+    "Sonic The Hedgehog",
+    "Square Enix",
+    "Wii",
+    "Xbox One",
+    "Xbox Series X"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-11-30T15:52:15.451265Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/30/brits-warned-reindeer-food-christmas-trend-can-kill-hedgehogs-29827701/",
+   "title": "Brits warned ‘reindeer food’ Christmas trend can kill hedgehogs",
+   "published": "2026-11-30T15:37:27Z",
+   "author": "Jessica Lindsay",
+   "categories": [
+    "Lifestyle",
+    "Animals",
+    "Christmas",
+    "Dads",
+    "Mums",
+    "Parenting",
+    "Trends"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-11-30T15:52:15.451265Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/30/dont-miss-ring-cyber-monday-deals-gone-29828537/",
+   "title": "Amazon Cyber Monday sale slashes prices on Ring doorbells and security cameras",
+   "published": "2026-11-30T15:33:01Z",
+   "author": "Scott Da Silva-Wells",
+   "categories": [
+    "Lifestyle",
+    "Shopping",
+    "Amazon",
+    "Black Friday",
+    "Cyber Monday",
+    "Deals"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-11-30T15:52:15.451265Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/30/what-learned-working-britains-troubled-young-men-29825582/",
+   "title": "‘What I’ve learned from working with some of Britain’s most troubled young men’",
+   "published": "2026-11-30T15:20:59Z",
+   "author": "Sarah Ingram",
+   "categories": [
+    "Lifestyle",
+    "Addiction",
+    "Features",
+    "Real Life"
+   ],
+   "summary": "Daniel Avital shares lessons from addiction recovery and prison work on raising resilient sons. Learn how fathers can spot risks and build support.",
+   "image": null,
+   "first_seen": "2026-11-30T15:52:15.451265Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/30/best-amazon-cyber-monday-deals-shop-now-17-99-29828383/",
+   "title": "Amazon Cyber Monday sale cuts prices on Shark vacuums, Ninja air fryers and more",
+   "published": "2026-11-30T15:14:04Z",
+   "author": "Scott Da Silva-Wells",
+   "categories": [
+    "Lifestyle",
+    "Shopping",
+    "Amazon",
+    "Beauty Products",
+    "Black Friday",
+    "Christmas gifts",
+    "Cyber Monday",
+    "Deals"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-11-30T15:52:15.451265Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/30/putins-nuke-satellite-sparks-sobering-warning-uk-must-prepare-space-war-29828181/",
+   "title": "Putin’s nuke satellite sparks sobering warning: ‘UK must prepare for space war’",
+   "published": "2026-11-30T15:13:27Z",
+   "author": "Josh Milton",
+   "categories": [
+    "News",
+    "UK",
+    "Russia",
+    "Space",
+    "Tony Blair"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-11-30T15:52:15.451265Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/30/ancient-london-market-devastated-fire-rises-ashes-time-christmas-29828761/",
+   "title": "Ancient London market devastated by fire ‘rises from the ashes’ in time for Christmas",
+   "published": "2026-11-30T14:58:13Z",
+   "author": "John Dunne",
+   "categories": [
+    "News",
+    "UK",
+    "Christmas",
+    "London"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-11-30T15:52:15.451265Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/30/dennis-taylors-strangest-snooker-venues-its-time-sick-a-boat-29828550/",
+   "title": "Dennis Taylor remembers strangest snooker venues: ‘It’s the only time I’ve been sick on a boat!’",
+   "published": "2026-11-30T14:45:10Z",
+   "author": "Phil Haigh",
+   "categories": [
+    "Snooker",
+    "Sport"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-11-30T15:52:15.451265Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/30/lee-andrews-claims-katie-price-pregnant-first-baby-coming-soon-29828579/",
+   "title": "Lee Andrews claims Katie Price is pregnant and their first baby is ‘coming soon’",
+   "published": "2026-11-30T14:35:52Z",
+   "author": "Tom Percival",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Katie Price",
+    "Lee Andrews"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-11-30T15:52:15.451265Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/30/illegal-migrants-ask-forgiveness-admitting-stealing-kate-william-29828791/",
+   "title": "Illegal migrants ask for forgiveness after admitting stealing from Kate and William",
+   "published": "2026-11-30T14:33:03Z",
+   "author": "Luke Alsford",
+   "categories": [
+    "News",
+    "UK",
+    "Crime News",
+    "Prince William, Prince of Wales",
+    "Royal Family"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-11-30T15:52:15.451265Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/30/uk-energy-network-operator-losing-control-system-see-energy-rationing-29828246/",
+   "title": "Experts warn UK could face energy rationing as grid ‘loses control’",
+   "published": "2026-11-30T14:30:51Z",
+   "author": "Josh Milton",
+   "categories": [
+    "News",
+    "UK",
+    "Doomsday",
+    "Iran war",
+    "Scotland"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-11-30T15:52:15.451265Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/30/richarlison-reacts-shock-man-utd-transfer-speculation-29828671/",
+   "title": "Richarlison reacts to shock Man Utd transfer speculation",
+   "published": "2026-11-30T14:08:14Z",
+   "author": "Metro Transfer News Reporter",
+   "categories": [
+    "Football",
+    "Sport",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Richarlison",
+    "Tottenham Hotspur",
+    "Tottenham Hotspur transfer news",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-11-30T15:52:15.451265Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/30/emmanuel-petit-told-chelsea-players-dont-respect-two-summer-signings-29828626/",
+   "title": "Emmanuel Petit has been told Chelsea players don’t respect two summer signings",
+   "published": "2026-11-30T13:47:39Z",
+   "author": "James Goldman",
+   "categories": [
+    "Football",
+    "Sport",
+    "Chelsea FC",
+    "Chelsea transfer news",
+    "Danny Welbeck",
+    "Emmanuel Petit",
+    "Jordan Henderson"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-11-30T15:52:15.451265Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/30/horrifying-moment-woman-falls-backwards-balcony-harry-styles-show-29828359/",
+   "title": "Horrifying moment woman falls backwards from balcony at Harry Styles show",
+   "published": "2026-11-30T13:25:40Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "Entertainment",
+    "Music",
+    "Australia",
+    "Harry Styles"
+   ],
+   "summary": "The concertgoer was injured after falling over the railing.",
+   "image": null,
+   "first_seen": "2026-11-30T15:52:15.451265Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/30/alfie-allen-reacts-diehard-stephen-king-fans-wary-horrifying-tv-series-29828221/",
+   "title": "Alfie Allen reacts to diehard Stephen King fans wary of horrifying TV series",
+   "published": "2026-11-30T13:00:00Z",
+   "author": "Sabrina Barr",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Alfie Allen",
+    "Amazon Prime Video",
+    "Exclusive",
+    "Science fiction",
+    "Stephen King",
+    "Thriller movies & TV shows"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-11-30T15:52:15.451265Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/30/huge-emergency-response-edinburgh-airport-runway-closed-29828519/",
+   "title": "Huge emergency response at Edinburgh Airport after runway closed",
+   "published": "2026-11-30T12:59:38Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News",
+    "UK",
+    "Edinburgh Airport",
+    "Flights"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-11-30T15:52:15.451265Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/30/porch-thief-steals-autistic-mans-christmas-presents-within-minutes-delivery-29827632/",
+   "title": "Porch thief steals autistic man’s Christmas presents within minutes of delivery",
+   "published": "2026-11-30T12:26:23Z",
+   "author": "Dee Lukasik",
+   "categories": [
+    "News",
+    "UK",
+    "Amazon",
+    "Christmas",
+    "Crime News"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-11-30T15:52:15.451265Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/30/peaceful-town-londons-furthest-tube-stop-houses-155-000-cheaper-29828419/",
+   "title": "‘Peaceful’ town at London’s furthest tube stop where houses are £155,000 cheaper",
+   "published": "2026-11-30T12:25:35Z",
+   "author": "Metro Lifestyle reporter",
+   "categories": [
+    "Lifestyle",
+    "Property",
+    "London",
+    "Property Prices",
+    "Pubs"
+   ],
+   "summary": "It takes an hour to get into central London.",
+   "image": null,
+   "first_seen": "2026-11-30T15:52:15.451265Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/30/xabi-alonso-slammed-wasting-47m-chelsea-signing-29828151/",
+   "title": "Xabi Alonso slammed for wasting £47m Chelsea signing",
+   "published": "2026-11-30T12:19:20Z",
+   "author": "Metro Sport Reporter",
+   "categories": [
+    "Football",
+    "Sport",
+    "Chelsea FC",
+    "Chelsea transfer news",
+    "Marco Palestra",
+    "Premier League",
+    "Transfer News and Rumours",
+    "Xabi Alonso"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-11-30T15:52:15.451265Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/30/sharks-black-friday-sale-slashes-prices-flexstyle-vacuums-led-masks-29828057/",
+   "title": "Shark Black Friday sale cuts up to 40% off vacuums, beauty tech and more",
+   "published": "2026-11-30T12:13:16Z",
+   "author": "Emma North",
+   "categories": [
+    "Lifestyle",
+    "Shopping",
+    "Black Friday",
+    "Cleaning",
+    "Cyber Monday",
+    "Deals",
+    "High Street"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-11-30T15:52:15.451265Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/30/david-walliams-borrowed-1-000-000-weeks-sexual-misconduct-allegations-29827957/",
+   "title": "David Walliams borrowed £1,000,000 just weeks before sexual misconduct allegations",
+   "published": "2026-11-30T12:03:11Z",
+   "author": "Tom Percival",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "David Walliams"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-11-30T15:52:15.451265Z"
+  },
   {
    "link": "https://metro.co.uk/2026/11/30/huw-edwards-asked-abuse-pictures-sickening-exchange-29827534/",
    "title": "Huw Edwards ‘asked for more abuse pictures’ in sickening exchange with paedophile",
