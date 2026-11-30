@@ -1,10 +1,142 @@
 {
- "generated_at": "2026-11-30T00:23:14.320818Z",
+ "generated_at": "2026-11-30T08:08:29.871499Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 711,
+ "count": 719,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/11/30/rail-routes-affected-heavy-rain-across-uk-29827536/",
+   "title": "All the rail routes affected by heavy rain across the UK",
+   "published": "2026-11-30T07:44:31Z",
+   "author": "Rory McKeown",
+   "categories": [
+    "News",
+    "UK",
+    "Met Office",
+    "UK weather",
+    "Weather"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-11-30T08:08:29.871499Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/30/husband-wants-spend-70-000-pension-a-motorhome-29825619/",
+   "title": "My husband wants to spend £70,000 of my pension on a motorhome",
+   "published": "2026-11-30T07:00:00Z",
+   "author": "Sarah Davidson",
+   "categories": [
+    "Lifestyle",
+    "Money",
+    "Marriage",
+    "Money Tips",
+    "Pensions",
+    "Relationships",
+    "Saving",
+    "The Money Problem"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-11-30T08:08:29.871499Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/30/four-emmerdale-characters-unite-take-joe-ambulance-rushes-29804901/",
+   "title": "Four major Emmerdale characters unite to take down Joe as an ambulance rushes to the scene",
+   "published": "2026-11-30T07:00:00Z",
+   "author": "Calli Kitson",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Casey Al-Shaqsy",
+    "Chelsea Edge",
+    "DS Thea Ramsden",
+    "Joe Tate",
+    "Ned Porteous",
+    "Serena Sugden"
+   ],
+   "summary": "It was only a matter of time.",
+   "image": null,
+   "first_seen": "2026-11-30T08:08:29.871499Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/30/coronation-street-addiction-story-causes-fiz-tyrone-split-a-vile-twist-29820561/",
+   "title": "Serious addiction story leads to split for Fiz and Tyrone in Coronation Street – but there’s a vile twist",
+   "published": "2026-11-30T07:00:00Z",
+   "author": "Jon Boam",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Alan Halsall",
+    "Fiz Dobbs",
+    "Jennie McAlpine",
+    "Tyrone Dobbs"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-11-30T08:08:29.871499Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/30/win-a-24-000-dream-family-holiday-orlando-just-50p-29824749/",
+   "title": "Win a £24,000 dream family holiday to Orlando for just 50p",
+   "published": "2026-11-30T06:00:00Z",
+   "author": "Jess Austin",
+   "categories": [
+    "Lifestyle",
+    "Travel",
+    "Competitions",
+    "Disney",
+    "Florida",
+    "Harry Potter",
+    "Orlando",
+    "Travel Inspiration"
+   ],
+   "summary": "It's too good to miss.",
+   "image": null,
+   "first_seen": "2026-11-30T08:08:29.871499Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/30/december-2026-monthly-tarot-horoscope-star-signs-forecast-29822544/",
+   "title": "Your star sign’s tarot horoscope for the month of December 2026",
+   "published": "2026-11-30T04:00:00Z",
+   "author": "Kerry King",
+   "categories": [
+    "Horoscopes",
+    "Lifestyle",
+    "Astrology",
+    "Tarot"
+   ],
+   "summary": "Get ready for a new month.",
+   "image": null,
+   "first_seen": "2026-11-30T08:08:29.871499Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/30/last-games-inbox-ever-metro-29827475/",
+   "title": "The last Games Inbox ever on Metro",
+   "published": "2026-11-30T01:10:00Z",
+   "author": "GameCentral",
+   "categories": [
+    "Entertainment",
+    "Gaming"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-11-30T08:08:29.871499Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/11/30/today-marks-end-video-game-coverage-metro-29827367/",
+   "title": "Today marks the end of video game coverage on Metro",
+   "published": "2026-11-30T01:00:00Z",
+   "author": "GameCentral",
+   "categories": [
+    "Entertainment",
+    "Gaming",
+    "Games news"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-11-30T08:08:29.871499Z"
+  },
   {
    "link": "https://metro.co.uk/2026/11/30/daily-horoscope-november-30-2026-predictions-star-sign-29825792/",
    "title": "Daily horoscope November 30, 2026: Today’s predictions for your star sign",
@@ -332,6 +464,7 @@
    "published": "2026-11-29T15:27:43Z",
    "author": "James Goldman",
    "categories": [
+    "Football",
     "Sport",
     "Gary Neville",
     "Manchester United",
