@@ -1,10 +1,448 @@
 {
- "generated_at": "2026-11-30T23:26:35.720866Z",
+ "generated_at": "2026-12-01T11:49:22.585723Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 765,
+ "count": 790,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/01/threats-soon-face-uk-made-warfighting-ready-29829914/",
+   "title": "Threats we could soon face after UK is made ‘warfighting ready’",
+   "published": "2026-12-01T11:46:38Z",
+   "author": "Josh Milton",
+   "categories": [
+    "News",
+    "UK",
+    "Ministry of Defence",
+    "Wes Streeting",
+    "World War 3"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-01T11:49:22.585723Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/01/sophie-willan-issues-statement-trans-ally-shirt-bbc-pulls-one-show-episode-29830106/",
+   "title": "Sophie Willan issues statement on trans ally shirt after BBC pulls The One Show episode",
+   "published": "2026-12-01T11:33:08Z",
+   "author": "Rebecca Cook",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "BBC",
+    "LGBTQ+",
+    "Sophie Willan",
+    "The One Show",
+    "Transgender"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-01T11:49:22.585723Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/01/scrupulosity-condition-makes-think-going-hell-29828373/",
+   "title": "What is scrupulosity? The condition that makes you think you’re going to hell",
+   "published": "2026-12-01T11:28:20Z",
+   "author": "Charlie Sawyer",
+   "categories": [
+    "Lifestyle",
+    "Anxiety",
+    "Mental health"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-01T11:49:22.585723Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/01/mcvities-unveils-bonkers-new-chocolate-treat-loaded-digestives-hobnobs-29830076/",
+   "title": "McVitie’s unveils ‘bonkers’ new chocolate treat loaded with Digestives and Hobnobs",
+   "published": "2026-12-01T11:14:33Z",
+   "author": "Courtney Pochin",
+   "categories": [
+    "Food",
+    "Lifestyle",
+    "Chocolate",
+    "Easter",
+    "Fast food",
+    "Foodie"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-01T11:49:22.585723Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/01/enzo-maresca-reveals-rayan-cherki-will-return-man-city-leeds-29830057/",
+   "title": "Enzo Maresca reveals if Rayan Cherki will return for Man City against Leeds",
+   "published": "2026-12-01T10:40:29Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Football",
+    "Sport",
+    "Enzo Maresca",
+    "Leeds United",
+    "Manchester City FC",
+    "Premier League",
+    "Rayan Cherki"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-01T11:49:22.585723Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/01/end-jodie-coronation-street-arrested-might-not-29829876/",
+   "title": "The end of Jodie in Coronation Street as she’s arrested – but it might not quite be over after all",
+   "published": "2026-12-01T10:27:01Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "David Platt",
+    "Jodie Ramsey",
+    "Julia Goulding",
+    "Olivia Frances-Brown",
+    "Shona Platt"
+   ],
+   "summary": "At long last.",
+   "image": null,
+   "first_seen": "2026-12-01T11:49:22.585723Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/01/im-a-celebritys-mariella-frostrup-issues-grovelling-apology-aj-odudu-im-a-force-29829891/",
+   "title": "I’m A Celebrity’s Mariella Frostrup issues grovelling apology to AJ Odudu: ‘I’m a force’",
+   "published": "2026-12-01T09:17:16Z",
+   "author": "Rebecca Cook",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "AJ Odudu",
+    "I'm A Celebrity",
+    "ITV",
+    "Mariella Frostrup"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-01T11:49:22.585723Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/01/coronation-street-christmas-car-smash-huge-names-facing-death-29829890/",
+   "title": "Coronation Street Christmas car smash horror with huge names facing death",
+   "published": "2026-12-01T09:13:27Z",
+   "author": "Duncan Lindsay",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Christmas TV",
+    "DS Lisa Connor-Swain",
+    "Joe Duttine",
+    "Sally Dynevor",
+    "Sally Metcalfe",
+    "Tim Metcalfe",
+    "Vicky Myers"
+   ],
+   "summary": "Christmas tragedy as beloved characters face the end in quarry stunt",
+   "image": null,
+   "first_seen": "2026-12-01T11:49:22.585723Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/01/roads-closed-rail-routes-affected-heavy-rain-across-uk-29829894/",
+   "title": "All closed roads and rail routes affected by heavy rain across the UK",
+   "published": "2026-12-01T09:05:36Z",
+   "author": "Rory McKeown",
+   "categories": [
+    "News",
+    "UK",
+    "England",
+    "Met Office",
+    "Scotland",
+    "UK weather",
+    "Wales",
+    "Weather"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-01T11:49:22.585723Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/01/left-im-a-celebrity-2026-first-campmate-axed-public-vote-29829904/",
+   "title": "Who left I’m A Celebrity 2026? First campmate axed after public vote",
+   "published": "2026-12-01T08:49:58Z",
+   "author": "Andrew Gaudion",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "AJ Odudu",
+    "Ant and Dec",
+    "Ant McPartlin",
+    "Chloe Burrows",
+    "Claire Sweeney",
+    "Declan Donnelly",
+    "I'm A Celebrity",
+    "ITV",
+    "Jack Skipper",
+    "Joanna Page",
+    "Leomie Anderson",
+    "Mariella Frostrup",
+    "Ricky Wilson",
+    "Sharky",
+    "Wayne Rooney"
+   ],
+   "summary": "Meet your new campmates!",
+   "image": null,
+   "first_seen": "2026-12-01T11:49:22.585723Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/01/major-eastenders-exit-another-star-leaves-3-years-29829829/",
+   "title": "Major EastEnders exit as another star leaves after 3 years",
+   "published": "2026-12-01T08:47:18Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Elijah Holloway",
+    "Francesca Henry",
+    "Gina Knight",
+    "Harry Mitchell",
+    "Penny Branning"
+   ],
+   "summary": "A sad goodbye.",
+   "image": null,
+   "first_seen": "2026-12-01T11:49:22.585723Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/01/steven-gerrard-blasts-two-man-utd-stars-lack-much-ability-29829835/",
+   "title": "Steven Gerrard blasts two Man Utd stars who ‘lack so much ability’",
+   "published": "2026-12-01T08:36:13Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Football",
+    "Sport",
+    "Kobbie Mainoo",
+    "Manchester United",
+    "Premier League",
+    "Steven Gerrard",
+    "Youri Tielemans"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-01T11:49:22.585723Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/01/jamie-carragher-aims-dig-arsenal-star-claims-fooled-fans-29829813/",
+   "title": "Jamie Carragher aims dig at Arsenal star and claims he has ‘fooled’ fans",
+   "published": "2026-12-01T08:28:28Z",
+   "author": "James Goldman",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Arsenal transfer news",
+    "Bruno Guimaraes",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-01T11:49:22.585723Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/01/symptoms-virus-causing-unbearable-pain-cases-rise-younger-women-29828808/",
+   "title": "Symptoms of virus causing ‘unbearable’ pain as cases rise in younger women",
+   "published": "2026-12-01T08:23:25Z",
+   "author": "Jessica Lindsay",
+   "categories": [
+    "Health",
+    "Lifestyle",
+    "Health Advice",
+    "Skincare",
+    "Women"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-01T11:49:22.585723Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/01/tesla-smashes-motorway-barriers-falls-30ft-onto-street-29829783/",
+   "title": "Tesla smashes through motorway barriers and falls 30ft onto street",
+   "published": "2026-12-01T08:03:09Z",
+   "author": "Josh Milton",
+   "categories": [
+    "News",
+    "UK",
+    "Elon Musk",
+    "Manchester",
+    "Tesla"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-01T11:49:22.585723Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/01/i-make-viral-budget-christmas-adverts-turned-this-major-popstar-29828587/",
+   "title": "‘I make viral budget Christmas adverts but turned down this major popstar’",
+   "published": "2026-12-01T08:00:00Z",
+   "author": "Sabrina Barr",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Christmas",
+    "Christmas TV adverts"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-01T11:49:22.585723Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/01/sam-astons-pregnant-wife-briony-glows-days-ahead-fourth-babys-birth-29829778/",
+   "title": "Sam Aston’s pregnant wife Briony glows days ahead of fourth baby’s birth",
+   "published": "2026-12-01T07:50:44Z",
+   "author": "Duncan Lindsay",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Chesney Brown",
+    "Sam Aston",
+    "Soaps Showbiz"
+   ],
+   "summary": "Friends and fans are blown away, branding Briony 'beautiful and stunning'",
+   "image": null,
+   "first_seen": "2026-12-01T11:49:22.585723Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/01/mikel-arteta-told-josh-kroenke-arsenal-january-transfer-window-meeting-29829750/",
+   "title": "What Mikel Arteta and Andrea Berta told Josh Kroenke at Arsenal January transfer window meeting",
+   "published": "2026-12-01T07:33:58Z",
+   "author": "Metro Transfer News Reporter",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Arsenal transfer news",
+    "Premier League",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-01T11:49:22.585723Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/01/go-west-co-founder-pop-icon-richard-drummie-dies-aged-67-29829754/",
+   "title": "Go West co-founder and pop icon Richard Drummie dies aged 67",
+   "published": "2026-12-01T07:17:18Z",
+   "author": "Tom Percival",
+   "categories": [
+    "Entertainment",
+    "Music",
+    "Celebrity Deaths"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-01T11:49:22.585723Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/01/47-men-use-this-redactive-habit-convince-women-date-29827798/",
+   "title": "47% of men use this redactive habit to convince women to date them",
+   "published": "2026-12-01T07:09:37Z",
+   "author": "Alice Giddings",
+   "categories": [
+    "Lifestyle",
+    "Sex"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-01T11:49:22.585723Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/01/emmerdales-belle-realises-true-danger-tom-brings-may-late-29804559/",
+   "title": "Emmerdale’s Belle realises the true danger Tom is bringing but it may be too late",
+   "published": "2026-12-01T07:00:00Z",
+   "author": "Calli Kitson",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Belle Dingle",
+    "Eden Taylor-Draper",
+    "James Chase",
+    "Kammy Hadiq",
+    "Shebz Miah",
+    "Tom King"
+   ],
+   "summary": "Someone is potentially in a lot of trouble.",
+   "image": null,
+   "first_seen": "2026-12-01T11:49:22.585723Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/01/kens-christmas-fears-unfold-coronation-street-a-confession-made-29819144/",
+   "title": "Ken’s Christmas fears unfold in Coronation Street after a confession is made",
+   "published": "2026-12-01T07:00:00Z",
+   "author": "Maisie Spackman",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Adam Barlow",
+    "Daniel Osbourne",
+    "Ken Barlow",
+    "Rob Mallard",
+    "Sam Robertson",
+    "William Roache"
+   ],
+   "summary": "Ken isn't impressed.",
+   "image": null,
+   "first_seen": "2026-12-01T11:49:22.585723Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/01/eastenders-billy-makes-walford-comeback-straight-a-important-role-29827621/",
+   "title": "EastEnders’ Billy makes his Walford comeback – and he’s straight into a very important role",
+   "published": "2026-12-01T07:00:00Z",
+   "author": "Ash Percival",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Billy Mitchell",
+    "Honey Mitchell"
+   ],
+   "summary": "Home for Christmas.",
+   "image": null,
+   "first_seen": "2026-12-01T11:49:22.585723Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/01/baitfishing-uk-office-habit-driving-people-nuts-29827859/",
+   "title": "‘Baitfishing’ is the UK office habit driving people nuts",
+   "published": "2026-12-01T06:00:00Z",
+   "author": "Alice Giddings",
+   "categories": [
+    "Lifestyle",
+    "Relationships",
+    "Work"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-01T11:49:22.585723Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/01/daily-horoscope-december-1-2026-predictions-star-sign-29829425/",
+   "title": "Daily horoscope December 1, 2026: Today’s predictions for your star sign",
+   "published": "2026-12-01T00:01:00Z",
+   "author": "Patrick Arundell",
+   "categories": [
+    "Horoscopes",
+    "Lifestyle",
+    "Aquarius",
+    "Aries",
+    "Astrology",
+    "Cancer (star sign)",
+    "Capricorn",
+    "Gemini",
+    "Leo",
+    "Libra",
+    "Pisces",
+    "Sagittarius",
+    "Scorpio",
+    "Taurus",
+    "Virgo"
+   ],
+   "summary": "Read today’s horoscope for November 30, 2026, with star sign forecasts and links to personalised daily readings.",
+   "image": null,
+   "first_seen": "2026-12-01T11:49:22.585723Z"
+  },
   {
    "link": "https://metro.co.uk/2026/11/30/emmerdales-nicola-flees-kev-declares-love-29823283/",
    "title": "Emmerdale’s Nicola flees Kev as he declares his love",
