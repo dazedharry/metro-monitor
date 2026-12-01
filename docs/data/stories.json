@@ -1,10 +1,219 @@
 {
- "generated_at": "2026-12-01T16:12:00.189499Z",
+ "generated_at": "2026-12-01T22:45:41.653616Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 809,
+ "count": 822,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/01/emmerdale-star-admits-marlon-threatened-kev-29804562/",
+   "title": "Emmerdale star admits Marlon is very threatened by Kev",
+   "published": "2026-12-01T22:00:00Z",
+   "author": "Joshua Halm",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Chris Coghill",
+    "Kev Barton",
+    "Mark Charnock",
+    "Marlon Dingle"
+   ],
+   "summary": "The battle of the butties!",
+   "image": null,
+   "first_seen": "2026-12-01T22:45:41.653616Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/01/man-sent-40-000-unpaid-fines-drivers-use-generic-address-29830749/",
+   "title": "Man sent £40,000 in unpaid fines because drivers use his ‘generic’ address",
+   "published": "2026-12-01T20:53:42Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-01T22:45:41.653616Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/01/uk-military-base-used-nato-lockdown-suspicious-package-29831669/",
+   "title": "UK military base used by Nato in lockdown after ‘suspicious package’",
+   "published": "2026-12-01T20:44:54Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News",
+    "UK",
+    "Cambridgeshire",
+    "Ministry of Defence",
+    "NATO"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-01T22:45:41.653616Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/01/new-jodie-twist-davids-jaw-drops-floor-coronation-street-spoilers-reveal-next-29830546/",
+   "title": "New Jodie twist and David’s jaw drops to the floor as Coronation Street spoilers reveal what’s next",
+   "published": "2026-12-01T19:45:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "David Platt",
+    "Jack P. Shepherd",
+    "Jodie Ramsey",
+    "Julia Goulding",
+    "Olivia Frances-Brown",
+    "Shona Platt"
+   ],
+   "summary": "Yours will too!",
+   "image": null,
+   "first_seen": "2026-12-01T22:45:41.653616Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/01/tom-defeats-cain-emmerdale-spoilers-reveal-happens-next-29830688/",
+   "title": "Tom defeats Cain in shock twist as Emmerdale spoilers reveal what happens next",
+   "published": "2026-12-01T19:30:00Z",
+   "author": "Duncan Lindsay",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Cain Dingle",
+    "James Chase",
+    "Jeff Hordley",
+    "Tom King"
+   ],
+   "summary": "Cain meets his match - and he is NOT happy about it",
+   "image": null,
+   "first_seen": "2026-12-01T22:45:41.653616Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/01/huw-edwards-documentary-dropped-channel-4-unprecedented-level-concern-29831600/",
+   "title": "Huw Edwards documentary dropped by Channel 4 after ‘unprecedented level of concern’",
+   "published": "2026-12-01T19:17:38Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Channel 4",
+    "Huw Edwards"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-01T22:45:41.653616Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/01/nigel-launder-emmerdale-pays-tribute-29831527/",
+   "title": "Who is Nigel Launder as Emmerdale pays tribute?",
+   "published": "2026-12-01T18:33:57Z",
+   "author": "Duncan Lindsay",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Cain Dingle",
+    "Jeff Hordley"
+   ],
+   "summary": "'Dedicated to our friend and colleague'",
+   "image": null,
+   "first_seen": "2026-12-01T22:45:41.653616Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/01/lives-destroyed-harry-gina-twist-eastenders-spoilers-reveal-happens-next-29830115/",
+   "title": "Lives destroyed after Harry and Gina twist as EastEnders spoilers reveal what happens next",
+   "published": "2026-12-01T18:05:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Elijah Holloway",
+    "Francesca Henry",
+    "Gina Knight",
+    "Harry Mitchell",
+    "Kitty Castledine",
+    "Penny Branning"
+   ],
+   "summary": "The devastation will send shockwaves through the Square.",
+   "image": null,
+   "first_seen": "2026-12-01T22:45:41.653616Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/01/lidl-giving-away-free-food-every-evening-get-29831212/",
+   "title": "Lidl is giving away free food every evening — here’s how to get some",
+   "published": "2026-12-01T17:40:52Z",
+   "author": "Courtney Pochin",
+   "categories": [
+    "Food",
+    "Lifestyle",
+    "Cost of Living",
+    "Foodie",
+    "Lidl",
+    "Money Tips",
+    "Supermarkets"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-01T22:45:41.653616Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/01/oscar-winning-actor-sir-michael-caine-dead-93-29831290/",
+   "title": "Sir Michael Caine dies aged 93 as tributes are paid to ‘true giant of the big screen’",
+   "published": "2026-12-01T17:08:51Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Celebrity Deaths",
+    "Michael Caine"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-01T22:45:41.653616Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/01/they-never-cut-this-love-actually-fans-baffled-touching-scene-deleted-29831106/",
+   "title": "‘They should never have cut this!’ Love Actually fans baffled why touching scene was deleted",
+   "published": "2026-12-01T16:40:33Z",
+   "author": "Rebecca Cook",
+   "categories": [
+    "Entertainment",
+    "Film",
+    "Christmas films",
+    "Emma Thompson",
+    "Richard Curtis",
+    "Romance"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-01T22:45:41.653616Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/01/meningitis-cases-confirmed-south-london-29831085/",
+   "title": "Meningitis cases confirmed in south London",
+   "published": "2026-12-01T16:40:12Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News",
+    "UK",
+    "Health News",
+    "London",
+    "Meningitis"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-01T22:45:41.653616Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/01/former-bbc-presenter-claims-big-name-will-revealed-matter-weeks-29830903/",
+   "title": "Former BBC presenter claims ‘big name will be revealed in matter of weeks’",
+   "published": "2026-12-01T16:16:37Z",
+   "author": "Alana Anderson",
+   "categories": [
+    "Entertainment",
+    "Showbiz"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-01T22:45:41.653616Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/01/we-opened-dream-shop-now-close-due-racist-abuse-29829800/",
    "title": "‘We opened our dream shop five months ago – now we’re having to close due to racist abuse’",
