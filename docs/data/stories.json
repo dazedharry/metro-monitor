@@ -1,10 +1,326 @@
 {
- "generated_at": "2026-12-02T13:56:26.279780Z",
+ "generated_at": "2026-12-02T19:23:32.855522Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 854,
+ "count": 873,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/02/mikel-arteta-stands-brentford-vs-arsenal-29833661/",
+   "title": "Why Mikel Arteta is in the stands for Brentford vs Arsenal",
+   "published": "2026-12-02T19:06:30Z",
+   "author": "James Goldman",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Mikel Arteta",
+    "Premier League"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-02T19:23:32.855522Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/bryan-mbeumo-matheus-cunha-not-playing-man-utd-newcastle-29833665/",
+   "title": "Why Bryan Mbeumo and Matheus Cunha are not playing for Man Utd against Newcastle",
+   "published": "2026-12-02T19:03:45Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Football",
+    "Sport"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-02T19:23:32.855522Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/man-utd-star-ruled-squad-newcastle-clash-due-illness-29833651/",
+   "title": "Man Utd star ruled out of squad for Newcastle clash due to illness",
+   "published": "2026-12-02T19:03:12Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Football",
+    "Sport",
+    "Manchester United",
+    "Mauricio Pochettino",
+    "Newcastle United",
+    "Premier League"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-02T19:23:32.855522Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/big-death-shocker-ned-destroys-nicola-eastenders-spoilers-reveal-happens-next-29831801/",
+   "title": "Big death shocker and Ned destroys Nicola as EastEnders spoilers reveal what happens next",
+   "published": "2026-12-02T18:05:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Harry Mitchell",
+    "Jamie Bamber",
+    "Laura Doddington",
+    "Marian McLoughlin",
+    "Ned Hawkins",
+    "Nicola Mitchell",
+    "Rose Hawkins",
+    "Ryder Hawkins"
+   ],
+   "summary": "Jaw on the floor - and the shockwaves continue.",
+   "image": null,
+   "first_seen": "2026-12-02T19:23:32.855522Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/man-utd-discover-roberto-fernandez-release-clause-ahead-january-move-29833587/",
+   "title": "Man Utd discover Roberto Fernandez release clause ahead of January move",
+   "published": "2026-12-02T18:04:29Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Football",
+    "Sport",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Premier League",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-02T19:23:32.855522Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/17-rape-myths-judges-may-now-legally-required-dispel-court-29832314/",
+   "title": "The 17 rape myths judges may now legally be required to dispel in court",
+   "published": "2026-12-02T17:56:28Z",
+   "author": "Alice Giddings",
+   "categories": [
+    "Lifestyle",
+    "Sex",
+    "Russell Brand",
+    "Sexual harassment",
+    "Sexual Violence",
+    "This is Not Right",
+    "Women"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-02T19:23:32.855522Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/arsenal-begin-formal-talks-sign-80m-star-mikel-arteta-request-29833416/",
+   "title": "Arsenal begin formal talks to sign €80m star after Mikel Arteta request",
+   "published": "2026-12-02T17:21:16Z",
+   "author": "Metro Transfer News Reporter",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Arsenal transfer news",
+    "Mikel Arteta",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-02T19:23:32.855522Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/best-boatels-europe-cruisers-dont-want-set-sail-29830570/",
+   "title": "The best ‘boatels’ in Europe — for cruisers who don’t want to set sail",
+   "published": "2026-12-02T17:19:08Z",
+   "author": "Charlie Sawyer",
+   "categories": [
+    "Lifestyle",
+    "Travel",
+    "Europe Travel",
+    "Hotels",
+    "Travel Inspiration"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-02T19:23:32.855522Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/chart-topping-popstar-confirmed-uks-eurovision-entry-shock-announcement-29833342/",
+   "title": "Chart-topping popstar confirmed as UK’s Eurovision entry in shock announcement",
+   "published": "2026-12-02T17:04:30Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Eurovision Song Contest"
+   ],
+   "summary": "'Growing up, I didn't see many girls like me on that stage.'",
+   "image": null,
+   "first_seen": "2026-12-02T19:23:32.855522Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/cliff-eastenders-nicola-kill-29833283/",
+   "title": "Who is Cliff in EastEnders and did Nicola kill him?",
+   "published": "2026-12-02T17:00:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Gemma Hawkins",
+    "Jamie Bamber",
+    "Laura Doddington",
+    "Ned Hawkins",
+    "Nicola Mitchell",
+    "Rose Hawkins"
+   ],
+   "summary": "The full story behind Cliff's demise and Nicola's role in it confirmed.",
+   "image": null,
+   "first_seen": "2026-12-02T19:23:32.855522Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/richard-madden-thriller-soars-netflix-top-10-despite-slammed-29833118/",
+   "title": "Richard Madden thriller soars up Netflix top 10 despite being slammed",
+   "published": "2026-12-02T16:49:59Z",
+   "author": "Rebecca Cook",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Netflix",
+    "Richard Madden",
+    "Thriller movies & TV shows"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-02T19:23:32.855522Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/no-going-back-leigh-francis-im-a-celebrity-29833155/",
+   "title": "There’s no going back for Leigh Francis after I’m A Celebrity",
+   "published": "2026-12-02T16:44:39Z",
+   "author": "Adam Miller",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Celebrity Juice",
+    "I'm A Celebrity",
+    "Leigh Francis",
+    "Opinion"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-02T19:23:32.855522Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/man-becoming-one-important-politicians-uk-29833247/",
+   "title": "The man becoming one of the most important politicians in the UK",
+   "published": "2026-12-02T16:39:57Z",
+   "author": "Luke Alsford",
+   "categories": [
+    "News",
+    "Tech",
+    "UK",
+    "Artificial Intelligence",
+    "British Government"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-02T19:23:32.855522Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/major-rush-hour-delays-london-rail-route-damage-29833163/",
+   "title": "Major rush hour disruption on London Euston rail route after damage",
+   "published": "2026-12-02T16:19:04Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News",
+    "UK",
+    "London",
+    "Network Rail",
+    "Rail"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-02T19:23:32.855522Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/alan-shearers-premier-league-predictions-including-arsenal-chelsea-man-utd-2-29833047/",
+   "title": "Alan Shearer’s Premier League predictions including Arsenal, Chelsea and Man Utd",
+   "published": "2026-12-02T15:49:07Z",
+   "author": "Alan Shearer",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Chelsea FC",
+    "Manchester United",
+    "Premier League"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-02T19:23:32.855522Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/dwight-yorke-tells-man-utd-avoid-huge-january-mistake-especially-not-him-29833076/",
+   "title": "‘Especially not him’ – Dwight Yorke tells Man Utd to avoid making huge January mistake",
+   "published": "2026-12-02T15:48:34Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Football",
+    "Sport",
+    "Dwight Yorke",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Premier League",
+    "Richarlison",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-02T19:23:32.855522Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/warning-canadian-covid-strain-sweeping-america-reach-uk-29832610/",
+   "title": "Warning over ‘Canadian Covid’ strain sweeping America – could it reach the UK?",
+   "published": "2026-12-02T15:11:29Z",
+   "author": "Josh Milton",
+   "categories": [
+    "News",
+    "UK",
+    "Coronavirus",
+    "Covid vaccine",
+    "Health News"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-02T19:23:32.855522Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/brits-warned-open-a-second-bank-account-29832789/",
+   "title": "Brits warned they should open a second bank account",
+   "published": "2026-12-02T14:42:38Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News",
+    "UK",
+    "Banking",
+    "Cybercrime"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-02T19:23:32.855522Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/manhunt-people-squirted-bleach-random-attacks-29832571/",
+   "title": "Manhunt after people squirted with bleach in random attacks",
+   "published": "2026-12-02T14:02:49Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News",
+    "UK",
+    "Birmingham",
+    "British Transport Police",
+    "Crime News"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-02T19:23:32.855522Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/02/russell-brand-accused-sexually-assaulting-19-year-old-woman-thought-asleep-29832713/",
    "title": "Russell Brand accused of sexually assaulting 19-year-old woman he ‘thought was asleep’",
