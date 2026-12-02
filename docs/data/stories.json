@@ -1,10 +1,365 @@
 {
- "generated_at": "2026-12-01T22:45:41.653616Z",
+ "generated_at": "2026-12-02T10:40:27.550489Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 822,
+ "count": 842,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/02/im-a-celebrity-fans-complain-am-tripping-spotting-rule-break-29831908/",
+   "title": "I’m A Celebrity fans complain ‘am I tripping’ after spotting rule break",
+   "published": "2026-12-02T10:26:44Z",
+   "author": "Adam Miller",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Ade Adepitan",
+    "AJ Odudu",
+    "Chloe Burrows",
+    "Claire Sweeney",
+    "I'm A Celebrity",
+    "ITV",
+    "Ricky Wilson"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-02T10:40:27.550489Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/doctor-episode-david-walliams-returns-iplayer-despite-pulled-29831815/",
+   "title": "Doctor Who episode with David Walliams returns to iPlayer despite being pulled",
+   "published": "2026-12-02T09:48:48Z",
+   "author": "Rebecca Cook",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "BBC",
+    "David Walliams",
+    "Doctor Who"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-02T10:40:27.550489Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/colour-texture-snot-says-health-29830567/",
+   "title": "What the colour and texture of your snot says about your health",
+   "published": "2026-12-02T09:30:13Z",
+   "author": "Jessica Lindsay",
+   "categories": [
+    "Health",
+    "Lifestyle",
+    "Health Advice",
+    "Winter"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-02T10:40:27.550489Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/early-meningitis-symptoms-look-south-london-outbreak-29831844/",
+   "title": "The early meningitis symptoms to look out for after South London outbreak",
+   "published": "2026-12-02T09:12:34Z",
+   "author": "Charlie Sawyer",
+   "categories": [
+    "Health",
+    "Lifestyle",
+    "Health Advice",
+    "Health News",
+    "Meningitis",
+    "NHS"
+   ],
+   "summary": "Meningitis can be a deadly infection if left untreated.",
+   "image": null,
+   "first_seen": "2026-12-02T10:40:27.550489Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/roman-kemp-tricked-reading-amazing-prank-michael-caine-tribute-live-tv-29831744/",
+   "title": "Roman Kemp tricked into reading ‘amazing’ prank Michael Caine tribute on The One Show",
+   "published": "2026-12-02T09:11:21Z",
+   "author": "Tom Percival",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Michael Caine",
+    "Roman Kemp",
+    "The One Show"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-02T10:40:27.550489Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/huw-edwards-angry-meltdown-channel-4-pull-controversial-documentary-29831734/",
+   "title": "Huw Edwards has angry meltdown after Channel 4 pulls controversial documentary",
+   "published": "2026-12-02T08:01:25Z",
+   "author": "Tom Percival",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Channel 4",
+    "Huw Edwards"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-02T10:40:27.550489Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/disrupted-travel-routes-revealed-90-flood-alerts-warnings-issued-across-uk-29831737/",
+   "title": "All disrupted travel routes revealed after 38 flood alerts and warnings issued across UK",
+   "published": "2026-12-02T07:59:39Z",
+   "author": "Josh Milton",
+   "categories": [
+    "News",
+    "UK",
+    "Met Office",
+    "Rain",
+    "UK weather",
+    "Wales"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-02T10:40:27.550489Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/killed-rachel-confirmed-coronation-street-christinas-jaw-drops-shock-29830989/",
+   "title": "Who killed Rachel confirmed in Coronation Street as Christina’s jaw drops in shock",
+   "published": "2026-12-02T07:30:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Amy Robbins",
+    "Anya Dewin",
+    "Christina Boyd",
+    "Lucy Parkinson",
+    "Tim Metcalfe"
+   ],
+   "summary": "A major twist as the real killer is revealed.",
+   "image": null,
+   "first_seen": "2026-12-02T10:40:27.550489Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/family-ripped-apart-teen-pregnancy-new-coronation-street-spoilers-reveal-29831588/",
+   "title": "Family ripped apart by teen pregnancy as new Coronation Street spoilers reveal all",
+   "published": "2026-12-02T07:00:00Z",
+   "author": "Duncan Lindsay",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Fiz Dobbs",
+    "Ross Wilkes"
+   ],
+   "summary": "Fiz is in for a shock, Ross gets worse and Debbie and Bernie make a decision",
+   "image": null,
+   "first_seen": "2026-12-02T10:40:27.550489Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/struggling-62million-arsenal-start-told-leave-january-transfer-window-29830829/",
+   "title": "Struggling £62million Arsenal star told to leave in January transfer window",
+   "published": "2026-12-02T07:00:00Z",
+   "author": "James Goldman",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Arsenal transfer news",
+    "Transfer News and Rumours",
+    "Viktor Gyokeres"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-02T10:40:27.550489Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/europes-best-christmas-markets-mulled-wine-ice-rinks-flights-15-29744954/",
+   "title": "Europe’s best Christmas markets with mulled wine, ice rinks and flights from £15",
+   "published": "2026-12-02T07:00:00Z",
+   "author": "Sophie-May Williams",
+   "categories": [
+    "Lifestyle",
+    "Travel",
+    "Austria",
+    "Christmas",
+    "Czechia",
+    "Europe Travel",
+    "France",
+    "Germany",
+    "Hungary",
+    "Travel Inspiration"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-02T10:40:27.550489Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/gary-explodes-ross-violent-coronation-street-showdown-29820615/",
+   "title": "Gary explodes at Ross in violent Coronation Street showdown with massive consequences",
+   "published": "2026-12-02T07:00:00Z",
+   "author": "Jon Boam",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Gary Windass",
+    "Ian Burfield",
+    "Maria Connor",
+    "Mikey North",
+    "Ross Wilkes",
+    "Samia Longchambon"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-02T10:40:27.550489Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/rape-suspects-will-now-named-groundbreaking-new-database-handed-police-29829818/",
+   "title": "Rape suspects will now be named on ‘groundbreaking’ new database and handed to police",
+   "published": "2026-12-02T07:00:00Z",
+   "author": "Luke Alsford",
+   "categories": [
+    "News",
+    "UK",
+    "Crime News",
+    "Sexual Violence",
+    "This is Not Right"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-02T10:40:27.550489Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/three-man-utd-changes-mauricio-pochettino-must-make-newcastle-tonight-29830926/",
+   "title": "The three Man Utd changes Mauricio Pochettino must make against Newcastle tonight",
+   "published": "2026-12-02T07:00:00Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Football",
+    "Sport",
+    "Bryan Mbeumo",
+    "Kobbie Mainoo",
+    "Manchester United",
+    "Matheus Cunha",
+    "Mauricio Pochettino",
+    "Newcastle United",
+    "Premier League",
+    "Senne Lammens",
+    "Youri Tielemans"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-02T10:40:27.550489Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/denises-decision-eastenders-leaves-jack-stunned-end-everything-29819350/",
+   "title": "Denise’s decision in EastEnders leaves Jack stunned and could end everything",
+   "published": "2026-12-02T07:00:00Z",
+   "author": "Joshua Halm",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Denise Fox",
+    "Diane Parish",
+    "Jack Branning",
+    "Scott Maslen"
+   ],
+   "summary": "Is this a terrible mistake?",
+   "image": null,
+   "first_seen": "2026-12-02T10:40:27.550489Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/emmerdales-joe-saved-unexpected-hero-last-hour-29821056/",
+   "title": "Emmerdale’s Joe saved by very unexpected hero at the last hour",
+   "published": "2026-12-02T07:00:00Z",
+   "author": "Katie Baillie",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Joe Tate",
+    "Michael Parr",
+    "Ned Porteous",
+    "Ross Barton"
+   ],
+   "summary": "Not sure he deserves it tbh.",
+   "image": null,
+   "first_seen": "2026-12-02T10:40:27.550489Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/9-best-christmas-duvet-covers-make-bedroom-feel-festive-this-winter-29813045/",
+   "title": "The best Christmas bedding to shop now for the ultimate cosy festive bedroom",
+   "published": "2026-12-02T07:00:00Z",
+   "author": "Scott Da Silva-Wells",
+   "categories": [
+    "Lifestyle",
+    "Shopping",
+    "Christmas",
+    "Christmas gifts",
+    "dream home",
+    "Mariah Carey",
+    "Santa Claus"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-02T10:40:27.550489Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/high-profile-premier-league-footballer-among-clients-uk-test-scam-ring-busted-cops-29830645/",
+   "title": "High-profile Premier League footballer among clients of UK test scam ring busted by cops",
+   "published": "2026-12-02T06:00:00Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "UK",
+    "Crime News",
+    "Immigration",
+    "London",
+    "Premier League"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-02T10:40:27.550489Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/this-quickest-way-decongest-wake-not-blowing-nose-29704527/",
+   "title": "This is the quickest way to decongest when you wake up — it’s not blowing your nose",
+   "published": "2026-12-02T06:00:00Z",
+   "author": "Alice Giddings",
+   "categories": [
+    "Health",
+    "Lifestyle",
+    "Health Advice",
+    "Wellness",
+    "Winter"
+   ],
+   "summary": "Blowing your nose is a no no.",
+   "image": null,
+   "first_seen": "2026-12-02T10:40:27.550489Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/02/daily-horoscope-december-2-2026-predictions-star-sign-29831274/",
+   "title": "Daily horoscope December 2, 2026: Today’s predictions for your star sign",
+   "published": "2026-12-02T00:01:00Z",
+   "author": "Patrick Arundell",
+   "categories": [
+    "Horoscopes",
+    "Lifestyle",
+    "Aquarius",
+    "Aries",
+    "Astrology",
+    "Cancer (star sign)",
+    "Capricorn",
+    "Gemini",
+    "Leo",
+    "Libra",
+    "Pisces",
+    "Sagittarius",
+    "Scorpio",
+    "Taurus",
+    "Virgo"
+   ],
+   "summary": "Read today’s horoscope for November 30, 2026, with star sign forecasts and links to personalised daily readings.",
+   "image": null,
+   "first_seen": "2026-12-02T10:40:27.550489Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/01/emmerdale-star-admits-marlon-threatened-kev-29804562/",
    "title": "Emmerdale star admits Marlon is very threatened by Kev",
@@ -36,7 +391,7 @@
   },
   {
    "link": "https://metro.co.uk/2026/12/01/uk-military-base-used-nato-lockdown-suspicious-package-29831669/",
-   "title": "UK military base used by Nato in lockdown after ‘suspicious package’",
+   "title": "UK base used by Nato locked down after ‘chemical substance’ found",
    "published": "2026-12-01T20:44:54Z",
    "author": "Noora Mykkanen",
    "categories": [
