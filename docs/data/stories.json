@@ -1,10 +1,179 @@
 {
- "generated_at": "2026-12-03T13:47:53.950414Z",
+ "generated_at": "2026-12-03T16:38:50.745558Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 903,
+ "count": 913,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/03/wayne-rooney-doesnt-deserve-win-im-a-celebrity-29834476/",
+   "title": "Wayne Rooney doesn’t deserve to win I’m A Celebrity",
+   "published": "2026-12-03T16:30:00Z",
+   "author": "Adam Miller",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "AJ Odudu",
+    "I'm A Celebrity",
+    "Joanna Page",
+    "Leigh Francis",
+    "Mariella Frostrup",
+    "Wayne Rooney"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-03T16:38:50.745558Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/03/david-beckham-names-dream-man-utd-signing-hes-exceptional-player-29834926/",
+   "title": "David Beckham names his dream Man Utd signing: ‘He’s an exceptional player’",
+   "published": "2026-12-03T16:28:43Z",
+   "author": "Metro Sport Reporter",
+   "categories": [
+    "Football",
+    "Sport",
+    "David Beckham",
+    "Jude Bellingham",
+    "Manchester United",
+    "Mauricio Pochettino",
+    "Premier League"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-03T16:38:50.745558Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/03/bbc-reinstates-axed-one-show-episode-edit-trans-ally-shirt-29834811/",
+   "title": "BBC reinstates axed The One Show episode with edit to trans ally shirt",
+   "published": "2026-12-03T15:32:43Z",
+   "author": "Rebecca Cook",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "BBC",
+    "LGBTQ+",
+    "Sophie Willan",
+    "The One Show",
+    "Transgender"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-03T16:38:50.745558Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/03/piers-morgan-demands-channel-4-salvage-dignity-air-huw-edwards-documentary-29834608/",
+   "title": "Piers Morgan demands Channel 4 ‘salvage dignity’ and air Huw Edwards documentary",
+   "published": "2026-12-03T15:30:01Z",
+   "author": "Rebecca Cook",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Channel 4",
+    "Huw Edwards",
+    "Piers Morgan"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-03T16:38:50.745558Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/03/thousands-people-london-without-water-incident-postcodes-affected-29834739/",
+   "title": "Thousands of people in London without water after incident – all the postcodes affected",
+   "published": "2026-12-03T15:17:26Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News",
+    "UK",
+    "London"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-03T16:38:50.745558Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/03/spotifys-audio-twins-anonymous-just-given-us-a-glimmer-hope-29834027/",
+   "title": "Spotify’s audio twins are anonymous — but have they just given us a glimmer of hope?",
+   "published": "2026-12-03T14:41:53Z",
+   "author": "Charlie Sawyer",
+   "categories": [
+    "Lifestyle",
+    "Dating",
+    "Relationships",
+    "Spotify",
+    "Trends"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-03T16:38:50.745558Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/03/plenty-fish-fraudster-took-8-000-womans-banking-app-minutes-date-asda-car-park-29834068/",
+   "title": "Plenty of Fish fraudster took £8,000 from woman’s banking app minutes into date at Asda car park",
+   "published": "2026-12-03T14:36:03Z",
+   "author": "Julia Roberts",
+   "categories": [
+    "News",
+    "UK",
+    "Court",
+    "Crime News",
+    "Kent"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-03T16:38:50.745558Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/03/real-reason-cole-palmer-annoyed-xabi-alonso-revealed-29834406/",
+   "title": "Emmanuel Petit reveals the reason Cole Palmer is ‘annoyed’ with Xabi Alonso",
+   "published": "2026-12-03T14:09:15Z",
+   "author": "Metro Sport Reporter",
+   "categories": [
+    "Football",
+    "Sport",
+    "Chelsea FC",
+    "Cole Palmer",
+    "Xabi Alonso"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-03T16:38:50.745558Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/03/month-sun-costs-just-23-a-night-29834514/",
+   "title": "Major airline launches month-long holidays to Turkey, Spain and beyond for £23 a night",
+   "published": "2026-12-03T14:04:28Z",
+   "author": "Sarah Ingram",
+   "categories": [
+    "Lifestyle",
+    "Travel",
+    "easyJet",
+    "Greece",
+    "Malta",
+    "Morocco",
+    "Portugal",
+    "Spain",
+    "Travel News",
+    "Turkey"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-03T16:38:50.745558Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/03/fart-fetishes-among-fastest-growing-desires-smellier-better-29833060/",
+   "title": "Eproctophilia is the ‘gross’ sexual fetish that will dominate in 2027",
+   "published": "2026-12-03T14:00:00Z",
+   "author": "Charlie Sawyer",
+   "categories": [
+    "Lifestyle",
+    "Sex",
+    "Dating",
+    "fetish"
+   ],
+   "summary": "Love really is in the air.",
+   "image": null,
+   "first_seen": "2026-12-03T16:38:50.745558Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/03/arsenal-make-transfer-offer-brazil-wonderkid-ahead-man-city-29834478/",
    "title": "Arsenal make transfer offer for Brazil wonderkid ahead of Man City",
@@ -45,7 +214,8 @@
    "author": "Noora Mykkanen",
    "categories": [
     "Entertainment",
-    "Showbiz"
+    "Showbiz",
+    "Sexual harassment"
    ],
    "summary": "He will address the allegations publicly tonight.",
    "image": null,
@@ -60,6 +230,7 @@
     "News",
     "UK",
     "Christmas",
+    "Homelessness",
     "Housing",
     "London"
    ],
