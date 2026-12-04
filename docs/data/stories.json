@@ -1,10 +1,373 @@
 {
- "generated_at": "2026-12-03T16:38:50.745558Z",
+ "generated_at": "2026-12-04T09:11:48.791841Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 913,
+ "count": 934,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/04/mystery-emergency-serious-consequences-putins-secretive-nuke-research-centre-29835417/",
+   "title": "Mystery emergency with ‘serious consequences’ at Putin’s secretive nuke research centre",
+   "published": "2026-12-04T09:02:35Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "World",
+    "Nuclear Power",
+    "Russia",
+    "Vladimir Putin"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-04T09:11:48.791841Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/04/alan-smith-reveals-area-concern-arsenal-ahead-tottenham-derby-showdown-29835416/",
+   "title": "Alan Smith reveals ‘area of concern’ for Arsenal ahead of Tottenham derby showdown",
+   "published": "2026-12-04T09:01:10Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Bruno Guimaraes",
+    "Declan Rice",
+    "Mikel Arteta",
+    "Premier League",
+    "Tottenham Hotspur"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-04T09:11:48.791841Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/04/mariella-frostrup-dropped-itv-im-a-celeb-interview-wellbeing-fears-29835361/",
+   "title": "Mariella Frostrup dropped from ITV I’m A Celeb interview over wellbeing fears",
+   "published": "2026-12-04T08:45:01Z",
+   "author": "Tom Percival",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "AJ Odudu",
+    "I'm A Celebrity",
+    "Mariella Frostrup"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-04T09:11:48.791841Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/04/mum-kept-diary-family-starved-death-made-bizarre-amazon-orders-29835362/",
+   "title": "Mum who kept diary while family starved to death made bizarre Amazon orders",
+   "published": "2026-12-04T08:23:19Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "US",
+    "Crime News"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-04T09:11:48.791841Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/04/two-major-emmerdale-lives-line-next-weeks-spoilers-reveal-29833678/",
+   "title": "Two major Emmerdale lives on the line as next week’s spoilers reveal all",
+   "published": "2026-12-04T07:00:00Z",
+   "author": "Duncan Lindsay",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Belle Dingle",
+    "Eden Taylor-Draper",
+    "James Chase",
+    "Joe Tate",
+    "Ned Porteous",
+    "Tom King"
+   ],
+   "summary": "All your big spoilers for next week",
+   "image": null,
+   "first_seen": "2026-12-04T09:11:48.791841Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/04/three-exits-one-return-rock-eastenders-next-weeks-spoilers-reveal-29833672/",
+   "title": "Three exits and one return rock EastEnders as next week’s spoilers reveal all",
+   "published": "2026-12-04T07:00:00Z",
+   "author": "Duncan Lindsay",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Denise Fox",
+    "Diane Parish",
+    "Jack Branning",
+    "Jake Wood",
+    "Kellie Bright",
+    "Linda Carter"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-04T09:11:48.791841Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/04/lewis-emmerdale-christmas-exit-story-confirmed-bradley-riches-departs-29823068/",
+   "title": "Lewis’ Emmerdale Christmas exit story confirmed as Bradley Riches departs",
+   "published": "2026-12-04T07:00:00Z",
+   "author": "Joshua Halm",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Bradley Riches",
+    "Chris Coghill",
+    "Kev Barton",
+    "Lewis Barton"
+   ],
+   "summary": "It's goodbye to Lewis...or is it?",
+   "image": null,
+   "first_seen": "2026-12-04T09:11:48.791841Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/04/love-boyfriend-no-idea-wild-sexual-fantasies-really-29830659/",
+   "title": "I love my boyfriend but he has no idea how wild my sexual fantasies really are",
+   "published": "2026-12-04T05:00:00Z",
+   "author": "Alice Giddings",
+   "categories": [
+    "Lifestyle",
+    "Sex",
+    "Dating",
+    "How I Do It",
+    "Relationships",
+    "Sex Positions"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-04T09:11:48.791841Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/04/the-muppet-christmas-carol-is-the-best-film-michael-caine-ever-made-29834621/",
+   "title": "The Muppet Christmas Carol is the best film Michael Caine ever made",
+   "published": "2026-12-04T05:00:00Z",
+   "author": "Tori Brazier",
+   "categories": [
+    "Entertainment",
+    "Film",
+    "A Christmas Carol",
+    "Charles Dickens",
+    "Christmas films",
+    "Jim Henson",
+    "Michael Caine",
+    "The Muppets",
+    "US Showbiz news"
+   ],
+   "summary": "There goes Mr Humbug!",
+   "image": null,
+   "first_seen": "2026-12-04T09:11:48.791841Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/04/daily-horoscope-december-4-2026-predictions-star-sign-29833411/",
+   "title": "Daily horoscope December 4, 2026: Today’s predictions for your star sign",
+   "published": "2026-12-04T00:01:00Z",
+   "author": "Patrick Arundell",
+   "categories": [
+    "Horoscopes",
+    "Lifestyle",
+    "Aquarius",
+    "Aries",
+    "Astrology",
+    "Cancer (star sign)",
+    "Capricorn",
+    "Gemini",
+    "Leo",
+    "Libra",
+    "Pisces",
+    "Sagittarius",
+    "Scorpio",
+    "Taurus",
+    "Virgo"
+   ],
+   "summary": "Find your December 4, 2026 horoscope for every star sign, with guidance on healing, confidence, love and money—read your forecast now.",
+   "image": null,
+   "first_seen": "2026-12-04T09:11:48.791841Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/03/major-update-debbies-final-christmas-top-secret-plans-revealed-29823638/",
+   "title": "Major update on Debbie’s final Christmas as top secret plans are revealed",
+   "published": "2026-12-03T22:00:00Z",
+   "author": "Jon Boam",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Carl Webster",
+    "Debbie Webster",
+    "Ronnie Bailey",
+    "Sue Devaney",
+    "Vinta Morgan"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-04T09:11:48.791841Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/03/crocodile-mauls-tourist-tries-drag-underwater-29835151/",
+   "title": "Crocodile mauls tourist and tries to drag him underwater",
+   "published": "2026-12-03T20:52:10Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News",
+    "World",
+    "Mexico"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-04T09:11:48.791841Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/03/police-come-lucy-christina-attack-coronation-street-spoilers-reveal-next-29834541/",
+   "title": "Police come for Lucy after Christina attack as Coronation Street spoilers reveal what happens next",
+   "published": "2026-12-03T19:45:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Amy Robbins",
+    "Anya Dewin",
+    "Christina Boyd",
+    "George Shuttleworth",
+    "Lucy Parkinson"
+   ],
+   "summary": "Another big secret spells more devastation.",
+   "image": null,
+   "first_seen": "2026-12-04T09:11:48.791841Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/03/tom-caught-arrested-a-dark-twist-follows-emmerdale-spoilers-reveal-next-29834340/",
+   "title": "Tom caught and arrested but a dark twist follows as Emmerdale spoilers reveal what’s next",
+   "published": "2026-12-03T19:30:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Belle Dingle",
+    "Eden Taylor-Draper",
+    "James Chase",
+    "Tom King"
+   ],
+   "summary": "The moment we've waited for - but a shock follows.",
+   "image": null,
+   "first_seen": "2026-12-04T09:11:48.791841Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/03/woman-asked-gamers-kill-husbands-world-warcraft-character-go-bed-29834671/",
+   "title": "Woman asked gamers to kill her husband’s World of Warcraft character so he would go to bed",
+   "published": "2026-12-03T19:09:23Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News",
+    "Weird",
+    "Relationships"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-04T09:11:48.791841Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/03/ned-defeats-sobbing-nicola-gets-much-worse-eastenders-spoilers-reveal-happens-next-29834182/",
+   "title": "Ned defeats Nicola and it gets much worse as EastEnders spoilers reveal what happens next",
+   "published": "2026-12-03T18:05:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Gemma Hawkins",
+    "Jamie Bamber",
+    "Laura Doddington",
+    "Ned Hawkins",
+    "Nicola Mitchell",
+    "Rose Hawkins"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-04T09:11:48.791841Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/03/fa-make-decision-bruno-fernandes-punishment-post-newcastle-bust-up-29834991/",
+   "title": "FA make decision on Bruno Fernandes punishment after post-Newcastle bust-up",
+   "published": "2026-12-03T17:58:53Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Football",
+    "Sport",
+    "Bruno Fernandes",
+    "Manchester United",
+    "Newcastle United",
+    "Premier League"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-04T09:11:48.791841Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/03/hypergamy-depressing-dating-philosophy-teen-boys-embracing-29834017/",
+   "title": "Hypergamy is the ‘depressing’ dating philosophy teen boys are embracing",
+   "published": "2026-12-03T17:02:47Z",
+   "author": "Alice Giddings",
+   "categories": [
+    "Lifestyle",
+    "Sex",
+    "Dating",
+    "Men",
+    "Parenting",
+    "Relationships"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-04T09:11:48.791841Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/03/sir-david-jason-revealed-household-name-facing-allegations-sexual-abuse-29834524/",
+   "title": "Sir David Jason revealed as household name facing allegations of sexual abuse",
+   "published": "2026-12-03T16:50:03Z",
+   "author": "Alana Anderson",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "David Jason",
+    "Only Fools and Horses"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-04T09:11:48.791841Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/03/foods-can-cant-refreeze-hit-a-power-cut-29832461/",
+   "title": "The foods you can and can’t refreeze if you’re hit by a power cut",
+   "published": "2026-12-03T16:47:39Z",
+   "author": "Jessica Lindsay",
+   "categories": [
+    "Food",
+    "Lifestyle",
+    "Doomsday",
+    "Health Advice"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-04T09:11:48.791841Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/03/long-rush-hour-delays-m25-vehicle-fire-closes-motorway-29834943/",
+   "title": "Long rush hour delays on M25 after vehicle fire closes motorway",
+   "published": "2026-12-03T16:46:28Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News",
+    "UK",
+    "Kent",
+    "M25 motorway",
+    "National Highways"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-04T09:11:48.791841Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/03/wayne-rooney-doesnt-deserve-win-im-a-celebrity-29834476/",
    "title": "Wayne Rooney doesn’t deserve to win I’m A Celebrity",
@@ -78,7 +441,7 @@
   },
   {
    "link": "https://metro.co.uk/2026/12/03/thousands-people-london-without-water-incident-postcodes-affected-29834739/",
-   "title": "Thousands of people in London without water after incident – all the postcodes affected",
+   "title": "Thames Water update after thousands hit by major outage – all the postcodes affected",
    "published": "2026-12-03T15:17:26Z",
    "author": "Noora Mykkanen",
    "categories": [
