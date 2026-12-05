@@ -1,10 +1,138 @@
 {
- "generated_at": "2026-12-05T01:01:32.421606Z",
+ "generated_at": "2026-12-05T09:09:52.776366Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 975,
+ "count": 983,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/05/gary-faces-death-past-coronation-street-villain-29823680/",
+   "title": "Gary faces death as past Coronation Street villain stages terrifying return",
+   "published": "2026-12-05T09:00:00Z",
+   "author": "Jon Boam",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Gary Windass",
+    "Ian Burfield",
+    "Mikey North",
+    "Ross Wilkes"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-05T09:09:52.776366Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/05/lauren-marks-affair-exposed-eastenders-peter-makes-shock-discovery-29832807/",
+   "title": "Lauren and Mark’s affair ‘exposed’ in EastEnders as Peter makes shock discovery",
+   "published": "2026-12-05T09:00:00Z",
+   "author": "Ash Percival",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Jacqueline Jossa",
+    "Lauren Branning",
+    "Mark Fowler Jr",
+    "Peter Beale",
+    "Stephen Aaron-Sipple"
+   ],
+   "summary": "It won’t stay a secret forever…",
+   "image": null,
+   "first_seen": "2026-12-05T09:09:52.776366Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/05/man-jailed-murder-victim-put-coma-got-lung-cancer-died-29836862/",
+   "title": "Man jailed for murder after victim he put into coma got lung cancer and died",
+   "published": "2026-12-05T08:31:17Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "News",
+    "UK",
+    "Crime News",
+    "London"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-05T09:09:52.776366Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/05/115-000-birmingham-studio-apartment-scares-men-29831525/",
+   "title": "What I Own: My £115,000 Birmingham studio apartment scares men",
+   "published": "2026-12-05T08:00:00Z",
+   "author": "Rachel Moss",
+   "categories": [
+    "Lifestyle",
+    "Property",
+    "Interiors",
+    "Property Prices",
+    "What I Own"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-05T09:09:52.776366Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/05/i-star-netflixs-pride-prejudice-olivia-colman-made-cry-set-29820526/",
+   "title": "‘I star in Netflix’s Pride and Prejudice – Olivia Colman made me cry on set’",
+   "published": "2026-12-05T08:00:00Z",
+   "author": "Asyia Iftikhar",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Emma Corrin",
+    "Olivia Colman"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-05T09:09:52.776366Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/05/full-list-lloyds-halifax-banks-shutting-this-month-2027-2-29832355/",
+   "title": "Full list of Lloyds and Halifax banks shutting this month and into 2027",
+   "published": "2026-12-05T08:00:00Z",
+   "author": "Fabio Crispim",
+   "categories": [
+    "News",
+    "UK",
+    "Banking",
+    "Halifax",
+    "Lloyds Banking Group",
+    "Store Closures"
+   ],
+   "summary": "Lloyds Banking Group has confirmed plans to shut 250 locations across its banking network, including Halifax and the Bank of Scotland, throughout 2026 and 2027.",
+   "image": null,
+   "first_seen": "2026-12-05T09:09:52.776366Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/05/rhod-gilbert-reveals-side-effect-cancer-treatment-now-going-away-29836000/",
+   "title": "Rhod Gilbert reveals bizarre side effect of cancer treatment that’s only now going away",
+   "published": "2026-12-05T07:00:00Z",
+   "author": "Tom Percival",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Cancer",
+    "Rhod Gilbert"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-05T09:09:52.776366Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/05/best-christmas-gifts-kids-personalised-jellycats-disney-lego-29813919/",
+   "title": "The best Christmas gifts for kids this year, from Jellycat and LEGO to Bitzee",
+   "published": "2026-12-05T07:00:00Z",
+   "author": "Scott Da Silva-Wells",
+   "categories": [
+    "Lifestyle",
+    "Shopping",
+    "Christmas",
+    "Christmas gifts"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-05T09:09:52.776366Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/05/daily-horoscope-december-5-2026-predictions-star-sign-29836567/",
    "title": "Daily horoscope December 5, 2026: Today’s predictions for your star sign",
