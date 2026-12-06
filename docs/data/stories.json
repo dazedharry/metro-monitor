@@ -1,10 +1,69 @@
 {
- "generated_at": "2026-12-06T00:10:30.871882Z",
+ "generated_at": "2026-12-06T07:41:49.001574Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 1012,
+ "count": 1015,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/06/christmas-jumper-day-coming-best-knits-worth-buying-29814318/",
+   "title": "15 best Christmas jumpers to shop now from M&S, Next, Primark and River Island",
+   "published": "2026-12-06T07:00:00Z",
+   "author": "Scott Da Silva-Wells",
+   "categories": [
+    "Lifestyle",
+    "Shopping",
+    "Christmas",
+    "Fashion",
+    "High Street"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-06T07:41:49.001574Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/06/darkness-the-killers-mr-brightside-a-horrible-toxic-message-29835845/",
+   "title": "The Darkness: ‘The Killers’ Mr Brightside is a horrible, toxic message’",
+   "published": "2026-12-06T07:00:00Z",
+   "author": "Chris Lord",
+   "categories": [
+    "Entertainment",
+    "Music",
+    "Justin Hawkins",
+    "Music Tours",
+    "The Killers"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-06T07:41:49.001574Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/06/weekly-tarot-horoscope-reading-december-7-december-13-2026-29833308/",
+   "title": "Your star sign’s weekly tarot horoscope reading for December 7 to December 13",
+   "published": "2026-12-06T04:00:00Z",
+   "author": "Kerry King",
+   "categories": [
+    "Horoscopes",
+    "Lifestyle",
+    "Aquarius",
+    "Aries",
+    "Astrology",
+    "Cancer (star sign)",
+    "Capricorn",
+    "Gemini",
+    "Leo",
+    "Libra",
+    "Pisces",
+    "Sagittarius",
+    "Scorpio",
+    "Tarot",
+    "Taurus",
+    "Virgo"
+   ],
+   "summary": "Get ready for a new week.",
+   "image": null,
+   "first_seen": "2026-12-06T07:41:49.001574Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/06/daily-horoscope-december-6-2026-predictions-star-sign-29836568/",
    "title": "Daily horoscope December 6, 2026: Today’s predictions for your star sign",
