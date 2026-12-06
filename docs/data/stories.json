@@ -1,10 +1,413 @@
 {
- "generated_at": "2026-12-06T07:41:49.001574Z",
+ "generated_at": "2026-12-06T17:13:20.212429Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 1015,
+ "count": 1040,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/06/kev-marlons-war-takes-unexpected-twist-emmerdale-29832270/",
+   "title": "Kev and Marlon’s war takes an unexpected twist in Emmerdale",
+   "published": "2026-12-06T17:00:00Z",
+   "author": "Katie Baillie",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Chris Coghill",
+    "Mark Charnock",
+    "Marlon Dingle"
+   ],
+   "summary": "Someone’s on course for a knuckle sandwich",
+   "image": null,
+   "first_seen": "2026-12-06T17:13:20.212429Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/06/woman-30-killed-man-fighting-life-ferrari-crash-29837772/",
+   "title": "Woman, 30, killed and man fighting for life after Ferrari crash",
+   "published": "2026-12-06T16:41:42Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-06T17:13:20.212429Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/06/mikel-arteta-explains-william-saliba-didnt-start-tottenham-vs-arsenal-29837767/",
+   "title": "Mikel Arteta explains why William Saliba didn’t start Tottenham vs Arsenal",
+   "published": "2026-12-06T16:33:19Z",
+   "author": "Callum McAvoy",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Ezri Konsa",
+    "Mikel Arteta",
+    "Premier League",
+    "Tottenham Hotspur",
+    "William Saliba"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-06T17:13:20.212429Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/06/gary-neville-names-two-man-utd-stars-must-picked-coventry-win-29837672/",
+   "title": "Gary Neville names the two Man Utd stars who must be picked after Coventry win",
+   "published": "2026-12-06T16:21:09Z",
+   "author": "James Goldman",
+   "categories": [
+    "Football",
+    "Sport",
+    "Manchester United",
+    "Matheus Cunha",
+    "Mauricio Pochettino"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-06T17:13:20.212429Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/06/dad-of-five-38-killed-tragic-cherry-picker-accident-pictured-29837634/",
+   "title": "Dad-of-five, 38, killed in tragic cherry picker accident pictured",
+   "published": "2026-12-06T15:27:17Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-06T17:13:20.212429Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/06/eastenders-kellie-bright-confirms-linda-kills-showdown-29837274/",
+   "title": "EastEnders’ Kellie Bright ‘confirms’ Linda kills again in shock final showdown",
+   "published": "2026-12-06T15:00:00Z",
+   "author": "Duncan Lindsay",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Jake Wood",
+    "Kellie Bright",
+    "Linda Carter",
+    "Max Branning"
+   ],
+   "summary": "Linda strikes again - don't mess with her!",
+   "image": null,
+   "first_seen": "2026-12-06T17:13:20.212429Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/06/eastenders-boss-confirms-stunt-special-episodes-go-off-scale-29833069/",
+   "title": "EastEnders boss ‘confirms’ stunt as special episodes ‘go off the scale’",
+   "published": "2026-12-06T15:00:00Z",
+   "author": "Duncan Lindsay",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Aaron Thiara",
+    "Ben Wadey",
+    "Jake Wood",
+    "Max Branning",
+    "Ravi Gulati"
+   ],
+   "summary": "Ending the year with a bang!",
+   "image": null,
+   "first_seen": "2026-12-06T17:13:20.212429Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/06/eastenders-boss-confirms-big-suki-twist-new-family-secrets-explode-29833165/",
+   "title": "EastEnders boss confirms big Suki Panesar-Unwin twist while new family secrets explode",
+   "published": "2026-12-06T15:00:00Z",
+   "author": "Duncan Lindsay",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Balvinder Sopal",
+    "Ben Wadey",
+    "Eve Panesar-Unwin",
+    "Nicola Mitchell",
+    "Suki Panesar-Unwin"
+   ],
+   "summary": "She's been through a lot - but it's not over!",
+   "image": null,
+   "first_seen": "2026-12-06T17:13:20.212429Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/06/man-city-will-learn-punishment-breaking-premier-league-rules-29837618/",
+   "title": "When Man City will learn punishment for breaking Premier League rules",
+   "published": "2026-12-06T14:12:39Z",
+   "author": "James Goldman",
+   "categories": [
+    "Football",
+    "Sport",
+    "Manchester City FC",
+    "Premier League"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-06T17:13:20.212429Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/06/chelsea-make-final-transfer-decision-estevao-ahead-january-window-29837547/",
+   "title": "Chelsea make final transfer decision on Estevao ahead of January window",
+   "published": "2026-12-06T13:49:28Z",
+   "author": "Metro Transfer News Reporter",
+   "categories": [
+    "Football",
+    "Sport",
+    "Chelsea FC",
+    "Chelsea transfer news",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-06T17:13:20.212429Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/06/athens-riviera-hotel-rooms-89-a-night-review-29762864/",
+   "title": "The Athens Riviera hotel with rooms for £89 a night",
+   "published": "2026-12-06T12:59:00Z",
+   "author": "Alice Murphy",
+   "categories": [
+    "Lifestyle",
+    "Travel",
+    "Athens",
+    "Greece",
+    "Hotels",
+    "Metro Checks In",
+    "Travel Inspiration",
+    "Travel Reviews"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-06T17:13:20.212429Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/06/woman-stabbed-death-inside-home-oxford-29837461/",
+   "title": "Woman stabbed to death inside home in Oxford",
+   "published": "2026-12-06T12:49:26Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News",
+    "UK",
+    "Crime News",
+    "Oxfordshire",
+    "Thames Valley Police"
+   ],
+   "summary": "Residents have been warned of significant police presence.",
+   "image": null,
+   "first_seen": "2026-12-06T17:13:20.212429Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/06/man-axed-sir-david-jasons-captain-tom-risk-averse-schofield-documentary-29837359/",
+   "title": "Man who axed Sir David Jason’s Captain Tom was ‘risk averse after Schofield documentary’",
+   "published": "2026-12-06T12:36:33Z",
+   "author": "Jess Austin",
+   "categories": [
+    "Entertainment",
+    "Showbiz"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-06T17:13:20.212429Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/06/mikel-arteta-makes-arsenal-transfer-guarantee-ahead-january-window-29837427/",
+   "title": "Mikel Arteta makes Arsenal transfer ‘guarantee’ ahead of January window",
+   "published": "2026-12-06T12:11:28Z",
+   "author": "James Goldman",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Arsenal transfer news",
+    "Mikel Arteta",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-06T17:13:20.212429Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/06/avram-glazer-breaks-silence-manchester-united-fan-protests-29837396/",
+   "title": "Avram Glazer responds to claim he is ‘choking the life’ out of Manchester United",
+   "published": "2026-12-06T11:35:01Z",
+   "author": "James Goldman",
+   "categories": [
+    "Football",
+    "Sport"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-06T17:13:20.212429Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/06/stories-queer-hope-joy-brought-back-mine-29816715/",
+   "title": "Stories of Queer Hope and Joy brought back some of mine",
+   "published": "2026-12-06T11:00:00Z",
+   "author": "Sharan Dhaliwal",
+   "categories": [
+    "Lifestyle",
+    "First Person",
+    "Gender",
+    "LGBTQ+",
+    "Real Life"
+   ],
+   "summary": "I was reminded how many people love us.",
+   "image": null,
+   "first_seen": "2026-12-06T17:13:20.212429Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/06/coronation-street-star-reveals-spectacular-debbie-surprise-badly-backfires-29835964/",
+   "title": "Coronation Street star reveals spectacular Debbie surprise badly backfires",
+   "published": "2026-12-06T11:00:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Debbie Webster",
+    "Ronnie Bailey",
+    "Sue Devaney",
+    "Vinta Morgan"
+   ],
+   "summary": "It all goes wrong.",
+   "image": null,
+   "first_seen": "2026-12-06T17:13:20.212429Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/06/mariella-frostrup-asked-husband-whether-a-monster-leaving-im-a-celebrity-29837305/",
+   "title": "Mariella Frostrup asked husband whether she was ‘a monster’ after leaving I’m A Celebrity",
+   "published": "2026-12-06T10:40:53Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "I'm A Celebrity",
+    "Mariella Frostrup"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-06T17:13:20.212429Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/06/man-22-killed-shark-attack-human-remains-broken-surfboard-found-29837306/",
+   "title": "Man, 22, killed in shark attack with ‘human remains and broken surfboard’ found",
+   "published": "2026-12-06T10:07:57Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News",
+    "World",
+    "Australia",
+    "Sharks"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-06T17:13:20.212429Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/06/emmerdales-tom-spirals-explosive-rage-belle-rejects-29831934/",
+   "title": "Emmerdale’s Tom spirals into explosive rage as Belle rejects him",
+   "published": "2026-12-06T09:00:00Z",
+   "author": "Katie Baillie",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Belle Dingle",
+    "Cain Dingle",
+    "Eden Taylor-Draper",
+    "James Chase",
+    "James Hooton",
+    "Jeff Hordley",
+    "Sam Dingle",
+    "Tom King"
+   ],
+   "summary": "Tom still expects to get his way.",
+   "image": null,
+   "first_seen": "2026-12-06T17:13:20.212429Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/06/coronation-streets-sam-deeply-uncomfortable-hope-increases-pressure-sex-29828618/",
+   "title": "Coronation Street’s Sam deeply uncomfortable as Hope increases pressure to have sex",
+   "published": "2026-12-06T09:00:00Z",
+   "author": "Maisie Spackman",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Fiz Dobbs",
+    "Hope Stape",
+    "Sam Blakeman"
+   ],
+   "summary": "Sam just isn't ready.",
+   "image": null,
+   "first_seen": "2026-12-06T17:13:20.212429Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/06/quit-dating-self-esteem-never-better-29818073/",
+   "title": "I quit dating for 10 years and my self-esteem has never been better",
+   "published": "2026-12-06T09:00:00Z",
+   "author": "Naomi Holbrook",
+   "categories": [
+    "Lifestyle",
+    "Sex",
+    "Dating",
+    "First Person",
+    "Real Life",
+    "Relationships",
+    "Romance"
+   ],
+   "summary": "I went cold turkey on all things dating, romance and relationships.",
+   "image": null,
+   "first_seen": "2026-12-06T17:13:20.212429Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/06/denise-shatters-family-eastenders-stopping-cancer-treatment-29827940/",
+   "title": "Denise shatters her family in EastEnders – she is stopping her cancer treatment",
+   "published": "2026-12-06T09:00:00Z",
+   "author": "Calli Kitson",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Denise Fox",
+    "Diane Parish"
+   ],
+   "summary": "The worst news.",
+   "image": null,
+   "first_seen": "2026-12-06T17:13:20.212429Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/06/a-subtle-change-popular-comfort-food-uk-29822767/",
+   "title": "There’s been a subtle change to popular comfort food in the UK",
+   "published": "2026-12-06T08:00:00Z",
+   "author": "Courtney Pochin",
+   "categories": [
+    "Food",
+    "Lifestyle",
+    "Foodie",
+    "Marks & Spencer",
+    "Supermarkets",
+    "Trends"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-06T17:13:20.212429Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/06/another-major-central-london-hub-pedestrianised-mayor-backs-plans-29833374/",
+   "title": "Another major central London hub could be pedestrianised after mayor backs plans",
+   "published": "2026-12-06T08:00:00Z",
+   "author": "Fabio Crispim",
+   "categories": [
+    "News",
+    "UK",
+    "London",
+    "Sadiq Khan",
+    "Westminster"
+   ],
+   "summary": "Regent Street and Piccadilly Circus could be pedestrianised, as Sadiq Khan tells Westminster Council to accelerate plans.",
+   "image": null,
+   "first_seen": "2026-12-06T17:13:20.212429Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/06/christmas-jumper-day-coming-best-knits-worth-buying-29814318/",
    "title": "15 best Christmas jumpers to shop now from M&S, Next, Primark and River Island",
