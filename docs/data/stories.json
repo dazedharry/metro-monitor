@@ -1,10 +1,489 @@
 {
- "generated_at": "2026-12-07T08:24:21.340637Z",
+ "generated_at": "2026-12-07T22:57:04.641091Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 1059,
+ "count": 1088,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/07/im-a-celebrity-2026-winner-lost-words-crowned-king-jungle-29838733/",
+   "title": "I’m A Celebrity 2026 winner lost for words after being crowned King of the Jungle",
+   "published": "2026-12-07T22:38:45Z",
+   "author": "Tom Percival",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "I'm A Celebrity",
+    "Wayne Rooney"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-07T22:57:04.641091Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/im-a-celebrity-fans-stunned-wayne-rooney-completes-hardest-trial-ever-29839688/",
+   "title": "I’m A Celebrity fans stunned after Wayne Rooney completes ‘one of the hardest trials ever’",
+   "published": "2026-12-07T22:03:32Z",
+   "author": "Tom Percival",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "I'm A Celebrity",
+    "ITV",
+    "Wayne Rooney"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-07T22:57:04.641091Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/cindy-crawford-speaks-heartbreak-first-time-since-son-presleys-death-aged-27-29839684/",
+   "title": "Cindy Crawford speaks of heartbreak for the first time since son Presley’s death aged 27",
+   "published": "2026-12-07T20:46:58Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Celebrity Deaths",
+    "Cindy Crawford"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-07T22:57:04.641091Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/police-officers-mocked-sketch-thieves-broke-89-year-olds-home-29839670/",
+   "title": "Police officers mocked over sketch of ‘thieves’ who broke into 89-year-old’s home",
+   "published": "2026-12-07T20:31:14Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "World",
+    "Crime News",
+    "Germany"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-07T22:57:04.641091Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/tv-legend-50-years-life-complete-cast-eastenders-29837997/",
+   "title": "TV legend of 50 of years’ ‘life is complete’ as he is cast in EastEnders",
+   "published": "2026-12-07T20:00:00Z",
+   "author": "Duncan Lindsay",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Ben Wadey",
+    "Laura Doddington",
+    "Nicola Mitchell"
+   ],
+   "summary": "His ultimate role after half a century?",
+   "image": null,
+   "first_seen": "2026-12-07T22:57:04.641091Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/joe-left-die-thea-attack-emmerdale-spoilers-reveal-happens-next-29838765/",
+   "title": "Joe ‘left to die’ after Thea attack as Emmerdale spoilers reveal what happens next",
+   "published": "2026-12-07T19:30:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Chelsea Edge",
+    "DS Thea Ramsden",
+    "Joe Tate",
+    "Ned Porteous"
+   ],
+   "summary": "An ambulance is summoned.",
+   "image": null,
+   "first_seen": "2026-12-07T22:57:04.641091Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/this-londons-skyline-look-2040-new-plans-finally-approved-29839639/",
+   "title": "This is how London’s skyline could look in 2040 after new plans are finally approved",
+   "published": "2026-12-07T19:00:37Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "UK",
+    "London"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-07T22:57:04.641091Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/arsenal-chelsea-man-utd-learn-fa-cup-third-round-opponents-29839643/",
+   "title": "Arsenal, Chelsea and Man Utd learn FA Cup third round opponents",
+   "published": "2026-12-07T18:59:06Z",
+   "author": "James Goldman",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Chelsea FC",
+    "FA Cup",
+    "Leeds United",
+    "Manchester City FC",
+    "Manchester United",
+    "Newcastle United",
+    "Tottenham Hotspur"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-07T22:57:04.641091Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/major-cliff-shocker-neds-huge-secret-exposed-eastenders-spoilers-reveal-next-29839465/",
+   "title": "Major Cliff shocker and Ned’s huge secret exposed as EastEnders spoilers reveal what happens next",
+   "published": "2026-12-07T18:30:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Gemma Hawkins",
+    "Jamie Bamber",
+    "Laura Doddington",
+    "Ned Hawkins",
+    "Nicola Mitchell",
+    "Rose Hawkins"
+   ],
+   "summary": "Picking our jaws up off the floor.",
+   "image": null,
+   "first_seen": "2026-12-07T22:57:04.641091Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/viewers-getting-surprisingly-thirsty-amanda-seyfrieds-crusty-lips-29838655/",
+   "title": "Viewers are getting surprisingly thirsty over Amanda Seyfried’s crusty lips",
+   "published": "2026-12-07T18:20:33Z",
+   "author": "Charlie Sawyer",
+   "categories": [
+    "Lifestyle",
+    "Sex",
+    "Dating",
+    "Relationships"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-07T22:57:04.641091Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/matthew-kelly-joins-eastenders-29839068/",
+   "title": "Who is Matthew Kelly as he joins EastEnders?",
+   "published": "2026-12-07T18:15:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Gemma Hawkins",
+    "Jamie Bamber",
+    "Ned Hawkins",
+    "Nicola Mitchell",
+    "Rose Hawkins"
+   ],
+   "summary": "The well-known star and TV presenter has made his Walford debut.",
+   "image": null,
+   "first_seen": "2026-12-07T22:57:04.641091Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/prisoner-escapes-jail-swapping-places-daughter-15-family-visit-29839581/",
+   "title": "Prisoner escapes jail by swapping places with her daughter, 15, during family visit",
+   "published": "2026-12-07T18:13:40Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "World",
+    "Belgium",
+    "Crime News"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-07T22:57:04.641091Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/old-trafford-will-host-nations-league-final-instead-wembley-29839517/",
+   "title": "Why Old Trafford will host Nations League final instead of Wembley",
+   "published": "2026-12-07T18:07:51Z",
+   "author": "Callum McAvoy",
+   "categories": [
+    "Sport",
+    "England men's football team",
+    "Everton",
+    "France football team",
+    "Manchester United",
+    "Nations League",
+    "Norway",
+    "Old Trafford Stadium",
+    "Sam Fender",
+    "Spain football team",
+    "Wembley Stadium"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-07T22:57:04.641091Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/erling-haaland-sends-clear-message-arsenal-under-fire-star-29839446/",
+   "title": "Erling Haaland sends clear message to Arsenal over under-fire star",
+   "published": "2026-12-07T18:05:26Z",
+   "author": "Metro Sport Reporter",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Erling Haaland",
+    "Martin Odegaard"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-07T22:57:04.641091Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/won-im-a-celebrity-full-list-winners-ahead-2026-final-29838813/",
+   "title": "Who has won I’m A Celebrity before? Full list of winners ahead of 2026 final",
+   "published": "2026-12-07T18:00:00Z",
+   "author": "Robert Oliver",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "00s nostalgia",
+    "Charlie Brooks",
+    "Christopher Biggins",
+    "Danny Jones",
+    "Danny Miller",
+    "Dougie Poynter",
+    "Georgia Toffolo",
+    "I'm A Celebrity",
+    "ITV"
+   ],
+   "summary": "Every King and Queen of the Jungle.",
+   "image": null,
+   "first_seen": "2026-12-07T22:57:04.641091Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/arsenal-join-premier-league-rival-race-sign-ac-milan-forward-29839330/",
+   "title": "Arsenal join Premier League rival in race to sign AC Milan forward",
+   "published": "2026-12-07T17:00:03Z",
+   "author": "Callum McAvoy",
+   "categories": [
+    "Sport",
+    "AC Milan",
+    "Arsenal",
+    "Arsenal transfer news",
+    "Brighton & Hove Albion",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-07T22:57:04.641091Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/banksy-reveals-genius-michael-caine-tribute-london-brick-wall-29839402/",
+   "title": "Banksy reveals ‘genius’ Michael Caine tribute on London brick wall",
+   "published": "2026-12-07T16:47:23Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "UK",
+    "Banksy",
+    "London",
+    "Michael Caine"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-07T22:57:04.641091Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/tube-passengers-including-children-evacuated-onto-tracks-dark-29838828/",
+   "title": "Tube passengers including children evacuated onto tracks in the dark",
+   "published": "2026-12-07T16:24:53Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News",
+    "UK",
+    "British Transport Police",
+    "London",
+    "London Fire Brigade",
+    "London Underground",
+    "Travel News"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-07T22:57:04.641091Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/girl-13-tourettes-put-isolation-school-racist-tic-29838297/",
+   "title": "Girl, 13, with Tourette’s ‘put in isolation’ at school over racist tic",
+   "published": "2026-12-07T16:13:03Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News",
+    "UK",
+    "Health News",
+    "School"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-07T22:57:04.641091Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/microsofts-uk-chief-says-ai-worth-it-despite-risk-human-extinction-29838135/",
+   "title": "Microsoft’s UK chief says AI is ‘worth it’ despite risk",
+   "published": "2026-12-07T16:00:00Z",
+   "author": "Josh Milton",
+   "categories": [
+    "News",
+    "Tech",
+    "Artificial Intelligence",
+    "London",
+    "Microsoft"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-07T22:57:04.641091Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/bbcs-laura-kuenssberg-blasted-disgusting-meghan-markle-tweet-29839191/",
+   "title": "BBC’s Laura Kuenssberg blasted for ‘disgusting’ Meghan Markle tweet",
+   "published": "2026-12-07T15:38:07Z",
+   "author": "Adam Miller",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "BBC",
+    "Laura Kuenssberg",
+    "Meghan Markle Duchess of Sussex",
+    "Robert Jenrick"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-07T22:57:04.641091Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/best-worst-christmas-chocolates-shrinkflation-29838409/",
+   "title": "The best and worst Christmas chocolates for shrinkflation, from Quality Street to Celebrations",
+   "published": "2026-12-07T15:36:42Z",
+   "author": "Jessica Lindsay",
+   "categories": [
+    "Food",
+    "Lifestyle",
+    "Cadbury",
+    "Chocolate",
+    "Christmas",
+    "Climate Change",
+    "Cost of Living",
+    "Mars"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-07T22:57:04.641091Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/people-really-think-banning-traffic-londons-regent-street-29838845/",
+   "title": "‘It’s going to be a nightmare!’ Londoners react to proposed Regent Street traffic ban",
+   "published": "2026-12-07T15:16:00Z",
+   "author": "Will Phillips",
+   "categories": [
+    "News",
+    "UK",
+    "Christmas",
+    "London",
+    "Sadiq Khan"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-07T22:57:04.641091Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/mauricio-pochettino-reveals-kobbie-mainoo-injury-blow-ahead-man-utd-vs-rb-leipzig-29839001/",
+   "title": "Mauricio Pochettino reveals Kobbie Mainoo injury blow ahead of Man Utd vs RB Leipzig",
+   "published": "2026-12-07T15:14:03Z",
+   "author": "Callum McAvoy",
+   "categories": [
+    "Sport",
+    "Champions League",
+    "Crystal Palace",
+    "Kobbie Mainoo",
+    "Manchester United",
+    "Mauricio Pochettino",
+    "Premier League"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-07T22:57:04.641091Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/enzo-maresca-responds-transfer-speculation-erling-haaland-will-leave-man-city-29839009/",
+   "title": "Enzo Maresca responds to transfer speculation Erling Haaland will leave Man City",
+   "published": "2026-12-07T14:44:35Z",
+   "author": "Metro Transfer News Reporter",
+   "categories": [
+    "Sport"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-07T22:57:04.641091Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/family-man-died-apricot-kernel-poisoning-calls-uk-ban-29838542/",
+   "title": "Family of man who died from apricot kernel poisoning calls for UK ban",
+   "published": "2026-12-07T14:36:37Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News",
+    "UK",
+    "Health News",
+    "Inquest"
+   ],
+   "summary": "He wants UK to bring a ban on apricot kernel food supplements.",
+   "image": null,
+   "first_seen": "2026-12-07T22:57:04.641091Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/get-a-free-christmas-tree-moving-house-festive-shutdown-29838939/",
+   "title": "You could get a free Christmas tree if you’re moving house before the festive shutdown",
+   "published": "2026-12-07T14:33:24Z",
+   "author": "Mark Worgan",
+   "categories": [
+    "News",
+    "UK",
+    "Christmas"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-07T22:57:04.641091Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/new-search-mh370-focuses-one-area-may-finally-solve-mystery-29838711/",
+   "title": "New search for MH370 focuses on one area and may finally solve mystery",
+   "published": "2026-12-07T13:55:40Z",
+   "author": "Josh Milton",
+   "categories": [
+    "News",
+    "World",
+    "Malaysia Airlines flight MH370"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-07T22:57:04.641091Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/bizarre-story-giant-christmas-goat-burned-run-shot-29838081/",
+   "title": "Bizarre story of giant Christmas goat which has been burned, run over and shot",
+   "published": "2026-12-07T13:53:04Z",
+   "author": "Mark Worgan",
+   "categories": [
+    "News",
+    "Weird",
+    "Christmas",
+    "Sweden",
+    "Weird news"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-07T22:57:04.641091Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/07/major-eastenders-shocker-character-returns-dead-huge-twist-29838019/",
    "title": "Major EastEnders shocker as character returns from the ‘dead’ in huge twist",
