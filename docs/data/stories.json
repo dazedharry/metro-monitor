@@ -1,10 +1,478 @@
 {
- "generated_at": "2026-12-08T08:16:03.389579Z",
+ "generated_at": "2026-12-08T20:31:34.138626Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 1109,
+ "count": 1138,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/08/huge-graham-twist-confirmed-thea-showdown-emmerdale-spoilers-reveal-next-29841172/",
+   "title": "Huge Graham twist confirmed after Thea showdown as Emmerdale spoilers reveal what’s next",
+   "published": "2026-12-08T19:45:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Andrew Scarborough",
+    "Chelsea Edge",
+    "DS Thea Ramsden",
+    "Graham Foster"
+   ],
+   "summary": "Now that's unexpected!",
+   "image": null,
+   "first_seen": "2026-12-08T20:31:34.138626Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/woman-69-dies-hit-brick-thrown-bus-window-eight-boys-arrested-29841514/",
+   "title": "Woman, 69, dies after being hit by brick thrown through bus window with eight boys arrested",
+   "published": "2026-12-08T19:23:21Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "UK",
+    "Cleveland",
+    "Crime News"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-08T20:31:34.138626Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/boy-13-shouted-allahu-akbar-stabbed-two-pupils-classroom-attack-found-guilty-attempted-murder-29841504/",
+   "title": "Boy, 13, who shouted ‘Allahu Akbar’ as he stabbed two pupils in classroom attack found guilty of attempted murder",
+   "published": "2026-12-08T19:09:33Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-08T20:31:34.138626Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/dead-craig-nightmare-gets-much-worse-eastenders-spoilers-reveal-next-29840618/",
+   "title": "Dead Craig nightmare and it gets much worse as EastEnders spoilers reveal what happens next",
+   "published": "2026-12-08T18:05:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Craig Ingram",
+    "Jack Branning",
+    "Matthew James Bailey",
+    "Phil Mitchell",
+    "Rob Kazinsky",
+    "Scott Maslen",
+    "Sean Slater",
+    "Steve McFadden"
+   ],
+   "summary": "It gets worse.",
+   "image": null,
+   "first_seen": "2026-12-08T20:31:34.138626Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/man-woman-arrested-neglect-boy-4-found-dead-pond-29841432/",
+   "title": "Man and woman arrested over ‘neglect’ after boy, 4, found dead in pond",
+   "published": "2026-12-08T17:34:58Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "UK",
+    "Crime News",
+    "Surrey"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-08T20:31:34.138626Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/surprising-festive-items-forbidden-hand-luggage-29840303/",
+   "title": "The surprising festive items that are forbidden in your hand luggage",
+   "published": "2026-12-08T17:27:10Z",
+   "author": "Jessica Lindsay",
+   "categories": [
+    "Lifestyle",
+    "Travel",
+    "Christmas",
+    "Flights",
+    "Travel Advice"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-08T20:31:34.138626Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/whatever-happened-a-good-old-fashioned-thumbs-29840467/",
+   "title": "Whatever happened to a good, old-fashioned thumbs up?",
+   "published": "2026-12-08T16:52:28Z",
+   "author": "Charlie Sawyer",
+   "categories": [
+    "Lifestyle",
+    "Metro trends",
+    "Social Media",
+    "TikTok",
+    "Trends"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-08T20:31:34.138626Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/masked-gang-blocks-traffic-raiding-lorry-3-800-000-worth-cargo-29840835/",
+   "title": "Masked gang blocks traffic before raiding lorry with £3,800,000-worth of cargo",
+   "published": "2026-12-08T16:38:11Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-08T20:31:34.138626Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/boyfriend-girl-killed-fight-went-mcdonalds-breakfast-lay-dying-29841109/",
+   "title": "Boyfriend of girl stabbed in fight over him went for McDonald’s breakfast as she lay dying",
+   "published": "2026-12-08T16:15:01Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "News",
+    "UK",
+    "Crime News"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-08T20:31:34.138626Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/hundreds-online-drug-rape-networks-sharing-tips-assaulting-women-uncovered-past-year-29841150/",
+   "title": "Hundreds of online drug rape networks sharing tips on assaulting women uncovered in past year",
+   "published": "2026-12-08T16:09:53Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "UK",
+    "Crime News",
+    "Sexual Violence"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-08T20:31:34.138626Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/boy-guilty-murdering-girl-14-found-50-stab-wounds-29841096/",
+   "title": "Boy guilty of murdering girl, 14, who was found with more than 50 stab wounds",
+   "published": "2026-12-08T15:59:25Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News",
+    "UK",
+    "Crime News",
+    "Death",
+    "Wales"
+   ],
+   "summary": "'Our loss has left an unimaginable hole in not only our lives but in the whole community.'",
+   "image": null,
+   "first_seen": "2026-12-08T20:31:34.138626Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/incredible-royal-discovery-made-inside-one-egypts-ancient-pyramids-29839771/",
+   "title": "Incredible royal discovery made inside one of Egypt’s ancient pyramids",
+   "published": "2026-12-08T15:06:48Z",
+   "author": "Mark Worgan",
+   "categories": [
+    "News",
+    "World",
+    "Archaeology",
+    "Egypt",
+    "History"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-08T20:31:34.138626Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/major-uk-music-festival-cancelled-forever-all-good-things-must-come-end-29840915/",
+   "title": "Major UK music festival cancelled forever: ‘All good things must come to an end’",
+   "published": "2026-12-08T14:48:23Z",
+   "author": "Rebecca Cook",
+   "categories": [
+    "Entertainment",
+    "Music",
+    "Glasgow",
+    "Music Festivals",
+    "Scotland"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-08T20:31:34.138626Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/arsenal-sent-william-saliba-transfer-warning-ahead-real-madrid-clash-29840850/",
+   "title": "Arsenal sent William Saliba transfer warning ahead of Real Madrid clash",
+   "published": "2026-12-08T14:27:26Z",
+   "author": "James Goldman",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Arsenal transfer news",
+    "Transfer News and Rumours",
+    "William Saliba"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-08T20:31:34.138626Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/sir-david-jason-addresses-feud-rumours-fools-horses-co-star-29840653/",
+   "title": "Sir David Jason addresses ‘feud’ rumours with Only Fools and Horses co-star Nicholas Lyndhurst",
+   "published": "2026-12-08T14:16:09Z",
+   "author": "Tom Percival",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "BBC",
+    "David Jason",
+    "Nicholas Lyndhurst",
+    "Only Fools and Horses"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-08T20:31:34.138626Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/hero-girl-7-nearly-died-saving-others-southport-attack-awarded-george-cross-29840615/",
+   "title": "Hero girl, 7, who nearly died saving others in Southport attack awarded George Cross",
+   "published": "2026-12-08T14:13:24Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "News",
+    "UK",
+    "Crime News",
+    "Southport"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-08T20:31:34.138626Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/microsoft-warns-world-time-wake-up-ai-slips-beyond-human-control-29840788/",
+   "title": "Microsoft warns humanity it’s time to ‘wake up’ after AI slips beyond human control",
+   "published": "2026-12-08T14:02:34Z",
+   "author": "Josh Milton",
+   "categories": [
+    "News",
+    "Tech",
+    "Artificial Intelligence",
+    "Microsoft"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-08T20:31:34.138626Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/four-deadly-drug-resistant-superbugs-spark-urgent-threat-warning-us-29840355/",
+   "title": "Four deadly drug-resistant superbugs spark ‘urgent threat’ warning in US",
+   "published": "2026-12-08T13:40:13Z",
+   "author": "Josh Milton",
+   "categories": [
+    "News",
+    "US",
+    "Health News",
+    "United States of America"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-08T20:31:34.138626Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/searches-christmas-proposal-surged-5-000-october-november-29840535/",
+   "title": "Searches for ‘Christmas proposal’ surged by 5,000% between October and November",
+   "published": "2026-12-08T13:29:17Z",
+   "author": "Sarah Ingram",
+   "categories": [
+    "News",
+    "UK",
+    "Barcelona",
+    "Berlin",
+    "Budapest",
+    "Edinburgh",
+    "London",
+    "New York",
+    "Paris",
+    "Prague",
+    "Relationships",
+    "Rome",
+    "Venice"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-08T20:31:34.138626Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/nasa-contractor-stole-30-000-moon-rover-wheel-tried-flog-facebook-29839800/",
+   "title": "Nasa contractor stole £30,000 moon rover wheel and tried to flog it on Facebook",
+   "published": "2026-12-08T13:26:09Z",
+   "author": "Hayley Chamberlain",
+   "categories": [
+    "News",
+    "US",
+    "Astronomy",
+    "Nasa",
+    "The Moon"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-08T20:31:34.138626Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/major-airline-cancels-90-uk-flights-popular-european-christmas-destination-29839945/",
+   "title": "Major airline cancels over 90 UK flights to popular European Christmas destination",
+   "published": "2026-12-08T12:44:24Z",
+   "author": "Charlie Sawyer",
+   "categories": [
+    "Lifestyle",
+    "Travel",
+    "Amsterdam",
+    "Christmas",
+    "Flights",
+    "Travel News"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-08T20:31:34.138626Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/coronation-street-confirms-pregnant-test-found-bin-29840150/",
+   "title": "Coronation Street confirms teen who is pregnant in major shock after test is found in the bin",
+   "published": "2026-12-08T12:24:47Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Alan Halsall",
+    "Fiz Dobbs",
+    "Hope Stape",
+    "Isabella Flanagan",
+    "Jennie McAlpine",
+    "Tyrone Dobbs"
+   ],
+   "summary": "An unexpected admission was made.",
+   "image": null,
+   "first_seen": "2026-12-08T20:31:34.138626Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/police-swoop-banksy-tribute-michael-caine-mobbed-fans-29840485/",
+   "title": "Police spotted at Banksy tribute to Michael Caine after it’s mobbed by fans",
+   "published": "2026-12-08T12:15:36Z",
+   "author": "John Dunne",
+   "categories": [
+    "News",
+    "UK",
+    "Arts",
+    "Banksy",
+    "Instagram",
+    "London",
+    "Michael Caine"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-08T20:31:34.138626Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/man-utd-make-final-decision-signing-31million-man-city-flop-january-29840369/",
+   "title": "Man Utd make final decision on signing £31million Man City flop in January",
+   "published": "2026-12-08T12:13:57Z",
+   "author": "Metro Transfer News Reporter",
+   "categories": [
+    "Football",
+    "Sport",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-08T20:31:34.138626Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/alison-hammond-nearly-gives-fans-a-heart-attack-falling-dancing-29840129/",
+   "title": "Alison Hammond ‘nearly gives fans a heart attack’ after falling while dancing",
+   "published": "2026-12-08T11:59:35Z",
+   "author": "Tom Percival",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Alison Hammond"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-08T20:31:34.138626Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/girl-walking-school-no-idea-a-mountain-lion-just-inches-29840193/",
+   "title": "Girl completely oblivious to lion hiding in bushes during walk to school",
+   "published": "2026-12-08T11:59:13Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News",
+    "US",
+    "Animals",
+    "California"
+   ],
+   "summary": "'I don't think the mountain lion thought I looked very tasty.'",
+   "image": null,
+   "first_seen": "2026-12-08T20:31:34.138626Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/bonnie-blues-new-school-sex-workers-tells-women-get-involved-stay-broke-29839925/",
+   "title": "Bonnie Blue’s new school for sex workers tells women to ‘get involved or stay broke’",
+   "published": "2026-12-08T11:57:01Z",
+   "author": "Alice Giddings",
+   "categories": [
+    "Lifestyle",
+    "Sex",
+    "Bonnie Blue",
+    "Lily Phillips",
+    "OnlyFans",
+    "Sex work"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-08T20:31:34.138626Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/ring-child-star-returns-spotlight-genuinely-mind-blowing-career-29840283/",
+   "title": "The Ring child star returns to spotlight with genuinely mind-blowing career",
+   "published": "2026-12-08T11:54:27Z",
+   "author": "Adam Miller",
+   "categories": [
+    "Entertainment",
+    "Film",
+    "00s nostalgia",
+    "Jennifer Love Hewitt",
+    "Naomi Watts"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-08T20:31:34.138626Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/prince-harry-wants-reconciliation-family-william-fall-29839823/",
+   "title": "Prince Harry wants ‘reconciliation’ with family – why did he and William fall out?",
+   "published": "2026-12-08T11:30:00Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News",
+    "UK",
+    "Prince Harry",
+    "Prince William, Prince of Wales",
+    "Royal Family"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-08T20:31:34.138626Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/08/i-take-pictures-bins-cheshire-favourite-29839820/",
    "title": "‘I take pictures of bins in Cheshire – these are my favourite’",
