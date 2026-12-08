@@ -1,10 +1,388 @@
 {
- "generated_at": "2026-12-07T22:57:04.641091Z",
+ "generated_at": "2026-12-08T08:16:03.389579Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 1088,
+ "count": 1109,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/08/i-take-pictures-bins-cheshire-favourite-29839820/",
+   "title": "‘I take pictures of bins in Cheshire – these are my favourite’",
+   "published": "2026-12-08T08:14:18Z",
+   "author": "Will Phillips",
+   "categories": [
+    "News",
+    "Weird",
+    "Cheshire",
+    "Christmas",
+    "Christmas gifts"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-08T08:16:03.389579Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/cesc-fabregas-makes-arsenal-vs-real-madrid-champions-league-prediction-29839738/",
+   "title": "Cesc Fabregas makes Arsenal vs Real Madrid Champions League prediction",
+   "published": "2026-12-08T07:35:20Z",
+   "author": "James Goldman",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Cesc Fabregas",
+    "Champions League",
+    "Real Madrid"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-08T08:16:03.389579Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/i-used-fake-ai-pictures-to-get-my-13-year-old-daughter-mounjaro-29839742/",
+   "title": "‘I used fake AI pictures to get my 13-year-old daughter Mounjaro’",
+   "published": "2026-12-08T07:08:00Z",
+   "author": "Clare O'Reilly",
+   "categories": [
+    "Health",
+    "Lifestyle",
+    "Diet and Weight Loss",
+    "Eating Disorders",
+    "exercise",
+    "Features",
+    "Mental health",
+    "Real Life"
+   ],
+   "summary": "The mum bought them on the internet after lying about who they are for.",
+   "image": null,
+   "first_seen": "2026-12-08T08:16:03.389579Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/coronation-streets-christina-set-save-lucy-take-richie-danger-29829016/",
+   "title": "Coronation Street’s Christina set to save Lucy and take down Richie but she’s in danger",
+   "published": "2026-12-08T07:00:00Z",
+   "author": "Maisie Spackman",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Christina Boyd",
+    "Lucy Parkinson"
+   ],
+   "summary": "Christina might be taking on more than she can handle...",
+   "image": null,
+   "first_seen": "2026-12-08T08:16:03.389579Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/sleeping-a-different-man-every-day-finally-discovered-29745819/",
+   "title": "I was sleeping with a different man every day – then I finally discovered why",
+   "published": "2026-12-08T07:00:00Z",
+   "author": "Sarah Ingram",
+   "categories": [
+    "Lifestyle",
+    "Depression",
+    "Drugs",
+    "Features",
+    "Mental health",
+    "Real Life"
+   ],
+   "summary": "Laura turned to drink and drugs to numb the pain of her undiagnosed condition",
+   "image": null,
+   "first_seen": "2026-12-08T08:16:03.389579Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/devious-joe-uses-sarah-thea-emmerdale-a-murderous-twist-shocks-29832203/",
+   "title": "Devious Joe uses Sarah against Thea in Emmerdale – and a murderous twist shocks",
+   "published": "2026-12-08T07:00:00Z",
+   "author": "Katie Baillie",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Chelsea Edge",
+    "DS Thea Ramsden",
+    "Joe Tate",
+    "Katie Hill",
+    "Ned Porteous",
+    "Sarah Sugden"
+   ],
+   "summary": "Joe wants rid of Thea by any means",
+   "image": null,
+   "first_seen": "2026-12-08T08:16:03.389579Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/stuck-buy-a-skincare-obsessive-tatcha-answer-29838798/",
+   "title": "Beauty fans can save on Tatcha Christmas gift sets worth up to £529",
+   "published": "2026-12-08T07:00:00Z",
+   "author": "Louise Whitbread",
+   "categories": [
+    "Beauty",
+    "Lifestyle",
+    "Beauty Products",
+    "Christmas",
+    "Christmas gifts",
+    "Metro newspaper",
+    "Skincare"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-08T08:16:03.389579Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/well-connected-london-area-modern-homes-a-new-town-centre-29836509/",
+   "title": "The ‘well connected’ London area with modern homes and a new town centre",
+   "published": "2026-12-08T06:00:00Z",
+   "author": "Andrea Dean",
+   "categories": [
+    "Lifestyle",
+    "Property",
+    "London",
+    "Neighbourhood Watch",
+    "Property Prices"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-08T08:16:03.389579Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/best-christmas-candles-make-home-smell-festive-a-budget-29791610/",
+   "title": "From M&S to Asda – the best Christmas candles to make your home smell festive on a budget",
+   "published": "2026-12-08T04:00:00Z",
+   "author": "Louise Whitbread",
+   "categories": [
+    "Lifestyle",
+    "Shopping",
+    "Christmas",
+    "Christmas gifts",
+    "dream home"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-08T08:16:03.389579Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/daily-horoscope-december-8-2026-predictions-star-sign-29839671/",
+   "title": "Daily horoscope December 8, 2026: Today’s predictions for your star sign",
+   "published": "2026-12-08T00:01:00Z",
+   "author": "Patrick Arundell",
+   "categories": [
+    "Horoscopes",
+    "Lifestyle",
+    "Aquarius",
+    "Aries",
+    "Astrology",
+    "Cancer (star sign)",
+    "Capricorn",
+    "Gemini",
+    "Leo",
+    "Libra",
+    "Pisces",
+    "Sagittarius",
+    "Scorpio",
+    "Taurus",
+    "Virgo"
+   ],
+   "summary": "Find your December , 2026 horoscope for every star sign, with guidance on healing, confidence, love and money—read your forecast now.",
+   "image": null,
+   "first_seen": "2026-12-08T08:16:03.389579Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/lucas-hit-devastating-news-ex-dillon-hollyoaks-takes-action-29837982/",
+   "title": "Lucas hit with devastating news about ex Dillon in Hollyoaks – and he takes action",
+   "published": "2026-12-07T23:59:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Hollyoaks",
+    "Soaps",
+    "Dillon Ray",
+    "Lucas Hay",
+    "Nathaniel Dass",
+    "Oscar Curtis"
+   ],
+   "summary": "He is knocked for six.",
+   "image": null,
+   "first_seen": "2026-12-08T08:16:03.389579Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/abigails-true-nature-plain-sight-hollyoaks-moves-dee-dee-family-christmas-29838878/",
+   "title": "Abigail’s true nature in plain sight in Hollyoaks as she moves in on Dee Dee at family Christmas",
+   "published": "2026-12-07T23:59:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Hollyoaks",
+    "Soaps",
+    "Brooke Vincent"
+   ],
+   "summary": "Truly twisted.",
+   "image": null,
+   "first_seen": "2026-12-08T08:16:03.389579Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/emmerdale-stars-return-confirmed-kim-tate-a-big-shock-29837710/",
+   "title": "Emmerdale star’s return ‘confirmed’ as Kim Tate is in for a big shock",
+   "published": "2026-12-07T23:59:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Claire King",
+    "Joe Tate",
+    "Kim Tate",
+    "Ned Porteous"
+   ],
+   "summary": "A big shock in store for Kim.",
+   "image": null,
+   "first_seen": "2026-12-08T08:16:03.389579Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/emmerdale-confirms-christmas-day-death-peril-rocks-village-29837574/",
+   "title": "Emmerdale ‘confirms’ Christmas Day death as peril rocks the village",
+   "published": "2026-12-07T23:59:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Emmerdale",
+    "Soaps"
+   ],
+   "summary": "The Grim Reaper comes calling this Christmas.",
+   "image": null,
+   "first_seen": "2026-12-08T08:16:03.389579Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/carlas-factory-fate-confirmed-coronation-street-may-idris-29829715/",
+   "title": "Carla’s factory fate confirmed in Coronation Street – and it may all be over for Idris",
+   "published": "2026-12-07T23:59:00Z",
+   "author": "Jon Boam",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Alison King",
+    "Brody Michaelis",
+    "Carla Connor-Swain",
+    "Idris Nazir",
+    "Junade Khan"
+   ],
+   "summary": "The war is on.",
+   "image": null,
+   "first_seen": "2026-12-08T08:16:03.389579Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/debbies-tragic-end-nigh-coronation-street-health-suddenly-shatters-29829584/",
+   "title": "Debbie’s tragic end is nigh in Coronation Street as her health suddenly shatters",
+   "published": "2026-12-07T23:59:00Z",
+   "author": "Jon Boam",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Abi Webster",
+    "Carl Webster",
+    "Debbie Webster",
+    "Jonathan Howard",
+    "Ronnie Bailey",
+    "Sally Carman-Duttine",
+    "Sue Devaney",
+    "Vinta Morgan"
+   ],
+   "summary": "Utterly devastating.",
+   "image": null,
+   "first_seen": "2026-12-08T08:16:03.389579Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/christmas-day-terror-coronation-street-sally-tim-face-a-horrifying-outcome-29828774/",
+   "title": "Christmas Day terror in Coronation Street as Sally and Tim face a horrifying outcome",
+   "published": "2026-12-07T23:59:00Z",
+   "author": "Calli Kitson",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Anya Dewin",
+    "Joe Duttine",
+    "Lucy Parkinson",
+    "Sally Dynevor",
+    "Sally Metcalfe",
+    "Tim Metcalfe"
+   ],
+   "summary": "Not a Merry Christmas.",
+   "image": null,
+   "first_seen": "2026-12-08T08:16:03.389579Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/three-iconic-eastenders-families-implode-chaotic-christmas-showdown-29837811/",
+   "title": "Three iconic EastEnders families implode in chaotic Christmas showdown",
+   "published": "2026-12-07T23:59:00Z",
+   "author": "Joshua Halm",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Ian Beale",
+    "Lauren Branning",
+    "Linda Carter",
+    "Mark Fowler Jr",
+    "Max Branning"
+   ],
+   "summary": "Turkey with a side order of lies, deceit and secrets.",
+   "image": null,
+   "first_seen": "2026-12-08T08:16:03.389579Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/belles-horror-emmerdale-tom-springs-action-final-dangerous-act-29837640/",
+   "title": "Belle’s horror in Emmerdale as Tom springs into action for final dangerous act",
+   "published": "2026-12-07T23:59:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Belle Dingle",
+    "Eden Taylor-Draper",
+    "James Chase",
+    "Tom King"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-08T08:16:03.389579Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/maxs-downfall-rocks-eastenders-shots-are-fired-four-special-episodes-29837874/",
+   "title": "Max’s downfall rocks EastEnders as shots ‘are fired’ in four special episodes",
+   "published": "2026-12-07T23:59:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Cindy Beale",
+    "Danny Dyer",
+    "Jake Wood",
+    "Janine Butcher",
+    "Kat Slater",
+    "Kellie Bright",
+    "Lauren Branning",
+    "Linda Carter",
+    "Max Branning",
+    "Mick Carter",
+    "Oscar Branning"
+   ],
+   "summary": "Time to pay, Max.",
+   "image": null,
+   "first_seen": "2026-12-08T08:16:03.389579Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/07/janine-returns-eastenders-major-christmas-twist-mick-truth-exposed-29837821/",
+   "title": "Janine returns to EastEnders for major Christmas twist as Mick truth is ‘exposed’",
+   "published": "2026-12-07T23:59:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Charlie Brooks",
+    "Danny Dyer",
+    "Jake Wood",
+    "Janine Butcher",
+    "Kellie Bright",
+    "Linda Carter",
+    "Max Branning",
+    "Mick Carter"
+   ],
+   "summary": "The truth catches up with Max.",
+   "image": null,
+   "first_seen": "2026-12-08T08:16:03.389579Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/07/im-a-celebrity-2026-winner-lost-words-crowned-king-jungle-29838733/",
    "title": "I’m A Celebrity 2026 winner lost for words after being crowned King of the Jungle",
