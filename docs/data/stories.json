@@ -1,10 +1,214 @@
 {
- "generated_at": "2026-12-08T20:31:34.138626Z",
+ "generated_at": "2026-12-09T05:52:56.632282Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 1138,
+ "count": 1149,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/09/twisted-netflix-thriller-rival-harlan-coben-enters-christmas-tv-war-29841082/",
+   "title": "‘Twisted’ Netflix thriller to rival Harlan Coben enters Christmas TV war",
+   "published": "2026-12-09T05:00:00Z",
+   "author": "Rebecca Cook",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Jamie Dornan",
+    "Netflix",
+    "Thriller movies & TV shows"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-09T05:52:56.632282Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/09/enzo-fernandez-issues-promise-chelsea-ahead-man-city-clash-29841617/",
+   "title": "Enzo Fernandez issues promise to Chelsea ahead of Man City clash",
+   "published": "2026-12-09T02:25:20Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Football",
+    "Sport",
+    "Chelsea FC",
+    "Enzo Fernandez",
+    "Enzo Maresca",
+    "Manchester City FC",
+    "Premier League",
+    "Xabi Alonso"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-09T05:52:56.632282Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/09/jose-mourinho-makes-arsenal-champions-league-prediction-ahead-real-madrid-clash-29841607/",
+   "title": "Jose Mourinho makes Arsenal Champions League prediction ahead of Real Madrid clash",
+   "published": "2026-12-09T01:55:25Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Champions League",
+    "Jose Mourinho",
+    "Mikel Arteta",
+    "Premier League",
+    "Real Madrid"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-09T05:52:56.632282Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/09/daily-horoscope-december-9-2026-predictions-star-sign-29841382/",
+   "title": "Daily horoscope December 9, 2026: Today’s predictions for your star sign",
+   "published": "2026-12-09T00:01:00Z",
+   "author": "Patrick Arundell",
+   "categories": [
+    "Horoscopes",
+    "Lifestyle",
+    "Aquarius",
+    "Aries",
+    "Astrology",
+    "Cancer (star sign)",
+    "Capricorn",
+    "Gemini",
+    "Leo",
+    "Libra",
+    "Pisces",
+    "Sagittarius",
+    "Scorpio",
+    "Taurus",
+    "Virgo"
+   ],
+   "summary": "Find your December 9, 2026 horoscope for every star sign, with guidance on healing, confidence, love and money—read your forecast now.",
+   "image": null,
+   "first_seen": "2026-12-09T05:52:56.632282Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/emmerdale-casts-two-tv-legends-big-coup-bad-news-robert-aaron-29840767/",
+   "title": "Emmerdale casts two TV legends in big coup but it’s bad news for Robert and Aaron",
+   "published": "2026-12-08T23:59:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Aaron Dingle",
+    "Robert Sugden"
+   ],
+   "summary": "What a casting!",
+   "image": null,
+   "first_seen": "2026-12-09T05:52:56.632282Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/gary-neville-claims-arsenal-quickly-win-champions-league-two-liverpool-players-29841550/",
+   "title": "Gary Neville claims Arsenal would ‘quickly’ win Champions League with two Liverpool players",
+   "published": "2026-12-08T23:41:40Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Sport",
+    "Alexander Isak",
+    "Arsenal",
+    "Arsenal transfer news",
+    "Bradley Barcola",
+    "Gary Neville",
+    "Liverpool FC",
+    "Liverpool Transfer News",
+    "Mikel Arteta",
+    "Premier League"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-09T05:52:56.632282Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/dimitar-berbatov-names-two-man-utd-stars-fault-leipzig-goal-lammens-error-29841558/",
+   "title": "Dimitar Berbatov names two Man Utd stars at fault for Leipzig goal after Lammens error",
+   "published": "2026-12-08T23:40:45Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Football",
+    "Sport",
+    "Bruno Fernandes",
+    "Dimitar Berbatov",
+    "Diogo Dalot",
+    "Manchester United",
+    "Senne Lammens"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-09T05:52:56.632282Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/owen-hargreaves-urges-mauricio-pochettino-hand-55m-man-utd-star-first-team-role-29841552/",
+   "title": "Owen Hargreaves urges Mauricio Pochettino to hand £55m Man Utd star first-team role",
+   "published": "2026-12-08T23:00:08Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Football",
+    "Sport",
+    "Champions League",
+    "Manchester United",
+    "Mason Mount",
+    "Mauricio Pochettino",
+    "Owen Hargreaves",
+    "Premier League"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-09T05:52:56.632282Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/coronation-street-christmas-day-shocker-bethanys-baby-secret-detonated-29841113/",
+   "title": "Coronation Street Christmas Day shocker as Bethany’s baby secret detonated",
+   "published": "2026-12-08T22:00:00Z",
+   "author": "Jon Boam",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Bethany Platt",
+    "Lucy Fallon"
+   ],
+   "summary": "The moment Bethan feared.",
+   "image": null,
+   "first_seen": "2026-12-09T05:52:56.632282Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/mauricio-pochettino-reveals-chelsea-interest-83m-arsenal-transfer-target-29841535/",
+   "title": "Mauricio Pochettino reveals Chelsea interest in £83m Arsenal transfer target",
+   "published": "2026-12-08T21:13:48Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Arsenal transfer news",
+    "Chelsea FC",
+    "Chelsea transfer news",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Mauricio Pochettino",
+    "Premier League",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-09T05:52:56.632282Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/08/bbc-breakfast-star-reveals-four-toes-amputated-suffering-frostbite-29841537/",
+   "title": "BBC Breakfast star reveals she’s had four toes amputated after suffering frostbite",
+   "published": "2026-12-08T20:45:02Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Louise Minchin"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-09T05:52:56.632282Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/08/huge-graham-twist-confirmed-thea-showdown-emmerdale-spoilers-reveal-next-29841172/",
    "title": "Huge Graham twist confirmed after Thea showdown as Emmerdale spoilers reveal what’s next",
