@@ -1,10 +1,489 @@
 {
- "generated_at": "2026-12-11T03:34:36.296285Z",
+ "generated_at": "2026-12-11T20:58:41.407913Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 1234,
+ "count": 1264,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/11/moment-mum-stops-man-trying-snatch-girl-3-london-street-29847165/",
+   "title": "Moment mum stops man from trying to snatch girl, 3, on London street",
+   "published": "2026-12-11T19:54:05Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "UK",
+    "Crime News",
+    "London"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-11T20:58:41.407913Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/11/ross-revenge-jake-ruby-baby-coronation-street-spoilers-reveal-happens-next-29846563/",
+   "title": "Ross’ twisted revenge on Jake after Ruby baby news as Coronation Street spoilers reveal what happens next",
+   "published": "2026-12-11T19:30:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Gary Windass",
+    "Ian Burfield",
+    "Mikey North",
+    "Ross Wilkes"
+   ],
+   "summary": "He sinks to a shocking new low.",
+   "image": null,
+   "first_seen": "2026-12-11T20:58:41.407913Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/11/ryanair-data-breach-sees-500-000-passengers-data-stolen-29847155/",
+   "title": "Ryanair data breach sees 500,000 passengers’ data stolen",
+   "published": "2026-12-11T18:30:04Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "Tech",
+    "Ryanair"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-11T20:58:41.407913Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/11/sex-a-much-older-woman-changed-relationship-body-29845853/",
+   "title": "I had sex with a much older woman – it changed my relationship with my body",
+   "published": "2026-12-11T18:00:00Z",
+   "author": "Sydney Summers",
+   "categories": [
+    "Lifestyle",
+    "Sex",
+    "Body Image",
+    "LGBTQ+"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-11T20:58:41.407913Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/11/doctor-foster-season-3-goes-weird-extreme-places-29846890/",
+   "title": "Doctor Foster season 3 goes to ‘weird and extreme places’",
+   "published": "2026-12-11T18:00:00Z",
+   "author": "Rebecca Cook",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "BBC",
+    "Suranne Jones"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-11T20:58:41.407913Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/11/burning-infection-thriving-uk-groins-christmas-29846547/",
+   "title": "The ‘burning’ infection thriving in UK groins over Christmas",
+   "published": "2026-12-11T17:29:45Z",
+   "author": "Jessica Lindsay",
+   "categories": [
+    "Health",
+    "Lifestyle",
+    "Christmas",
+    "Health Advice",
+    "Vagina",
+    "Women"
+   ],
+   "summary": "For some, it's the most painful time of the year.",
+   "image": null,
+   "first_seen": "2026-12-11T20:58:41.407913Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/11/gumtree-website-hacked-account-details-stolen-users-urged-change-passwords-29847085/",
+   "title": "Millions urged to change passwords after major second-hand website hacked",
+   "published": "2026-12-11T16:54:28Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "Tech"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-11T20:58:41.407913Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/11/this-is-how-much-water-you-should-drink-every-day-based-on-your-age-29846892/",
+   "title": "This is how much water you should drink every day, based on your age",
+   "published": "2026-12-11T16:20:30Z",
+   "author": "Courtney Pochin",
+   "categories": [
+    "Health",
+    "Lifestyle",
+    "Children",
+    "Drinks",
+    "Health Advice",
+    "Teenager"
+   ],
+   "summary": "Go fill up your cup!",
+   "image": null,
+   "first_seen": "2026-12-11T20:58:41.407913Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/11/inside-tyson-paris-furys-lavish-8-000-000-isle-man-mansion-29846694/",
+   "title": "Inside Tyson and Paris Fury’s lavish £8,000,000 Isle of Man mansion",
+   "published": "2026-12-11T16:09:58Z",
+   "author": "Tom Percival",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Paris Fury",
+    "Tyson Fury"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-11T20:58:41.407913Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/11/girl-14-rescued-neighbours-saw-rapist-drag-screaming-home-29846729/",
+   "title": "Girl, 14, rescued after neighbours saw rapist drag her screaming into his home",
+   "published": "2026-12-11T15:49:41Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "News",
+    "UK",
+    "Crime News"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-11T20:58:41.407913Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/11/prolific-lego-thief-stole-asda-tried-hiding-police-a-sofa-29846754/",
+   "title": "Prolific Lego thief who stole from Asda tried hiding from police in a sofa",
+   "published": "2026-12-11T15:39:13Z",
+   "author": "Will Phillips",
+   "categories": [
+    "News",
+    "UK",
+    "Asda",
+    "Crime News",
+    "LEGO",
+    "Tesco"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-11T20:58:41.407913Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/11/alison-hammond-forced-apologise-jason-momoas-sweary-rant-this-morning-29846576/",
+   "title": "Alison Hammond forced to apologise after Jason Momoa’s sweary rant on This Morning",
+   "published": "2026-12-11T15:08:59Z",
+   "author": "Tom Percival",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "ITV",
+    "Jason Momoa",
+    "This Morning"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-11T20:58:41.407913Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/11/heartwarming-reason-britains-festive-man-73-55-christmas-trees-home-29846574/",
+   "title": "The heartwarming reason Britain’s most festive man, 73, has 55 Christmas trees in his home",
+   "published": "2026-12-11T15:05:51Z",
+   "author": "Will Phillips",
+   "categories": [
+    "News",
+    "UK",
+    "Christmas"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-11T20:58:41.407913Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/11/mauricio-pochettino-names-two-high-quality-man-utd-academy-stars-ready-debuts-29846605/",
+   "title": "Mauricio Pochettino names two ‘high quality’ Man Utd academy stars ready for debuts",
+   "published": "2026-12-11T15:01:19Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Sport",
+    "Harry Maguire",
+    "Lisandro Martinez",
+    "Manchester United",
+    "Mauricio Pochettino",
+    "Premier League"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-11T20:58:41.407913Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/11/bukayo-saka-injury-update-ahead-arsenal-vs-bournemouth-29846597/",
+   "title": "Bukayo Saka injury update ahead of Arsenal vs Bournemouth",
+   "published": "2026-12-11T14:59:21Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Bukayo Saka",
+    "Mikel Arteta",
+    "Premier League"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-11T20:58:41.407913Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/11/naughty-elves-caught-weeing-outside-someones-home-sneaking-santa-parade-29845656/",
+   "title": "Naughty elves caught weeing outside someone’s home after sneaking out of Santa parade",
+   "published": "2026-12-11T14:58:04Z",
+   "author": "Chris March",
+   "categories": [
+    "News",
+    "Weird",
+    "Charity",
+    "Christmas",
+    "Santa Claus"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-11T20:58:41.407913Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/11/a-runaway-flamingo-roaming-wild-uk-escaping-a-bird-park-29846578/",
+   "title": "There’s a runaway flamingo roaming wild in the UK after escaping a bird park",
+   "published": "2026-12-11T14:30:46Z",
+   "author": "Will Phillips",
+   "categories": [
+    "News",
+    "UK",
+    "Gloucestershire"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-11T20:58:41.407913Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/11/man-attacked-a-hammer-london-road-rage-incident-29846160/",
+   "title": "Man ‘attacked with a hammer’ in London road-rage incident",
+   "published": "2026-12-11T14:04:36Z",
+   "author": "Josh Milton",
+   "categories": [
+    "News",
+    "UK",
+    "London"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-11T20:58:41.407913Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/11/bbc-news-host-eyes-removed-horrible-operation-29846416/",
+   "title": "BBC News host has both of his eyes removed in ‘horrible’ operation",
+   "published": "2026-12-11T14:01:33Z",
+   "author": "Tom Percival",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "BBC"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-11T20:58:41.407913Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/11/arsenal-make-decision-antonio-nusa-transfer-january-window-29846419/",
+   "title": "Arsenal make decision over Antonio Nusa transfer for January window",
+   "published": "2026-12-11T13:47:00Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Arsenal transfer news",
+    "Bundesliga",
+    "Leipzig",
+    "Mikel Arteta",
+    "Premier League",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-11T20:58:41.407913Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/11/alec-baldwin-takes-swipe-late-sir-michael-caine-actors-oscar-win-29846418/",
+   "title": "Alec Baldwin takes swipe at late Sir Michael Caine over actor’s Oscar win",
+   "published": "2026-12-11T13:39:32Z",
+   "author": "Rebecca Cook",
+   "categories": [
+    "Entertainment",
+    "Film",
+    "Alec Baldwin",
+    "Michael Caine",
+    "Tom Cruise"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-11T20:58:41.407913Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/11/its-like-death-star-jp-morgans-plans-giant-glass-pyramid-thames-divides-opinion-29846423/",
+   "title": "Londoners give their verdict on ‘dystopian’ JP Morgan giant glass pyramid plans",
+   "published": "2026-12-11T13:38:25Z",
+   "author": "John Dunne",
+   "categories": [
+    "News",
+    "UK",
+    "Canary Wharf",
+    "Harrison Ford",
+    "London",
+    "Star Wars"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-11T20:58:41.407913Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/11/joao-pedro-injury-update-three-chelsea-stars-ruled-man-city-clash-29846333/",
+   "title": "Joao Pedro injury update with three Chelsea stars ruled out of Man City clash",
+   "published": "2026-12-11T13:34:11Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Football",
+    "Sport",
+    "Chelsea FC",
+    "Joao Pedro",
+    "Manchester City FC",
+    "Premier League",
+    "Xabi Alonso"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-11T20:58:41.407913Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/11/boots-selling-a-35-one-size-beauty-bundle-worth-85-29838653/",
+   "title": "Beauty fans can save £50 on this viral ONE/SIZE make-up gift set at Boots",
+   "published": "2026-12-11T13:18:17Z",
+   "author": "Louise Whitbread",
+   "categories": [
+    "Beauty",
+    "Lifestyle",
+    "Beauty Products",
+    "Boots",
+    "Christmas gifts",
+    "Skincare"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-11T20:58:41.407913Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/11/m-s-shoppers-devastated-phenomenal-bakery-item-disappears-a-weeks-29846143/",
+   "title": "M&S shoppers devastated as ‘phenomenal’ bakery item disappears after a few weeks",
+   "published": "2026-12-11T12:59:07Z",
+   "author": "Courtney Pochin",
+   "categories": [
+    "Food",
+    "Lifestyle",
+    "Foodie",
+    "Marks & Spencer",
+    "Supermarkets"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-11T20:58:41.407913Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/11/amanda-holdens-life-fast-lane-29829795/",
+   "title": "Amanda Holden’s life in the fast lane",
+   "published": "2026-12-11T12:56:20Z",
+   "author": "Sarah Gordon",
+   "categories": [
+    "Lifestyle",
+    "Travel"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-11T20:58:41.407913Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/11/10-video-games-lying-around-uk-homes-worth-16-000-29845867/",
+   "title": "10 video games lying around in UK homes that are worth up to £16,000 each",
+   "published": "2026-12-11T12:46:34Z",
+   "author": "Jessica Lindsay",
+   "categories": [
+    "Lifestyle",
+    "Money",
+    "eBay",
+    "FIFA (Video Game)",
+    "Grand Theft Auto",
+    "Making Money",
+    "Mario",
+    "Money Tips",
+    "Nintendo",
+    "Pokemon Go",
+    "Sega",
+    "Sony",
+    "The Legend of Zelda"
+   ],
+   "summary": "That old copy of Pokémon could fetch you a pretty penny.",
+   "image": null,
+   "first_seen": "2026-12-11T20:58:41.407913Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/11/london-underground-times-square-everyone-competitive-walking-right-now-29845873/",
+   "title": "From the London Underground to Times Square – everyone is ‘competitive walking’ right now",
+   "published": "2026-12-11T12:24:52Z",
+   "author": "Charlie Sawyer",
+   "categories": [
+    "Lifestyle",
+    "London",
+    "Metro trends",
+    "New York",
+    "Trends"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-11T20:58:41.407913Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/11/star-wars-set-creators-family-make-incredible-hollywood-inspired-discovery-29846211/",
+   "title": "Star Wars set creator’s family make incredible Hollywood-inspired discovery",
+   "published": "2026-12-11T12:20:33Z",
+   "author": "Will Phillips",
+   "categories": [
+    "News",
+    "UK",
+    "Harrison Ford",
+    "Hollywood",
+    "Star Wars"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-11T20:58:41.407913Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/11/trainee-paramedic-28-killed-fire-remembered-force-reckoned-with-29846158/",
+   "title": "Trainee paramedic, 28, killed in house fire remembered as ‘force to be reckoned with’",
+   "published": "2026-12-11T12:14:16Z",
+   "author": "Will Phillips",
+   "categories": [
+    "News",
+    "UK",
+    "Fire",
+    "Norfolk"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-11T20:58:41.407913Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/11/daily-horoscope-december-11-2026-predictions-star-sign-29842517/",
    "title": "Daily horoscope December 11, 2026: Today’s predictions for your star sign",
