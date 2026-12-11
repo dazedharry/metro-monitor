@@ -1,10 +1,505 @@
 {
- "generated_at": "2026-12-10T09:45:10.484713Z",
+ "generated_at": "2026-12-11T03:34:36.296285Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 1204,
+ "count": 1234,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/11/daily-horoscope-december-11-2026-predictions-star-sign-29842517/",
+   "title": "Daily horoscope December 11, 2026: Today’s predictions for your star sign",
+   "published": "2026-12-11T00:01:00Z",
+   "author": "Patrick Arundell",
+   "categories": [
+    "Horoscopes",
+    "Lifestyle",
+    "Aquarius",
+    "Aries",
+    "Astrology",
+    "Cancer (star sign)",
+    "Capricorn",
+    "Gemini",
+    "Leo",
+    "Libra",
+    "Pisces",
+    "Sagittarius",
+    "Scorpio",
+    "Taurus",
+    "Virgo"
+   ],
+   "summary": "Find your December 11, 2026 horoscope for every star sign, with guidance on healing, confidence, love and money—read your forecast now.",
+   "image": null,
+   "first_seen": "2026-12-11T03:34:36.296285Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/10/horrified-abigail-hollyoaks-dee-dee-lays-shock-showdown-29845350/",
+   "title": "All over for horrified Abigail in Hollyoaks as Dee Dee lays into her in shock showdown",
+   "published": "2026-12-10T23:59:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Hollyoaks",
+    "Soaps",
+    "Brooke Vincent"
+   ],
+   "summary": "Abigail is back for Christmas - and she faces Dee Dee's wrath.",
+   "image": null,
+   "first_seen": "2026-12-11T03:34:36.296285Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/10/can-solve-gchqs-traditional-christmas-brainteasers-this-year-29845583/",
+   "title": "Can you solve GCHQ’s traditional Christmas brainteasers this year?",
+   "published": "2026-12-10T20:33:14Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "British Government"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-11T03:34:36.296285Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/10/tottenham-star-wants-man-utd-transfer-mauricio-pochettino-considers-january-move-29845573/",
+   "title": "Tottenham star ‘wants Manchester United transfer’ as Mauricio Pochettino considers January move",
+   "published": "2026-12-10T20:22:28Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Football",
+    "Sport",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Premier League",
+    "Richarlison",
+    "Tottenham Hotspur",
+    "Tottenham Hotspur transfer news",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-11T03:34:36.296285Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/10/eamonn-holmes-spoke-candidly-fear-dying-unearthed-moving-interview-29845550/",
+   "title": "Eamonn Holmes spoke candidly about his fear of dying in unearthed moving interview",
+   "published": "2026-12-10T20:13:17Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Eamonn Holmes"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-11T03:34:36.296285Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/10/boxing-fans-told-buy-tv-licence-watch-tyson-fury-vs-anthony-joshua-live-netflix-29845545/",
+   "title": "Boxing fans told to buy TV licence to watch Tyson Fury vs Anthony Joshua live on Netflix",
+   "published": "2026-12-10T19:30:35Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Boxing",
+    "Sport",
+    "Andy Burnham",
+    "Anthony Joshua",
+    "BBC",
+    "Tyson Fury"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-11T03:34:36.296285Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/10/banker-stabbed-homeless-man-making-passing-comment-wife-29845456/",
+   "title": "Banker stabbed homeless man after ‘making passing comment about wife’",
+   "published": "2026-12-10T19:00:58Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "UK",
+    "Crime News",
+    "London"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-11T03:34:36.296285Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/10/screaming-ravi-exacts-dark-revenge-max-eastenders-spoilers-reveal-happens-next-29844938/",
+   "title": "Screaming Ravi exacts revenge on Max as EastEnders spoilers reveal what happens next",
+   "published": "2026-12-10T18:05:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Aaron Thiara",
+    "Avani Nandra-Hart",
+    "Jake Wood",
+    "Max Branning",
+    "Ravi Gulati"
+   ],
+   "summary": "Hell hath no fury like Ravi Gulati.",
+   "image": null,
+   "first_seen": "2026-12-11T03:34:36.296285Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/10/ruth-langsford-leads-tributes-broadcasting-legend-eamonn-holmes-death-aged-67-29845264/",
+   "title": "‘Many precious memories’: Ruth Langsford leads tributes to estranged husband Eamonn Holmes",
+   "published": "2026-12-10T17:00:08Z",
+   "author": "Rebecca Cook",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Celebrity Deaths",
+    "Death",
+    "Eamonn Holmes",
+    "Ruth Langsford"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-11T03:34:36.296285Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/10/delivery-man-upskirted-women-girls-answered-door-29845081/",
+   "title": "Delivery man upskirted women and girls as they answered the door",
+   "published": "2026-12-10T16:49:34Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "UK",
+    "Crime News",
+    "Sexual harassment"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-11T03:34:36.296285Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/10/claiming-non-sexual-touch-men-say-craving-women-29844694/",
+   "title": "The ‘claiming’ non-sexual touch men say they’re craving from women",
+   "published": "2026-12-10T16:26:16Z",
+   "author": "Alice Giddings",
+   "categories": [
+    "Lifestyle",
+    "Sex",
+    "Love",
+    "Men",
+    "Relationships",
+    "Women"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-11T03:34:36.296285Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/10/another-uk-travel-company-shuts-14-years-business-29844390/",
+   "title": "Another UK travel company shuts down after 14 years in business",
+   "published": "2026-12-10T16:23:19Z",
+   "author": "Charlie Sawyer",
+   "categories": [
+    "Lifestyle",
+    "Travel",
+    "Europe Travel",
+    "Travel Advice"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-11T03:34:36.296285Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/10/putin-warns-russia-nukes-nato-countries-all-put-together-29844763/",
+   "title": "Putin warns Russia has more nukes than Nato countries ‘all put together’",
+   "published": "2026-12-10T16:03:26Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News",
+    "World",
+    "Russia",
+    "Russia-Ukraine war",
+    "Ukraine",
+    "Vladimir Putin"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-11T03:34:36.296285Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/10/rick-moranis-makes-shock-hollywood-comeback-30-years-29845005/",
+   "title": "Where has Rick Moranis been as he makes shock Hollywood comeback after 30 years",
+   "published": "2026-12-10T15:50:57Z",
+   "author": "Rebecca Cook",
+   "categories": [
+    "Entertainment",
+    "Film",
+    "Comedy",
+    "Science fiction"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-11T03:34:36.296285Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/10/eamonn-holmes-dies-aged-67-heartbroken-family-pays-tribute-29845038/",
+   "title": "Eamonn Holmes dies aged 67 as ‘heartbroken’ family pays tribute",
+   "published": "2026-12-10T15:42:48Z",
+   "author": "Tom Percival",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Celebrity Deaths",
+    "Death",
+    "Eamonn Holmes"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-11T03:34:36.296285Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/10/hundreds-families-warned-boil-polluted-tap-water-rushed-a-e-29844079/",
+   "title": "Hundreds of families warned to boil ‘polluted’ tap water after some rushed to A&E",
+   "published": "2026-12-10T15:19:30Z",
+   "author": "John Dunne",
+   "categories": [
+    "News",
+    "UK",
+    "Family",
+    "Health News",
+    "London",
+    "Wembley Stadium"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-11T03:34:36.296285Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/10/leny-yoro-benjamin-sesko-injury-latest-expert-reveals-return-plans-man-utd-duo-29844950/",
+   "title": "Leny Yoro and Benjamin Sesko injury latest as expert reveals return plans for Man Utd duo",
+   "published": "2026-12-10T15:13:13Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Football",
+    "Sport",
+    "Benjamin Sesko",
+    "Leny Yoro",
+    "Manchester United",
+    "Mauricio Pochettino",
+    "Premier League"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-11T03:34:36.296285Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/10/eddie-hearn-reveals-dropped-tyson-fury-sparring-ahead-anthony-joshua-fight-29844530/",
+   "title": "Eddie Hearn reveals who dropped Tyson Fury in sparring ahead of Anthony Joshua fight",
+   "published": "2026-12-10T14:47:56Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Boxing",
+    "Sport",
+    "Anthony Joshua",
+    "Eddie Hearn",
+    "Tyson Fury"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-11T03:34:36.296285Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/10/heartbreaking-final-phone-call-influencer-found-buried-uk-park-29844476/",
+   "title": "Heartbreaking final phone call from influencer found buried in UK park",
+   "published": "2026-12-10T14:39:59Z",
+   "author": "Luke Alsford",
+   "categories": [
+    "News",
+    "UK",
+    "Crime News",
+    "Death",
+    "London"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-11T03:34:36.296285Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/10/chelsea-plot-fresh-move-83million-arsenal-transfer-target-29844596/",
+   "title": "Chelsea plot fresh move for £83million Arsenal transfer target",
+   "published": "2026-12-10T14:36:10Z",
+   "author": "Metro Transfer News Reporter",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Arsenal transfer news",
+    "Chelsea FC",
+    "Chelsea transfer news",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-11T03:34:36.296285Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/10/crocodiles-made-victims-disappear-found-drug-gangs-torture-chamber-29844462/",
+   "title": "Crocodiles that ‘made victims disappear’ found at drug gang’s ‘torture chamber’",
+   "published": "2026-12-10T13:59:09Z",
+   "author": "Josh Milton",
+   "categories": [
+    "News",
+    "World",
+    "Ecuador"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-11T03:34:36.296285Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/10/brits-feeling-miserable-weeks-anticyclonic-gloom-blame-29843803/",
+   "title": "Brits have been feeling ‘miserable’ for weeks – is anticyclonic gloom to blame?",
+   "published": "2026-12-10T13:54:58Z",
+   "author": "Charlie Sawyer",
+   "categories": [
+    "Lifestyle",
+    "Depression",
+    "England",
+    "Mental health",
+    "UK weather",
+    "Weather"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-11T03:34:36.296285Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/10/avengers-star-say-co-star-bonded-hating-unnamed-actor-29844473/",
+   "title": "Avengers star say he and co-star bonded over ‘hating’ unnamed actor",
+   "published": "2026-12-10T13:51:19Z",
+   "author": "Tom Percival",
+   "categories": [
+    "Entertainment",
+    "Film",
+    "Anthony Mackie",
+    "Avengers",
+    "Florence Pugh",
+    "Marvel",
+    "Robert Downey Jr"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-11T03:34:36.296285Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/10/coronation-street-confirms-father-rubys-baby-warning-issued-29844565/",
+   "title": "Coronation Street confirms who the father of Ruby’s baby is as warning is issued",
+   "published": "2026-12-10T13:38:33Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Hope Stape",
+    "Ian Burfield",
+    "Isabella Flanagan",
+    "Ross Wilkes"
+   ],
+   "summary": "The identity of the dad revealed.",
+   "image": null,
+   "first_seen": "2026-12-11T03:34:36.296285Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/10/lidl-shoppers-say-feel-haunted-nightmare-christmas-feature-stores-29843952/",
+   "title": "Lidl shoppers say they feel haunted by ‘nightmare’ Christmas feature in stores",
+   "published": "2026-12-10T13:35:41Z",
+   "author": "Courtney Pochin",
+   "categories": [
+    "Lifestyle",
+    "Shopping",
+    "Christmas",
+    "Lidl",
+    "Supermarkets"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-11T03:34:36.296285Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/10/coronation-street-confirms-devastating-suicide-trauma-character-found-a-terrible-way-29844386/",
+   "title": "Coronation Street confirms devastating suicide trauma with character found in a terrible way",
+   "published": "2026-12-10T12:53:01Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Gary Windass",
+    "Ian Burfield",
+    "Mikey North",
+    "Ross Wilkes",
+    "Summer Spellman"
+   ],
+   "summary": "Devastating scenes.",
+   "image": null,
+   "first_seen": "2026-12-11T03:34:36.296285Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/10/virgil-van-dijk-injury-latest-ahead-liverpool-vs-leeds-united-29844417/",
+   "title": "Virgil van Dijk injury latest ahead of Liverpool vs Leeds United",
+   "published": "2026-12-10T12:48:28Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Football",
+    "Sport",
+    "Liverpool FC",
+    "Premier League",
+    "Virgil van Dijk"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-11T03:34:36.296285Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/10/lea-seydoux-secretly-slipped-director-drugs-psychological-harassment-set-29844297/",
+   "title": "Léa Seydoux secretly slipped director drugs after ‘psychological harassment’ on set",
+   "published": "2026-12-10T12:36:50Z",
+   "author": "Rebecca Cook",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Cannes Film Festival",
+    "LGBTQ+"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-11T03:34:36.296285Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/10/coronation-street-casts-jason-manford-glendas-new-lover-shock-outcome-29844400/",
+   "title": "Coronation Street casts Jason Manford as Glenda’s new lover – with shock outcome",
+   "published": "2026-12-10T12:26:13Z",
+   "author": "Duncan Lindsay",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Glenda Shuttleworth",
+    "Jason Manford",
+    "Jodie Prenger"
+   ],
+   "summary": "Patrick will get Glenda's fires burning",
+   "image": null,
+   "first_seen": "2026-12-11T03:34:36.296285Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/10/mum-shot-two-schoolgirls-says-savagely-beating-daughter-29844273/",
+   "title": "Mum who shot two schoolgirls says they were ‘savagely’ beating daughter up",
+   "published": "2026-12-10T12:05:22Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "News",
+    "US",
+    "Crime News"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-11T03:34:36.296285Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/10/david-jasons-tv-producer-issues-statement-online-allegations-29843766/",
    "title": "David Jason’s TV producer issues statement after online allegations",
