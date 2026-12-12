@@ -1,10 +1,399 @@
 {
- "generated_at": "2026-12-11T20:58:41.407913Z",
+ "generated_at": "2026-12-12T11:12:30.872341Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 1264,
+ "count": 1287,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/12/bbc-breakfast-presenter-quits-live-air-25-years-show-29847323/",
+   "title": "BBC Breakfast presenter quits live on air after 25 years on show",
+   "published": "2026-12-12T10:52:34Z",
+   "author": "Metro Showbiz Reporter",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "BBC",
+    "BBC Breakfast",
+    "Katya Jones",
+    "Mike Bushell",
+    "Novak Djokovic",
+    "Serena Williams"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-12T11:12:30.872341Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/12/hundreds-hurt-explosion-likened-nuclear-blast-destroys-serbian-defence-plant-29847309/",
+   "title": "Hundreds hurt after explosion likened to ‘nuclear blast’ destroys defence plant",
+   "published": "2026-12-12T10:01:25Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "News"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-12T11:12:30.872341Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/12/best-corner-shop-wines-10-actually-buy-christmas-29844702/",
+   "title": "The best corner shop wines under £10 that I’d actually buy for Christmas",
+   "published": "2026-12-12T10:00:00Z",
+   "author": "Robertson Buckhaven",
+   "categories": [
+    "Food",
+    "Lifestyle",
+    "Alcohol",
+    "Christmas",
+    "Drink Up",
+    "Drinks",
+    "Wine"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-12T11:12:30.872341Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/12/russell-brand-lands-plum-20-a-week-jail-job-leaving-fellow-inmates-seething-29847292/",
+   "title": "Russell Brand given ‘plum £20 a week prison job’ leaving fellow inmates ‘seething’",
+   "published": "2026-12-12T09:17:31Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Crime News",
+    "Russell Brand"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-12T11:12:30.872341Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/12/ravi-may-win-back-denise-ahead-explosive-eastenders-exit-29828665/",
+   "title": "Ravi may be about to win back Denise ahead of explosive EastEnders exit",
+   "published": "2026-12-12T09:00:00Z",
+   "author": "Calli Kitson",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Aaron Thiara",
+    "Denise Fox",
+    "Diane Parish",
+    "Ravi Gulati"
+   ],
+   "summary": "What could've been...",
+   "image": null,
+   "first_seen": "2026-12-12T11:12:30.872341Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/12/8-coronation-street-christmas-spoilers-reveal-families-obliterated-29847072/",
+   "title": "8 Coronation Street Christmas spoilers reveal families are obliterated",
+   "published": "2026-12-12T09:00:00Z",
+   "author": "Duncan Lindsay",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Debbie Webster",
+    "Ross Wilkes",
+    "Sally Dynevor",
+    "Sue Devaney",
+    "Tim Metcalfe"
+   ],
+   "summary": "Coronation Street’s Christmas spoilers bring Gary’s prison battle, Bethany’s baby bombshell and Debbie’s decline—read what hits the cobbles next.",
+   "image": null,
+   "first_seen": "2026-12-12T11:12:30.872341Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/12/andy-burnham-stockpiling-bottled-water-dog-food-face-whole-range-threats-29847286/",
+   "title": "Andy Burnham stockpiling bottled water and dog food in face of ‘whole range of threats’",
+   "published": "2026-12-12T08:20:05Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "News",
+    "UK",
+    "Andy Burnham",
+    "Russia"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-12T11:12:30.872341Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/12/bought-a-boring-white-new-build-made-a-dream-home-29846705/",
+   "title": "What I Own: I bought a boring white new build and made it a dream home",
+   "published": "2026-12-12T08:00:00Z",
+   "author": "Rachel Moss",
+   "categories": [
+    "Lifestyle",
+    "Property",
+    "Interiors",
+    "Newcastle",
+    "Property Prices",
+    "What I Own"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-12T11:12:30.872341Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/12/emmerdale-confirms-joe-tate-murder-twist-next-weeks-spoilers-revealed-29844656/",
+   "title": "Emmerdale confirms Joe Tate murder twist as next week’s spoilers are revealed",
+   "published": "2026-12-12T08:00:00Z",
+   "author": "Duncan Lindsay",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Belle Dingle",
+    "Eden Taylor-Draper",
+    "James Chase",
+    "Kammy Hadiq",
+    "Shebz Miah",
+    "Tom King"
+   ],
+   "summary": "All new spoiler guide reveals the latest on Joe Tate and Tom King",
+   "image": null,
+   "first_seen": "2026-12-12T11:12:30.872341Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/12/justin-timberlakes-controversial-moments-including-nipplegate-scandal-29843188/",
+   "title": "Justin Timberlake’s most controversial moments including ‘Nipplegate’ scandal",
+   "published": "2026-12-12T07:00:00Z",
+   "author": "Adam Miller",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Britney Spears",
+    "Janet Jackson",
+    "Justin Timberlake"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-12T11:12:30.872341Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/12/still-shopping-christmas-neom-giving-away-108-freebies-29838777/",
+   "title": "This NEOM Christmas offer includes £108 worth of freebies if you spend £160",
+   "published": "2026-12-12T07:00:00Z",
+   "author": "Scott Da Silva-Wells",
+   "categories": [
+    "Lifestyle",
+    "Shopping",
+    "Beauty Products",
+    "Christmas",
+    "Christmas gifts",
+    "dream home",
+    "Metro newspaper",
+    "Skincare",
+    "Wellness"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-12T11:12:30.872341Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/12/mauricio-pochettino-sends-message-man-utd-board-premier-league-ready-transfers-29847266/",
+   "title": "Mauricio Pochettino sends message to Man Utd board over ‘Premier League ready’ transfers",
+   "published": "2026-12-12T06:57:18Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Football",
+    "Sport",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Mauricio Pochettino",
+    "Premier League",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-12T11:12:30.872341Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/12/anthony-joshua-reveals-daughters-mother-told-missing-birth-tyson-fury-fight-29847265/",
+   "title": "Anthony Joshua reveals what daughter’s mother told him after missing birth for Tyson Fury fight",
+   "published": "2026-12-12T06:43:04Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Boxing",
+    "Sport",
+    "Anthony Joshua",
+    "Tyson Fury"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-12T11:12:30.872341Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/12/tyson-furys-dad-complains-referee-anthony-joshua-defeat-29847247/",
+   "title": "Tyson Fury’s dad complains about referee after Anthony Joshua defeat",
+   "published": "2026-12-12T05:34:40Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Boxing",
+    "Sport",
+    "Anthony Joshua",
+    "Eddie Hearn",
+    "Tyson Fury"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-12T11:12:30.872341Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/12/tyson-fury-accused-cheating-lead-up-anthony-joshua-defeat-29847238/",
+   "title": "Tyson Fury accused of ‘cheating’ in lead-up to Anthony Joshua defeat",
+   "published": "2026-12-12T05:19:54Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Boxing",
+    "Sport",
+    "Anthony Joshua",
+    "David Haye",
+    "Tyson Fury"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-12T11:12:30.872341Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/12/anthony-joshuas-next-opponent-already-lined-tyson-fury-win-29847192/",
+   "title": "Anthony Joshua’s next opponent already lined up after beating Tyson Fury",
+   "published": "2026-12-12T04:37:53Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Boxing",
+    "Sport",
+    "Anthony Joshua",
+    "Eddie Hearn",
+    "Tyson Fury"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-12T11:12:30.872341Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/12/lennox-lewis-blasts-tyson-fury-love-handles-anthony-joshua-loss-29847222/",
+   "title": "Lennox Lewis blasts Tyson Fury for his ‘love handles’ after Anthony Joshua loss",
+   "published": "2026-12-12T03:45:42Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Boxing",
+    "Sport",
+    "Anthony Joshua",
+    "Eddie Hearn",
+    "Lennox Lewis",
+    "Tyson Fury"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-12T11:12:30.872341Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/12/david-haye-slams-absolutely-disgusting-decision-anthony-joshua-win-fury-29847220/",
+   "title": "David Haye slams ‘absolutely disgusting’ decision in Anthony Joshua win over Tyson Fury",
+   "published": "2026-12-12T03:27:54Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Boxing",
+    "Sport",
+    "Anthony Joshua",
+    "Tyson Fury"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-12T11:12:30.872341Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/12/anthony-joshua-outclasses-tyson-fury-crowd-furiously-boos-battle-britain-29847193/",
+   "title": "Anthony Joshua outclasses Tyson Fury as crowd furiously boos ‘boring’ Battle of Britain",
+   "published": "2026-12-12T02:52:32Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Boxing",
+    "Sport",
+    "Anthony Joshua",
+    "Tyson Fury"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-12T11:12:30.872341Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/12/daily-horoscope-december-12-2026-predictions-star-sign-29842520/",
+   "title": "Daily horoscope December 12, 2026: Today’s predictions for your star sign",
+   "published": "2026-12-12T00:01:00Z",
+   "author": "Patrick Arundell",
+   "categories": [
+    "Horoscopes",
+    "Lifestyle",
+    "Aquarius",
+    "Aries",
+    "Astrology",
+    "Cancer (star sign)",
+    "Capricorn",
+    "Gemini",
+    "Leo",
+    "Libra",
+    "Pisces",
+    "Sagittarius",
+    "Scorpio",
+    "Taurus",
+    "Virgo"
+   ],
+   "summary": "Find your December 12, 2026 horoscope for every star sign, with guidance on healing, confidence, love and money—read your forecast now.",
+   "image": null,
+   "first_seen": "2026-12-12T11:12:30.872341Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/11/lindas-final-straw-max-eastenders-hunts-pregnant-priya-29828107/",
+   "title": "Linda’s final straw with Max in EastEnders as he hunts for missing and pregnant Priya",
+   "published": "2026-12-11T23:59:00Z",
+   "author": "Calli Kitson",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Jake Wood",
+    "Kellie Bright",
+    "Linda Carter",
+    "Max Branning"
+   ],
+   "summary": "She makes things clear.",
+   "image": null,
+   "first_seen": "2026-12-12T11:12:30.872341Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/11/ross-horror-spoiler-videos-bad-news-coronation-street-fans-29846135/",
+   "title": "Fresh Ross horror in spoiler videos and there’s bad news for Coronation Street fans",
+   "published": "2026-12-11T23:59:00Z",
+   "author": "Duncan Lindsay",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Debbie Webster",
+    "Ian Burfield",
+    "Joe Duttine",
+    "Ross Wilkes",
+    "Sue Devaney",
+    "Tim Metcalfe"
+   ],
+   "summary": "Meanwhile, there's a surprise for Debbie and a grim development for Tim",
+   "image": null,
+   "first_seen": "2026-12-12T11:12:30.872341Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/11/british-great-grandma-ethel-died-age-117-crowned-worlds-oldest-person-29847167/",
+   "title": "British great-grandma Ethel has died age 117 after being crowned world’s oldest person",
+   "published": "2026-12-11T20:59:59Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "UK"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-12T11:12:30.872341Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/11/moment-mum-stops-man-trying-snatch-girl-3-london-street-29847165/",
    "title": "Moment mum stops man from trying to snatch girl, 3, on London street",
