@@ -1,10 +1,360 @@
 {
- "generated_at": "2026-12-12T11:12:30.872341Z",
+ "generated_at": "2026-12-13T02:58:53.873354Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 1287,
+ "count": 1307,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/13/anthony-joshua-donates-chunk-75m-tyson-fury-fight-winnings-charity-29847529/",
+   "title": "Anthony Joshua donates ‘chunk’ of £75m Tyson Fury fight winnings to charity",
+   "published": "2026-12-13T00:15:00Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Boxing",
+    "Sport",
+    "Anthony Joshua",
+    "Eddie Hearn",
+    "Tyson Fury"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-13T02:58:53.873354Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/13/daily-horoscope-december-13-2026-predictions-star-sign-29842522/",
+   "title": "Daily horoscope December 13, 2026: Today’s predictions for your star sign",
+   "published": "2026-12-13T00:01:00Z",
+   "author": "Patrick Arundell",
+   "categories": [
+    "Horoscopes",
+    "Lifestyle",
+    "Aquarius",
+    "Aries",
+    "Astrology",
+    "Cancer (star sign)",
+    "Capricorn",
+    "Gemini",
+    "Leo",
+    "Libra",
+    "Pisces",
+    "Sagittarius",
+    "Scorpio",
+    "Taurus",
+    "Virgo"
+   ],
+   "summary": "Find your December 13, 2026 horoscope for every star sign, with guidance on healing, confidence, love and money—read your forecast now.",
+   "image": null,
+   "first_seen": "2026-12-13T02:58:53.873354Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/12/coronation-street-star-confirms-tyrones-devastation-evil-ross-outcome-29846324/",
+   "title": "Coronation Street star confirms Tyrone’s devastation by evil Ross outcome",
+   "published": "2026-12-12T23:59:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Alan Halsall",
+    "Fiz Dobbs",
+    "Ian Burfield",
+    "Jennie McAlpine",
+    "Ross Wilkes",
+    "Tyrone Dobbs"
+   ],
+   "summary": "The scales will fall from his eyes.",
+   "image": null,
+   "first_seen": "2026-12-13T02:58:53.873354Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/12/gary-neville-makes-arsenal-prediction-man-city-draw-vs-chelsea-29847522/",
+   "title": "Gary Neville makes Arsenal prediction after Man City draw vs Chelsea",
+   "published": "2026-12-12T23:27:30Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Chelsea FC",
+    "Gary Neville",
+    "Liverpool FC",
+    "Manchester City FC",
+    "Manchester United",
+    "Mikel Arteta",
+    "Premier League"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-13T02:58:53.873354Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/12/enzo-maresca-aims-dig-chelsea-tactics-man-city-draw-29847515/",
+   "title": "Enzo Maresca aims dig at Chelsea tactics after Man City draw",
+   "published": "2026-12-12T23:02:30Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Football",
+    "Sport",
+    "Chelsea FC",
+    "Enzo Maresca",
+    "Manchester City FC",
+    "Premier League",
+    "Xabi Alonso"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-13T02:58:53.873354Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/12/emmanuel-emegha-injury-update-chelsea-draw-vs-man-city-29847505/",
+   "title": "Emmanuel Emegha injury update after Chelsea draw vs Man City",
+   "published": "2026-12-12T20:31:15Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Football",
+    "Sport",
+    "Chelsea FC",
+    "Manchester City FC",
+    "Premier League",
+    "Xabi Alonso"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-13T02:58:53.873354Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/12/gary-neville-blasts-arrogant-cole-palmer-morgan-rogers-chelsea-duo-celebrate-handcuff-gesture-29847498/",
+   "title": "Gary Neville blasts ‘arrogant’ Cole Palmer and Morgan Rogers as Chelsea duo celebrate with handcuff gesture",
+   "published": "2026-12-12T20:05:53Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Football",
+    "Sport",
+    "Chelsea FC",
+    "Cole Palmer",
+    "Gary Neville",
+    "Morgan Rogers",
+    "Premier League",
+    "Xabi Alonso"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-13T02:58:53.873354Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/12/lacey-turner-ruled-strictly-come-dancing-suffering-injury-semi-final-29847483/",
+   "title": "Lacey Turner ruled out of Strictly Come Dancing after suffering injury before semi-final",
+   "published": "2026-12-12T19:10:35Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Lacey Turner",
+    "Strictly Come Dancing"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-13T02:58:53.873354Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/12/fell-love-a-woman-almost-twice-age-now-find-mumsy-29843291/",
+   "title": "I fell in love with a woman almost twice my age — now I find her mumsy",
+   "published": "2026-12-12T18:00:00Z",
+   "author": "Laura Collins",
+   "categories": [
+    "Lifestyle",
+    "Sex",
+    "Dating",
+    "Relationships",
+    "The Sex Column"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-13T02:58:53.873354Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/12/chase-star-mark-labbett-intensive-care-collapse-home-29847471/",
+   "title": "The Chase star Mark Labbett in intensive care after being taken to hospital",
+   "published": "2026-12-12T17:59:02Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "mark labbett",
+    "The Chase"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-13T02:58:53.873354Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/12/why-did-lacey-turner-leave-eastenders-and-is-she-returning-as-stacey-slater-after-strictly-latest-explained-29847061/",
+   "title": "Why did Lacey Turner leave EastEnders and is she returning as Stacey Slater after Strictly? Latest explained",
+   "published": "2026-12-12T17:00:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Lacey Turner",
+    "Stacey Slater",
+    "Strictly Come Dancing"
+   ],
+   "summary": "Her future on the Square after Strictly addressed.",
+   "image": null,
+   "first_seen": "2026-12-13T02:58:53.873354Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/12/joshua-ready-roll-dice-again-fury-win-despite-suspected-broken-jaw-29847453/",
+   "title": "Joshua ‘ready to roll the dice again’ after Fury win despite suspected broken jaw",
+   "published": "2026-12-12T16:27:53Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "Boxing",
+    "Sport",
+    "Anthony Joshua",
+    "Tyson Fury"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-13T02:58:53.873354Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/12/uks-nuclear-agency-latest-hit-cybersecurity-breach-29847419/",
+   "title": "UK’s nuclear agency latest to be hit by cybersecurity breach",
+   "published": "2026-12-12T15:48:39Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "News",
+    "UK",
+    "Cybercrime"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-13T02:58:53.873354Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/12/palestinian-baby-delivered-shrapnel-back-israeli-strike-killed-parents-29847405/",
+   "title": "Palestinian baby delivered with shrapnel wound after Israeli strike killed parents",
+   "published": "2026-12-12T15:17:40Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "News",
+    "World",
+    "Benjamin Netanyahu",
+    "Donald Trump",
+    "Gaza",
+    "Hamas",
+    "Israel",
+    "Israel-Hamas war",
+    "Palestine"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-13T02:58:53.873354Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/12/tested-5-unconventional-roast-potato-recipes-find-best-spud-29838963/",
+   "title": "I tested 5 unconventional Christmas roast potato recipes to find the best spud",
+   "published": "2026-12-12T15:00:31Z",
+   "author": "Jess Austin",
+   "categories": [
+    "Food",
+    "Lifestyle",
+    "Christmas",
+    "Foodie",
+    "I Tried",
+    "Recipes"
+   ],
+   "summary": "Clotted cream. Miso. Mayonnaise. Mustard. Marmite. The classic flavours of the festive season.",
+   "image": null,
+   "first_seen": "2026-12-13T02:58:53.873354Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/12/eastenders-legend-rita-simons-forced-quit-panto-role-family-emergency-29847386/",
+   "title": "EastEnders legend forced to quit panto role after ‘serious family emergency’",
+   "published": "2026-12-12T14:38:20Z",
+   "author": "Metro Soaps Reporter",
+   "categories": [
+    "Soaps",
+    "BBC",
+    "Rita Simons",
+    "Roxy Mitchell",
+    "Samantha Womack",
+    "Soaps Showbiz"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-13T02:58:53.873354Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/12/is-casualty-on-tonight-when-its-back-and-next-on-tv-confirmed-12-29846651/",
+   "title": "Is Casualty on tonight? When it’s back and next on TV confirmed",
+   "published": "2026-12-12T13:00:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Casualty",
+    "Soaps",
+    "BBC",
+    "Elinor Lawless",
+    "Flynn Byron",
+    "Olly Rix",
+    "Stevie Nash"
+   ],
+   "summary": "The wait continues!",
+   "image": null,
+   "first_seen": "2026-12-13T02:58:53.873354Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/12/gran-56-sex-boy-when-school-jailed-29847357/",
+   "title": "Gran, 56, who had sex with boy ‘when he should have been at school’ is jailed",
+   "published": "2026-12-12T12:29:22Z",
+   "author": "Metro News Reporter",
+   "categories": [
+    "News",
+    "UK",
+    "Crime News"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-13T02:58:53.873354Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/12/fainted-shower-sex-a-first-date-29827126/",
+   "title": "I fainted during shower sex on a first date",
+   "published": "2026-12-12T12:00:00Z",
+   "author": "Dee Whitnell",
+   "categories": [
+    "Lifestyle",
+    "Sex",
+    "Dating",
+    "First Person",
+    "Real Life",
+    "Sex Positions",
+    "So, How Did It Go?"
+   ],
+   "summary": "I was enjoying every moment when I started to feel very warm – near boiling – but I didn’t want to ruin the mood, so I stayed quiet.",
+   "image": null,
+   "first_seen": "2026-12-13T02:58:53.873354Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/12/wizz-air-jet-2-premier-inn-hacked-customers-details-stolen-29847339/",
+   "title": "Wizz Air, Jet 2 and Premier Inn hacked with hundreds of thousands of customers’ details stolen",
+   "published": "2026-12-12T11:42:52Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "News",
+    "UK",
+    "BBC",
+    "Crime News",
+    "Cybercrime",
+    "Jet2",
+    "Ryanair",
+    "Wizz Air"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-13T02:58:53.873354Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/12/bbc-breakfast-presenter-quits-live-air-25-years-show-29847323/",
    "title": "BBC Breakfast presenter quits live on air after 25 years on show",
@@ -26,7 +376,7 @@
   },
   {
    "link": "https://metro.co.uk/2026/12/12/hundreds-hurt-explosion-likened-nuclear-blast-destroys-serbian-defence-plant-29847309/",
-   "title": "Hundreds hurt after explosion likened to ‘nuclear blast’ destroys defence plant",
+   "title": "More than 1,700 hurt after explosion likened to ‘nuclear blast’ destroys weapons factory",
    "published": "2026-12-12T10:01:25Z",
    "author": "Sam Corbishley",
    "categories": [
