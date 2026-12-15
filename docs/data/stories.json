@@ -1,10 +1,509 @@
 {
- "generated_at": "2026-12-14T07:59:19.363286Z",
+ "generated_at": "2026-12-15T05:16:37.976667Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 1344,
+ "count": 1374,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/15/daily-horoscope-december-15-2026-predictions-star-sign-29842527/",
+   "title": "Daily horoscope December 15, 2026: Today’s predictions for your star sign",
+   "published": "2026-12-15T00:01:00Z",
+   "author": "Patrick Arundell",
+   "categories": [
+    "Horoscopes",
+    "Lifestyle",
+    "Aquarius",
+    "Aries",
+    "Astrology",
+    "Cancer (star sign)",
+    "Capricorn",
+    "Gemini",
+    "Leo",
+    "Libra",
+    "Pisces",
+    "Sagittarius",
+    "Scorpio",
+    "Taurus",
+    "Virgo"
+   ],
+   "summary": "Find your December , 2026 horoscope for every star sign, with guidance on healing, confidence, love and money—read your forecast now.",
+   "image": null,
+   "first_seen": "2026-12-15T05:16:37.976667Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/14/two-men-found-guilty-killing-girl-16-stabbed-death-love-rival-29849935/",
+   "title": "Two men found guilty of killing girl, 16, who was stabbed to death by love rival",
+   "published": "2026-12-14T21:24:18Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News",
+    "UK",
+    "Court",
+    "Crime News",
+    "Leeds"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-15T05:16:37.976667Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/14/gary-finally-able-defeat-ross-coronation-street-spoilers-reveal-happens-next-29848485/",
+   "title": "Gary finally able to defeat Ross as Coronation Street spoilers reveal what happens next",
+   "published": "2026-12-14T19:30:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Gary Windass",
+    "Ian Burfield",
+    "Maria Connor",
+    "Mikey North",
+    "Ross Wilkes",
+    "Samia Longchambon"
+   ],
+   "summary": "The moment we've waited for!",
+   "image": null,
+   "first_seen": "2026-12-15T05:16:37.976667Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/14/toms-comeuppance-confirmed-last-emmerdale-spoilers-reveal-happens-next-29849061/",
+   "title": "Tom’s comeuppance confirmed at last as Emmerdale spoilers reveal what happens next",
+   "published": "2026-12-14T19:15:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Cain Dingle",
+    "James Chase",
+    "Jeff Hordley",
+    "Kammy Hadiq",
+    "Shebz Miah",
+    "Tom King"
+   ],
+   "summary": "The end is here.",
+   "image": null,
+   "first_seen": "2026-12-15T05:16:37.976667Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/14/jan-paul-van-hecke-sandro-tonali-injury-update-missing-hull-vs-spurs-29849913/",
+   "title": "Jan Paul van Hecke and Sandro Tonali injury update after missing Hull vs Spurs",
+   "published": "2026-12-14T19:10:08Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Football",
+    "Sport",
+    "Premier League",
+    "Roberto De Zerbi",
+    "Tottenham Hotspur"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-15T05:16:37.976667Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/14/lacey-turner-disaster-paves-way-red-hot-favourite-win-strictly-come-dancing-29849420/",
+   "title": "Lacey Turner disaster paves way for ‘red-hot favourite’ to win Strictly Come Dancing",
+   "published": "2026-12-14T19:00:00Z",
+   "author": "Adam Miller",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "BBC",
+    "Lacey Turner",
+    "Stacey Slater",
+    "Strictly Come Dancing",
+    "Tabby Stoecker",
+    "Vito Coppola"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-15T05:16:37.976667Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/14/woman-children-crushed-logs-fall-lorry-flatten-car-29849807/",
+   "title": "Woman and children crushed after logs fall from lorry and flatten car",
+   "published": "2026-12-14T18:53:38Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News",
+    "US"
+   ],
+   "summary": "A local forklift driver rushed to help them.",
+   "image": null,
+   "first_seen": "2026-12-15T05:16:37.976667Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/14/major-denise-ravi-twist-collapse-eastenders-spoilers-reveal-happens-next-29849043/",
+   "title": "Major Denise and Ravi twist after collapse as EastEnders spoilers reveal what happens next",
+   "published": "2026-12-14T18:05:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Aaron Thiara",
+    "Denise Fox",
+    "Diane Parish",
+    "Jack Branning",
+    "Ravi Gulati",
+    "Scott Maslen"
+   ],
+   "summary": "A special episode for Denise.",
+   "image": null,
+   "first_seen": "2026-12-15T05:16:37.976667Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/14/arsenal-set-asking-price-bayern-munich-sign-kai-havertz-29849589/",
+   "title": "Arsenal set asking price for Bayern Munich to sign Kai Havertz",
+   "published": "2026-12-14T17:14:06Z",
+   "author": "Metro Transfer News Reporter",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Arsenal transfer news",
+    "Kai Havertz",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-15T05:16:37.976667Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/14/denise-leaving-eastenders-die-latest-explained-29849531/",
+   "title": "Is Denise leaving EastEnders? Latest explained",
+   "published": "2026-12-14T17:00:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Aaron Thiara",
+    "Denise Fox",
+    "Diane Parish",
+    "Jack Branning",
+    "Ravi Gulati",
+    "Scott Maslen"
+   ],
+   "summary": "Everything we know.",
+   "image": null,
+   "first_seen": "2026-12-15T05:16:37.976667Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/14/telling-body-movement-women-means-sex-really-getting-good-29849333/",
+   "title": "The telling body movement women do that means sex is really ‘getting good’",
+   "published": "2026-12-14T17:00:00Z",
+   "author": "Alice Giddings",
+   "categories": [
+    "Lifestyle",
+    "Sex",
+    "Men",
+    "Relationships",
+    "Sex tips",
+    "Women"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-15T05:16:37.976667Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/14/russell-brands-wife-hits-back-offensive-claims-made-relationship-husband-29848591/",
+   "title": "Russell Brand’s wife hits back at ‘offensive’ claims made about relationship with husband",
+   "published": "2026-12-14T17:00:00Z",
+   "author": "Rebecca Cook",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Russell Brand"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-15T05:16:37.976667Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/14/influencer-boxer-wig-punched-off-fight-29848782/",
+   "title": "Influencer boxer has wig punched off during fight",
+   "published": "2026-12-14T16:09:15Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News",
+    "UK"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-15T05:16:37.976667Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/14/eastenders-christmas-trailer-reveals-lindas-heartbreaking-mick-discovery-29849368/",
+   "title": "EastEnders Christmas trailer reveals Linda’s heartbreaking discovery about Mick",
+   "published": "2026-12-14T15:51:54Z",
+   "author": "Duncan Lindsay",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Christmas TV",
+    "Danny Dyer",
+    "Kat Slater",
+    "Kellie Bright",
+    "Linda Carter",
+    "Mick Carter"
+   ],
+   "summary": "Linda's heart is in pieces",
+   "image": null,
+   "first_seen": "2026-12-15T05:16:37.976667Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/14/lidl-serving-a-christmas-dinner-trimmings-less-4-a-head-29848780/",
+   "title": "Lidl is serving up a Christmas dinner with all the trimmings for less than £4 a head",
+   "published": "2026-12-14T15:42:33Z",
+   "author": "Sarah Ingram",
+   "categories": [
+    "Food",
+    "Lifestyle",
+    "Christmas",
+    "Lidl",
+    "Supermarkets"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-15T05:16:37.976667Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/14/new-looks-website-forced-offline-mean-orders-29849127/",
+   "title": "New Look’s website is forced offline – what does it mean for orders?",
+   "published": "2026-12-14T15:33:27Z",
+   "author": "Josh Milton",
+   "categories": [
+    "News",
+    "Tech",
+    "Cybercrime",
+    "Fashion"
+   ],
+   "summary": "The fashion retailer's website and app have been taken offline.",
+   "image": null,
+   "first_seen": "2026-12-15T05:16:37.976667Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/14/mauricio-pochettino-told-benjamin-sesko-amid-juventus-transfer-speculation-29849206/",
+   "title": "What Mauricio Pochettino has told Benjamin Sesko amid Juventus transfer speculation",
+   "published": "2026-12-14T15:00:41Z",
+   "author": "Metro Transfer News Reporter",
+   "categories": [
+    "Football",
+    "Sport",
+    "Benjamin Sesko",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-15T05:16:37.976667Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/14/heartbreaking-reason-londons-most-christmassy-street-lose-sparkle-29849163/",
+   "title": "The heartbreaking reason London’s ‘most Christmassy street’ could lose its sparkle",
+   "published": "2026-12-14T14:30:24Z",
+   "author": "John Dunne",
+   "categories": [
+    "News",
+    "UK",
+    "Christmas",
+    "London"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-15T05:16:37.976667Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/14/m25-closed-lorry-fire-sends-thick-smoke-across-town-29848987/",
+   "title": "M25 closed after lorry fire sends thick smoke across town",
+   "published": "2026-12-14T13:52:44Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News",
+    "UK",
+    "Fire Brigade",
+    "Heathrow Airport",
+    "M25 motorway",
+    "Surrey"
+   ],
+   "summary": "One local said it is causing a 'stink' in the town.",
+   "image": null,
+   "first_seen": "2026-12-15T05:16:37.976667Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/14/andrea-berta-defends-decision-sign-62million-arsenal-star-29848864/",
+   "title": "Andrea Berta defends decision to sign £62million Arsenal star",
+   "published": "2026-12-14T13:51:36Z",
+   "author": "Metro Transfer News Reporter",
+   "categories": [
+    "Football",
+    "Sport",
+    "Andrea Berta",
+    "Arsenal",
+    "Arsenal transfer news",
+    "Viktor Gyokeres"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-15T05:16:37.976667Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/14/youth-throws-stones-mud-shopkeeper-shouts-go-back-country-29848649/",
+   "title": "Youth throws stones and mud at shopkeeper and shouts ‘go back to your own country’",
+   "published": "2026-12-14T13:47:24Z",
+   "author": "Luke Alsford",
+   "categories": [
+    "News",
+    "UK",
+    "Racism",
+    "Scotland"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-15T05:16:37.976667Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/14/warm-just-11-days-christmas-29848483/",
+   "title": "Why is it so warm just 11 days before Christmas?",
+   "published": "2026-12-14T13:38:13Z",
+   "author": "Josh Milton",
+   "categories": [
+    "News"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-15T05:16:37.976667Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/14/absolute-chaos-thousands-shoppers-discover-loophole-claim-free-beans-29848805/",
+   "title": "Absolute chaos as thousands of shoppers discover ‘loophole’ to claim free beans",
+   "published": "2026-12-14T13:13:09Z",
+   "author": "Courtney Pochin",
+   "categories": [
+    "Food",
+    "Lifestyle",
+    "Foodie",
+    "Trends"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-15T05:16:37.976667Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/14/closest-ever-twin-supermassive-black-holes-found-tugged-gravity-29848101/",
+   "title": "Closest ever ‘twin’ supermassive black holes found after they were ‘tugged’ by gravity",
+   "published": "2026-12-14T13:08:00Z",
+   "author": "Mark Worgan",
+   "categories": [
+    "News",
+    "Weird",
+    "Nasa",
+    "Science",
+    "Space"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-15T05:16:37.976667Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/14/ruth-langsford-leads-mourners-eamonn-holmes-funeral-crowds-line-streets-belfast-29848826/",
+   "title": "Ruth Langsford leads mourners at Eamonn Holmes’ funeral as crowds line streets of Belfast",
+   "published": "2026-12-14T12:52:10Z",
+   "author": "Adam Miller",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Eamonn Holmes",
+    "Ruth Langsford"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-15T05:16:37.976667Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/14/eurostar-just-launched-a-new-uk-train-route-coolest-european-city-29848767/",
+   "title": "Eurostar just launched a new UK train route to ‘coolest’ European city",
+   "published": "2026-12-14T12:47:34Z",
+   "author": "Sophie-May Williams",
+   "categories": [
+    "Lifestyle",
+    "Travel",
+    "Antwerp",
+    "Belgium",
+    "Christmas",
+    "Europe Travel",
+    "Eurostar",
+    "Rail",
+    "Travel Inspiration"
+   ],
+   "summary": "It's the perfect destination for a Christmassy city break.",
+   "image": null,
+   "first_seen": "2026-12-15T05:16:37.976667Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/14/best-pub-every-uk-region-according-2026-good-food-guide-29848244/",
+   "title": "The best pub in every UK region, according to the 2026 Good Food Guide",
+   "published": "2026-12-14T12:44:24Z",
+   "author": "Charlie Sawyer",
+   "categories": [
+    "Food",
+    "Lifestyle",
+    "Alcohol",
+    "Beer",
+    "England",
+    "Pubs",
+    "Scotland",
+    "Wales"
+   ],
+   "summary": "Did your local make the list?",
+   "image": null,
+   "first_seen": "2026-12-15T05:16:37.976667Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/14/2026-gone-blink-eye-blame-zenosyne-phenomenon-29848247/",
+   "title": "2026 has gone by in the blink of an eye — blame the zenosyne phenomenon",
+   "published": "2026-12-14T12:17:03Z",
+   "author": "Alice Giddings",
+   "categories": [
+    "Lifestyle",
+    "Wellness"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-15T05:16:37.976667Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/14/emmerdales-natalie-j-robb-saves-drowning-kitten-thrown-a-bin-29848710/",
+   "title": "Emmerdale’s Natalie J Robb saves drowning kitten thrown in a bin for Christmas",
+   "published": "2026-12-14T12:11:08Z",
+   "author": "Duncan Lindsay",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Animals",
+    "Christmas",
+    "Moira Dingle",
+    "Natalie J Robb"
+   ],
+   "summary": "A national treasure becomes a national hero",
+   "image": null,
+   "first_seen": "2026-12-15T05:16:37.976667Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/14/aaron-taylor-johnson-reveals-testicles-too-big-werwulf-naked-scene-29848718/",
+   "title": "Aaron Taylor-Johnson’s reveals testicles were ‘too big’ for Werwulf naked scene",
+   "published": "2026-12-14T12:05:35Z",
+   "author": "Adam Miller",
+   "categories": [
+    "Entertainment",
+    "Film",
+    "Aaron Taylor-Johnson"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-15T05:16:37.976667Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/14/facebook-instagram-whatsapp-suffer-outages-worldwide-29848067/",
    "title": "Facebook, Instagram and WhatsApp suffer outages worldwide",
