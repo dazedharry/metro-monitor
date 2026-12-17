@@ -1,13 +1,168 @@
 {
- "generated_at": "2026-12-17T16:39:05.107547Z",
+ "generated_at": "2026-12-17T21:16:42.609412Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 1491,
+ "count": 1500,
  "stories": [
   {
+   "link": "https://metro.co.uk/2026/12/17/former-death-row-inmate-served-three-last-meals-hoping-walk-away-a-free-man-29855313/",
+   "title": "Former death row inmate served three ‘last meals’ hoping to walk away a free man",
+   "published": "2026-12-17T20:35:38Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "News",
+    "US",
+    "Crime News"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-17T21:16:42.609412Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/17/former-england-captain-paul-ince-charged-assaulting-police-officer-29855290/",
+   "title": "Former England captain Paul Ince charged with assaulting police officer",
+   "published": "2026-12-17T20:21:03Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "Football",
+    "Sport",
+    "Court",
+    "Manchester United",
+    "Paul Ince"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-17T21:16:42.609412Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/17/spiralling-lee-destroyed-lindas-news-stuns-eastenders-29843212/",
+   "title": "Spiralling Lee destroyed after Linda’s news stuns him In EastEnders",
+   "published": "2026-12-17T19:00:00Z",
+   "author": "Joshua Halm",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Danny Hatchard",
+    "Jake Wood",
+    "Kellie Bright",
+    "Lee Carter",
+    "Linda Carter",
+    "Max Branning"
+   ],
+   "summary": "An even worse Christmas than last year’s?!",
+   "image": null,
+   "first_seen": "2026-12-17T21:16:42.609412Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/17/tiger-attack-victims-family-say-medication-lowered-perception-risk-29855247/",
+   "title": "Tiger attack victim’s family say medication ‘lowered his perception of risk’",
+   "published": "2026-12-17T18:30:56Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "News",
+    "UK",
+    "Inquest"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-17T21:16:42.609412Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/17/peter-exposes-laurens-affair-a-twist-follows-eastenders-spoilers-reveal-happens-next-29854764/",
+   "title": "Peter exposes Lauren’s affair and a twist follows as EastEnders spoilers reveal what happens next",
+   "published": "2026-12-17T18:05:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Lauren Branning",
+    "Mark Fowler Jr",
+    "Peter Beale",
+    "Stephen Aaron-Sipple",
+    "Thomas Law"
+   ],
+   "summary": "The moment of truth.",
+   "image": null,
+   "first_seen": "2026-12-17T21:16:42.609412Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/17/jean-philippe-mateta-makes-decision-man-utd-transfer-january-window-29855239/",
+   "title": "Jean-Philippe Mateta makes decision over Manchester United transfer for January window",
+   "published": "2026-12-17T18:02:51Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Football",
+    "Sport",
+    "Crystal Palace",
+    "Crystal Palace transfer news",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Mauricio Pochettino",
+    "Premier League",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-17T21:16:42.609412Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/17/arsenal-reach-antonio-nusa-agreement-january-transfer-window-29855211/",
+   "title": "Arsenal reach Antonio Nusa ‘agreement’ for January transfer window",
+   "published": "2026-12-17T17:38:14Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Arsenal transfer news",
+    "Bundesliga",
+    "Leipzig",
+    "Mikel Arteta",
+    "Premier League",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-17T21:16:42.609412Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/17/man-utd-begin-talks-sign-mohamed-simakan-45m-january-transfer-29855111/",
+   "title": "Manchester United begin talks to sign Mohamed Simakan in £45m January transfer",
+   "published": "2026-12-17T17:01:32Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Football",
+    "Sport",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Mauricio Pochettino",
+    "Premier League",
+    "Saudi Pro League",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-17T21:16:42.609412Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/17/doomed-learjet-pilots-warned-pretty-nasty-weather-moments-deadly-crash-29854532/",
+   "title": "Doomed Learjet pilots warned of ‘pretty nasty’ weather moments before deadly crash",
+   "published": "2026-12-17T16:55:21Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News",
+    "US",
+    "Flights",
+    "Florida"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-17T21:16:42.609412Z"
+  },
+  {
    "link": "https://metro.co.uk/2026/12/17/women-girls-a-new-safe-space-turn-london-this-christmas-29854228/",
-   "title": "Women and girls have a new safe space to turn to in London this Christmas",
+   "title": "The 14 places women and girls can turn to if they feel unsafe in London this Christmas",
    "published": "2026-12-17T16:20:39Z",
    "author": "Charlie Sawyer",
    "categories": [
