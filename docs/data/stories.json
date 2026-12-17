@@ -1,10 +1,36 @@
 {
- "generated_at": "2026-12-16T21:47:02.734955Z",
+ "generated_at": "2026-12-17T02:29:46.926959Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 1449,
+ "count": 1450,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/17/daily-horoscope-december-17-2026-predictions-star-sign-29842547/",
+   "title": "Daily horoscope December 17, 2026: Today’s predictions for your star sign",
+   "published": "2026-12-17T00:01:00Z",
+   "author": "Patrick Arundell",
+   "categories": [
+    "Horoscopes",
+    "Lifestyle",
+    "Aquarius",
+    "Aries",
+    "Astrology",
+    "Cancer (star sign)",
+    "Capricorn",
+    "Gemini",
+    "Leo",
+    "Libra",
+    "Pisces",
+    "Sagittarius",
+    "Scorpio",
+    "Taurus",
+    "Virgo"
+   ],
+   "summary": "Find your December 17, 2026 horoscope for every star sign, with guidance on healing, confidence, love and money—read your forecast now.",
+   "image": null,
+   "first_seen": "2026-12-17T02:29:46.926959Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/16/ten-taken-hospital-crash-involving-double-decker-bus-eight-cars-29853647/",
    "title": "Ten taken to hospital after crash involving double-decker bus and eight cars",
