@@ -1,10 +1,241 @@
 {
- "generated_at": "2026-12-17T02:29:46.926959Z",
+ "generated_at": "2026-12-17T09:58:09.585361Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 1450,
+ "count": 1464,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/17/fish-chip-shop-war-erupts-rivals-chelsea-on-sea-coastal-town-29853774/",
+   "title": "Fish and chip shop war erupts between rivals in ‘Chelsea-on-Sea’ coastal town",
+   "published": "2026-12-17T09:34:18Z",
+   "author": "Emily Bashforth",
+   "categories": [
+    "News",
+    "UK",
+    "Norfolk"
+   ],
+   "summary": "The neighbouring businesses are at loggerheads over expansion plans.",
+   "image": null,
+   "first_seen": "2026-12-17T09:58:09.585361Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/17/end-year-masons-recognise-sandpaper-shenanigans-croke-queen-katie-29853767/",
+   "title": "The end of year Masons recognise sandpaper shenanigans and Croke queen Katie",
+   "published": "2026-12-17T09:00:00Z",
+   "author": "Kate Mason",
+   "categories": [
+    "Sport"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-17T09:58:09.585361Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/17/martin-lewis-issues-christmas-alert-for-anyone-buying-pricey-presents-29853813/",
+   "title": "Martin Lewis issues ‘Christmas alert’ for anyone buying pricey presents",
+   "published": "2026-12-17T08:59:32Z",
+   "author": "Jessica Lindsay",
+   "categories": [
+    "Lifestyle",
+    "Money",
+    "Christmas",
+    "Christmas gifts",
+    "Insurance",
+    "Martin Lewis"
+   ],
+   "summary": "Don't get caught out this festive season.",
+   "image": null,
+   "first_seen": "2026-12-17T09:58:09.585361Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/17/scenarios-unfold-uks-food-supply-hit-a-cyber-attack-29852573/",
+   "title": "What would happen if the UK’s food supply suddenly stopped?",
+   "published": "2026-12-17T08:09:33Z",
+   "author": "Josh Milton",
+   "categories": [
+    "News",
+    "UK",
+    "Cybercrime"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-17T09:58:09.585361Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/17/get-150-off-energy-bill-this-winter-29830045/",
+   "title": "Could you get £150 off your energy bill this winter?",
+   "published": "2026-12-17T08:00:00Z",
+   "author": "Sarah Davidson",
+   "categories": [
+    "Lifestyle",
+    "Money",
+    "Economy",
+    "Money Tips"
+   ],
+   "summary": "Check if you qualify for the £150 Warm Home Discount this winter, who can get it and when to call the helpline.",
+   "image": null,
+   "first_seen": "2026-12-17T09:58:09.585361Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/17/lacey-turners-strictly-come-dancing-return-confirmed-star-gives-first-update-29853705/",
+   "title": "Lacey Turner’s Strictly Come Dancing return confirmed as star gives first update",
+   "published": "2026-12-17T07:49:43Z",
+   "author": "Adam Miller",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "BBC",
+    "Ellie Taylor",
+    "Lacey Turner",
+    "Strictly Come Dancing"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-17T09:58:09.585361Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/17/mikel-arteta-already-made-decision-selling-kai-havertz-next-summer-29852701/",
+   "title": "Mikel Arteta has already made decision on selling Kai Havertz next summer",
+   "published": "2026-12-17T07:28:14Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Arsenal transfer news",
+    "Bayern Munich FC",
+    "Kai Havertz",
+    "Mikel Arteta",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-17T09:58:09.585361Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/17/donald-trump-blocks-release-epstein-files-last-minute-29853680/",
+   "title": "Donald Trump blocks release of more Epstein files at the last minute",
+   "published": "2026-12-17T07:26:24Z",
+   "author": "Emily Bashforth",
+   "categories": [
+    "News",
+    "US",
+    "Donald Trump",
+    "Jeffrey Epstein"
+   ],
+   "summary": "He called the bill 'old, yesterday’s news'.",
+   "image": null,
+   "first_seen": "2026-12-17T09:58:09.585361Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/17/fiz-publicly-brings-ross-coronation-street-christmas-showdown-29844516/",
+   "title": "Fiz publicly brings down Ross in blistering Coronation Street Christmas showdown",
+   "published": "2026-12-17T07:00:00Z",
+   "author": "Jon Boam",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Alan Halsall",
+    "Fiz Dobbs",
+    "Ian Burfield",
+    "Jennie McAlpine",
+    "Ross Wilkes",
+    "Tyrone Dobbs"
+   ],
+   "summary": "Ross has finally met his match",
+   "image": null,
+   "first_seen": "2026-12-17T09:58:09.585361Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/17/coronation-street-christmas-week-episode-spoilers-reveal-carnage-tragedy-29852949/",
+   "title": "Coronation Street Christmas week episode spoilers reveal carnage and tragedy",
+   "published": "2026-12-17T07:00:00Z",
+   "author": "Duncan Lindsay",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Alan Halsall",
+    "Fiz Dobbs",
+    "Ian Burfield",
+    "Jennie McAlpine",
+    "Ross Wilkes",
+    "Tyrone Dobbs"
+   ],
+   "summary": "Episode by episode, we reveal all",
+   "image": null,
+   "first_seen": "2026-12-17T09:58:09.585361Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/17/three-loved-ones-take-steps-protect-nicola-suffers-emmerdale-29849419/",
+   "title": "Three loved ones take steps to protect Nicola as she suffers in Emmerdale",
+   "published": "2026-12-17T07:00:00Z",
+   "author": "Duncan Lindsay",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Bradley Riches",
+    "Charlotte Bellamy",
+    "Laurel Thomas",
+    "Lewis Barton",
+    "Nicola King",
+    "Nicola Wheeler"
+   ],
+   "summary": "Without Jimmy, Nicola needs all the friends she can get",
+   "image": null,
+   "first_seen": "2026-12-17T09:58:09.585361Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/17/best-fidget-jewellery-anxiety-focus-everyday-wear-29839414/",
+   "title": "Why fidget jewellery is becoming the accessory everyone is talking about",
+   "published": "2026-12-17T07:00:00Z",
+   "author": "Louise Whitbread",
+   "categories": [
+    "Lifestyle",
+    "Shopping",
+    "Anxiety",
+    "Fashion",
+    "High Street",
+    "Metro newspaper",
+    "Stress"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-17T09:58:09.585361Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/17/eastenders-boss-reveals-ultimate-reckoning-max-linda-shock-ending-29850931/",
+   "title": "EastEnders boss reveals ‘ultimate reckoning’ for Max and Linda in shock ending",
+   "published": "2026-12-17T07:00:00Z",
+   "author": "Duncan Lindsay",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Ben Wadey",
+    "Jake Wood",
+    "Kellie Bright",
+    "Linda Carter",
+    "Max Branning"
+   ],
+   "summary": "Ending with a bang!",
+   "image": null,
+   "first_seen": "2026-12-17T09:58:09.585361Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/17/like-parents-friend-subscribes-onlyfans-29851566/",
+   "title": "What it’s like when your parents’ friend subscribes to your OnlyFans",
+   "published": "2026-12-17T06:00:00Z",
+   "author": "Alice Giddings",
+   "categories": [
+    "Lifestyle",
+    "Sex",
+    "OnlyFans",
+    "Sex work"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-17T09:58:09.585361Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/17/daily-horoscope-december-17-2026-predictions-star-sign-29842547/",
    "title": "Daily horoscope December 17, 2026: Today’s predictions for your star sign",
@@ -113,16 +344,14 @@
   },
   {
    "link": "https://metro.co.uk/2026/12/16/godfather-fans-face-418-fines-sicily-this-time-personal-29852347/",
-   "title": "The Godfather fans could face £418 fines in Sicily — and this time, it is personal",
-   "published": "2026-12-16T17:25:34Z",
-   "author": "Charlie Sawyer",
+   "title": "Sicily’s Corleone bans selfies at graves of Godfathers in crackdown on ‘mob tourism’",
+   "published": "2026-12-16T17:25:04Z",
+   "author": "Sam Corbishley",
    "categories": [
-    "Lifestyle",
-    "Travel",
-    "Italy",
-    "Sicily",
-    "Tourism",
-    "Travel Advice"
+    "News",
+    "World",
+    "Crime News",
+    "Francis Ford Coppola"
    ],
    "summary": "",
    "image": null,
