@@ -1,10 +1,41 @@
 {
- "generated_at": "2026-12-18T00:41:55.766262Z",
+ "generated_at": "2026-12-18T06:41:28.338532Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 1501,
+ "count": 1503,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/18/map-shows-worst-sewage-dumps-near-taking-years-punished-29854021/",
+   "title": "Map shows the worst sewage dumps near you taking years to be punished",
+   "published": "2026-12-18T06:00:00Z",
+   "author": "Luke Alsford",
+   "categories": [
+    "News",
+    "UK",
+    "Andy Burnham",
+    "Environment Agency"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-18T06:41:28.338532Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/18/tried-sex-husband-every-day-a-week-went-29840239/",
+   "title": "I tried to have sex with my husband every day for a week — here’s how it went",
+   "published": "2026-12-18T05:00:00Z",
+   "author": "Alice Giddings",
+   "categories": [
+    "Lifestyle",
+    "Sex",
+    "How I Do It",
+    "Marriage",
+    "Relationships"
+   ],
+   "summary": "Sex isn't always a priority when you're a married mum of three.",
+   "image": null,
+   "first_seen": "2026-12-18T06:41:28.338532Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/18/daily-horoscope-december-18-2026-predictions-star-sign-29842549/",
    "title": "Daily horoscope December 18, 2026: Today’s predictions for your star sign",
