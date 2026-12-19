@@ -1,10 +1,73 @@
 {
- "generated_at": "2026-12-19T18:29:42.615269Z",
+ "generated_at": "2026-12-19T22:14:13.771243Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 1580,
+ "count": 1584,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/19/burnham-condemns-government-insiders-attacking-king-lords-intervention-29857175/",
+   "title": "Burnham condemns government insiders attacking King over Lords intervention",
+   "published": "2026-12-19T21:45:28Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "News",
+    "Politics",
+    "Andy Burnham",
+    "House of Lords",
+    "Kemi Badenoch",
+    "King Charles III"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-19T22:14:13.771243Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/19/bbc-viewers-emotional-strictly-come-dancing-star-says-goodbye-11-years-29857082/",
+   "title": "BBC viewers emotional as Strictly Come Dancing star says goodbye after 11 years",
+   "published": "2026-12-19T21:44:32Z",
+   "author": "Rebecca Cook",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "BBC",
+    "Neil Jones",
+    "Strictly Come Dancing"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-19T22:14:13.771243Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/19/tabby-stoecker-celebrates-strictly-come-dancing-win-tear-jerking-bbc-finale-29857043/",
+   "title": "Tabby Stoecker celebrates Strictly Come Dancing win after tear-jerking BBC finale",
+   "published": "2026-12-19T21:03:23Z",
+   "author": "Rebecca Cook",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "BBC",
+    "Strictly Come Dancing"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-19T22:14:13.771243Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/19/melania-trump-issues-furious-response-republicans-epstein-lies-rare-outburst-29857120/",
+   "title": "Melania Trump issues furious response to Republican’s Epstein ‘lies’ with rare outburst",
+   "published": "2026-12-19T20:53:19Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "News",
+    "US",
+    "Donald Trump",
+    "Melania Trump"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-19T22:14:13.771243Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/19/im-a-22-year-old-virgin-boyfriends-christmas-gift-making-nervous-29852774/",
    "title": "I’m a 22-year-old virgin — my boyfriend’s Christmas gift is making me nervous",
