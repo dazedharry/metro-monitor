@@ -1,10 +1,240 @@
 {
- "generated_at": "2026-12-19T07:59:20.939586Z",
+ "generated_at": "2026-12-19T14:15:36.230286Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 1560,
+ "count": 1573,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/19/naga-munchetty-bids-emotional-goodbye-bbc-breakfast-17-years-29856917/",
+   "title": "Naga Munchetty bids emotional farewell to BBC Breakfast after 17 years",
+   "published": "2026-12-19T13:33:24Z",
+   "author": "Metro TV Reporter",
+   "categories": [
+    "Entertainment",
+    "BBC",
+    "BBC Breakfast",
+    "Boris Johnson",
+    "Michelle Obama",
+    "Mick Jagger",
+    "Naga Munchetty"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-19T14:15:36.230286Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/19/arsenal-warned-re-signing-former-star-instead-antonio-nusa-29856914/",
+   "title": "Arsenal warned against re-signing former star instead of Antonio Nusa",
+   "published": "2026-12-19T13:32:38Z",
+   "author": "James Goldman",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Arsenal transfer news",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-19T14:15:36.230286Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/19/roberto-de-zerbi-sends-clear-message-man-utd-transfer-target-richarlison-29856904/",
+   "title": "Roberto De Zerbi sends clear message to Man Utd transfer target Richarlison",
+   "published": "2026-12-19T12:58:03Z",
+   "author": "Metro Transfer News Reporter",
+   "categories": [
+    "Football",
+    "Sport",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Richarlison",
+    "Tottenham Hotspur",
+    "Tottenham Hotspur transfer news",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-19T14:15:36.230286Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/19/woman-called-999-couldnt-deal-big-spider-29856881/",
+   "title": "Woman called 999 because she ‘couldn’t deal’ with big spider",
+   "published": "2026-12-19T12:07:21Z",
+   "author": "Emily Bashforth",
+   "categories": [
+    "News",
+    "UK",
+    "Spiders"
+   ],
+   "summary": "Police had 'no words'.",
+   "image": null,
+   "first_seen": "2026-12-19T14:15:36.230286Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/19/first-date-a-naked-spa-incredibly-sexy-29823128/",
+   "title": "Our first date was at a naked spa – it was incredibly sexy",
+   "published": "2026-12-19T12:00:00Z",
+   "author": "Lottie Coltman",
+   "categories": [
+    "Lifestyle",
+    "Sex",
+    "Dating",
+    "First Person",
+    "Real Life",
+    "Relationships",
+    "So, How Did It Go?"
+   ],
+   "summary": "I'd met Mateo for the first time about 10 minutes earlier, and now my bare body was pressed against his.",
+   "image": null,
+   "first_seen": "2026-12-19T14:15:36.230286Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/19/josie-gibson-reveals-father-second-baby-baffling-pregnancy-announcement-29856863/",
+   "title": "Josie Gibson reveals father of second baby after baffling fans with pregnancy announcement",
+   "published": "2026-12-19T10:27:32Z",
+   "author": "Emily Bashforth",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Josie Gibson",
+    "This Morning"
+   ],
+   "summary": "She's responded to the questions.",
+   "image": null,
+   "first_seen": "2026-12-19T14:15:36.230286Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/19/lacey-turners-injury-means-one-worthy-strictly-come-dancing-winner-29854843/",
+   "title": "Lacey Turner’s injury means there’s only one worthy Strictly Come Dancing winner",
+   "published": "2026-12-19T10:00:00Z",
+   "author": "Adam Miller",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "BBC",
+    "Delta Goodrem",
+    "Kai Widdrington",
+    "Opinion",
+    "Strictly Come Dancing"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-19T14:15:36.230286Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/19/fluffy-duck-might-wildly-unfashionable-perfect-christmas-29854488/",
+   "title": "The Fluffy Duck might be wildly unfashionable, but it’s perfect for Christmas",
+   "published": "2026-12-19T10:00:00Z",
+   "author": "Robertson Buckhaven",
+   "categories": [
+    "Food",
+    "Lifestyle",
+    "70s nostalgia",
+    "Alcohol",
+    "Christmas",
+    "Drink Up",
+    "Drinks"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-19T14:15:36.230286Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/19/inbetweeners-favourite-confirms-return-new-movie-threatening-take-down-bosses-29856836/",
+   "title": "Inbetweeners favourite confirms return for new movie after threatening to ‘take down’ bosses",
+   "published": "2026-12-19T09:37:05Z",
+   "author": "Emily Bashforth",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Blake Harrison",
+    "Greg Davies",
+    "James Buckley",
+    "Joe Thomas",
+    "Netflix",
+    "Simon Bird",
+    "The Inbetweeners"
+   ],
+   "summary": "Finally!",
+   "image": null,
+   "first_seen": "2026-12-19T14:15:36.230286Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/19/im-a-reformed-fraudster-avoid-scammed-this-christmas-29839949/",
+   "title": "‘I’m a reformed fraudster – here’s how to avoid being scammed this Christmas’",
+   "published": "2026-12-19T09:00:00Z",
+   "author": "Josh Milton",
+   "categories": [
+    "News",
+    "UK"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-19T14:15:36.230286Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/19/britains-got-talent-icon-dies-aged-69-14-year-entertainment-career-29856801/",
+   "title": "Britain’s Got Talent icon dies aged 69 after 14-year entertainment career",
+   "published": "2026-12-19T08:11:13Z",
+   "author": "Emily Bashforth",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Britain's Got Talent",
+    "ITV"
+   ],
+   "summary": "His audition is certainly in the BGT Hall of Fame.",
+   "image": null,
+   "first_seen": "2026-12-19T14:15:36.230286Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/19/sale-a-family-home-secured-us-375-000-london-two-bed-29821914/",
+   "title": "What I Own: The sale of a family home secured us our £375,000 London two-bed",
+   "published": "2026-12-19T08:00:00Z",
+   "author": "Eleanor Noyce",
+   "categories": [
+    "Lifestyle",
+    "Property",
+    "Home renovations",
+    "Housing",
+    "London",
+    "Property Prices",
+    "What I Own"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-19T14:15:36.230286Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/19/alan-shearers-premier-league-predictions-including-arsenal-vs-man-utd-2-29855935/",
+   "title": "Alan Shearer’s Premier League predictions including Arsenal vs Man Utd",
+   "published": "2026-12-19T08:00:00Z",
+   "author": "Alan Shearer",
+   "categories": [
+    "Football",
+    "Sport",
+    "AFC Bournemouth",
+    "Alan Shearer",
+    "Arsenal",
+    "Aston Villa",
+    "Brentford FC",
+    "Brighton & Hove Albion",
+    "Crystal Palace",
+    "Everton",
+    "Liverpool FC",
+    "Manchester City FC",
+    "Manchester United",
+    "Newcastle United",
+    "Premier League",
+    "Sunderland FC",
+    "Tottenham Hotspur"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-19T14:15:36.230286Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/19/best-mens-knitwear-shop-this-winter-m-s-reiss-29840986/",
    "title": "Men’s knitwear has had a glow-up and these are the pieces leading the trend",
