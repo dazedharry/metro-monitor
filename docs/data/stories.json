@@ -1,10 +1,86 @@
 {
- "generated_at": "2026-12-20T13:27:28.961570Z",
+ "generated_at": "2026-12-20T18:31:04.112615Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 1602,
+ "count": 1606,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/20/met-office-reveals-whether-a-white-christmas-this-year-29857502/",
+   "title": "Met Office reveals whether we’ll have a White Christmas this year",
+   "published": "2026-12-20T16:58:57Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News",
+    "UK",
+    "Christmas",
+    "Met Office",
+    "UK weather",
+    "Weather"
+   ],
+   "summary": "The snow verdict is out.",
+   "image": null,
+   "first_seen": "2026-12-20T18:31:04.112615Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/20/thomas-frank-gives-jean-philippe-mateta-injury-update-crystal-palace-draw-29857510/",
+   "title": "Thomas Frank gives Jean-Philippe Mateta injury update after Crystal Palace draw",
+   "published": "2026-12-20T16:57:14Z",
+   "author": "Callum McAvoy",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Crystal Palace",
+    "Manchester United Transfer News",
+    "Premier League",
+    "Sunderland FC",
+    "Thomas Frank"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-20T18:31:04.112615Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/20/ian-wright-names-man-utd-target-can-save-club-relegation-29857413/",
+   "title": "Ian Wright names Man Utd target who can save club from relegation",
+   "published": "2026-12-20T14:35:40Z",
+   "author": "Callum McAvoy",
+   "categories": [
+    "Football",
+    "Sport",
+    "Crystal Palace",
+    "Crystal Palace transfer news",
+    "Ian Wright",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Micah Richards",
+    "Premier League"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-20T18:31:04.112615Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/20/arsenal-hold-talks-sign-51m-star-ahead-man-utd-target-january-29857419/",
+   "title": "Arsenal hold talks to sign £51m star ahead of Man Utd target in January",
+   "published": "2026-12-20T14:21:45Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Arsenal transfer news",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Ollie Watkins",
+    "Premier League",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-20T18:31:04.112615Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/20/rene-meulensteen-reveals-way-man-utd-can-avoid-losing-arsenal-29857373/",
    "title": "Rene Meulensteen reveals the only way Man Utd can avoid losing to Arsenal",
