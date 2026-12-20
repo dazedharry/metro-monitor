@@ -1,10 +1,99 @@
 {
- "generated_at": "2026-12-20T18:31:04.112615Z",
+ "generated_at": "2026-12-20T22:29:29.942044Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 1606,
+ "count": 1611,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/20/beau-greaves-barred-womens-tournament-world-darts-championship-win-29857652/",
+   "title": "Beau Greaves barred from women’s tournament after World Darts Championship win",
+   "published": "2026-12-20T22:28:49Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Sport",
+    "Beau Greaves",
+    "Darts",
+    "World Darts Championship"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-20T22:29:29.942044Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/20/gary-neville-names-three-signings-sleepwalking-man-utd-must-make-arsenal-defeat-29857651/",
+   "title": "Gary Neville names three signings ‘sleepwalking’ Man Utd must make after Arsenal defeat",
+   "published": "2026-12-20T22:10:16Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Football",
+    "Sport",
+    "Gary Neville",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Premier League",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-20T22:29:29.942044Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/20/roy-keane-names-two-man-utd-stars-doesnt-trust-arsenal-defeat-29857627/",
+   "title": "Roy Keane names two Man Utd stars he ‘doesn’t trust’ after Arsenal defeat",
+   "published": "2026-12-20T20:25:19Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Manchester United",
+    "Marcus Rashford",
+    "Mason Mount",
+    "Premier League",
+    "Roy Keane"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-20T22:29:29.942044Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/20/mikel-arteta-makes-mauricio-pochettino-prediction-arsenal-beat-man-utd-29857600/",
+   "title": "Mikel Arteta makes Mauricio Pochettino prediction after Arsenal beat Man Utd",
+   "published": "2026-12-20T20:04:19Z",
+   "author": "Callum McAvoy",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Manchester United",
+    "Mauricio Pochettino",
+    "Mikel Arteta",
+    "Premier League"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-20T22:29:29.942044Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/20/mikel-arteta-aims-dig-harry-maguire-arsenal-beat-man-utd-29857605/",
+   "title": "Mikel Arteta aims dig at Harry Maguire after Arsenal beat Manchester United",
+   "published": "2026-12-20T19:51:55Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Gabriel Magalhaes",
+    "Harry Maguire",
+    "Manchester United",
+    "Mikel Arteta",
+    "Premier League"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-20T22:29:29.942044Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/20/met-office-reveals-whether-a-white-christmas-this-year-29857502/",
    "title": "Met Office reveals whether we’ll have a White Christmas this year",
