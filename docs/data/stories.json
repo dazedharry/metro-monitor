@@ -1,10 +1,113 @@
 {
- "generated_at": "2026-12-20T22:29:29.942044Z",
+ "generated_at": "2026-12-21T02:13:55.224246Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 1611,
+ "count": 1616,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/21/michael-owen-worried-mauricio-pochettino-claim-arsenal-defeat-29857648/",
+   "title": "Michael Owen ‘worried’ by Mauricio Pochettino claim after Arsenal defeat",
+   "published": "2026-12-21T01:20:34Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Manchester United",
+    "Mauricio Pochettino",
+    "Michael Owen",
+    "Premier League"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-21T02:13:55.224246Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/21/xabi-alonso-sends-message-alejandro-garnacho-chelsea-return-29857678/",
+   "title": "Xabi Alonso sends message to Alejandro Garnacho over Chelsea return",
+   "published": "2026-12-21T00:30:22Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Football",
+    "Sport",
+    "Alejandro Garnacho",
+    "Aston Villa",
+    "Chelsea FC",
+    "Chelsea transfer news",
+    "Manchester United",
+    "Premier League",
+    "Unai Emery",
+    "Xabi Alonso"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-21T02:13:55.224246Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/21/daily-horoscope-december-21-2026-predictions-star-sign-29842559/",
+   "title": "Daily horoscope December 21, 2026: Today’s predictions for your star sign",
+   "published": "2026-12-21T00:01:00Z",
+   "author": "Patrick Arundell",
+   "categories": [
+    "Horoscopes",
+    "Lifestyle",
+    "Aquarius",
+    "Aries",
+    "Astrology",
+    "Cancer (star sign)",
+    "Capricorn",
+    "Gemini",
+    "Leo",
+    "Libra",
+    "Pisces",
+    "Sagittarius",
+    "Scorpio",
+    "Taurus",
+    "Virgo"
+   ],
+   "summary": "Find your December 21, 2026 horoscope for every star sign, with guidance on healing, confidence, love and money—read your forecast now.",
+   "image": null,
+   "first_seen": "2026-12-21T02:13:55.224246Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/20/coronation-streets-sue-devaney-reveals-sad-christmas-ending-debbie-webster-29853594/",
+   "title": "Coronation Street legend Sue Devaney reveals sad Christmas ending for devastated Debbie Webster",
+   "published": "2026-12-20T23:59:00Z",
+   "author": "Duncan Lindsay",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Debbie Webster",
+    "Ronnie Bailey",
+    "Sue Devaney",
+    "Vinta Morgan"
+   ],
+   "summary": "From joy to despair this Christmas",
+   "image": null,
+   "first_seen": "2026-12-21T02:13:55.224246Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/20/jose-mourinho-makes-vinicius-jr-claim-arsenal-transfer-link-29857669/",
+   "title": "Jose Mourinho makes Vinicius Jr claim after Arsenal transfer link",
+   "published": "2026-12-20T23:29:37Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Arsenal transfer news",
+    "La Liga",
+    "Premier League",
+    "Real Madrid",
+    "Real Madrid transfer news",
+    "Transfer News and Rumours",
+    "Vinicius Junior"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-21T02:13:55.224246Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/20/beau-greaves-barred-womens-tournament-world-darts-championship-win-29857652/",
    "title": "Beau Greaves barred from women’s tournament after World Darts Championship win",
