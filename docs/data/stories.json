@@ -1,10 +1,468 @@
 {
- "generated_at": "2026-12-21T09:01:43.125021Z",
+ "generated_at": "2026-12-21T19:06:17.218159Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 1627,
+ "count": 1655,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/21/lauren-mark-face-music-caught-kissing-eastenders-spoilers-reveal-next-29857675/",
+   "title": "Lauren and Mark face the music after they’re caught kissing as EastEnders spoilers reveal what’s next",
+   "published": "2026-12-21T18:05:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Adam Woodyatt",
+    "Ian Beale",
+    "Jacqueline Jossa",
+    "Lauren Branning",
+    "Mark Fowler Jr",
+    "Oscar Branning",
+    "Peter Beale",
+    "Pierre Counihan-Moullier",
+    "Stephen Aaron-Sipple",
+    "Thomas Law"
+   ],
+   "summary": "Busted! And it gets worse.",
+   "image": null,
+   "first_seen": "2026-12-21T19:06:17.218159Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/21/jamie-carragher-sends-message-mauricio-pochettino-untrustworthy-man-utd-star-29858816/",
+   "title": "Jamie Carragher sends message to Mauricio Pochettino over ‘untrustworthy’ Man Utd star",
+   "published": "2026-12-21T18:03:14Z",
+   "author": "Callum McAvoy",
+   "categories": [
+    "Football",
+    "Sport",
+    "Jamie Carragher",
+    "Manchester United",
+    "Marcus Rashford",
+    "Mauricio Pochettino",
+    "Premier League",
+    "Roy Keane"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-21T19:06:17.218159Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/21/marry-someone-wouldnt-mind-divorcing-advice-dividing-internet-29857972/",
+   "title": "‘Marry someone who you wouldn’t mind divorcing’ is the advice dividing the internet",
+   "published": "2026-12-21T17:00:00Z",
+   "author": "Alice Giddings",
+   "categories": [
+    "Lifestyle",
+    "Sex",
+    "Divorce",
+    "Instagram",
+    "Marriage",
+    "Relationships"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-21T19:06:17.218159Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/21/mum-gives-birth-atlantic-lucky-baby-gets-free-flights-25-years-29858607/",
+   "title": "Mum gives birth over the Atlantic – and her lucky baby gets free flights for up to 25 years",
+   "published": "2026-12-21T16:39:11Z",
+   "author": "Charlie Sawyer",
+   "categories": [
+    "Lifestyle",
+    "Travel",
+    "Baby",
+    "Europe Travel",
+    "Mums"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-21T19:06:17.218159Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/21/chelsea-star-takes-swipe-liverpool-fans-they-first-say-bad-things-29858639/",
+   "title": "Chelsea star takes swipe at Liverpool fans: ‘They are the first to say bad things’",
+   "published": "2026-12-21T16:18:43Z",
+   "author": "Callum McAvoy",
+   "categories": [
+    "Football",
+    "Sport",
+    "Chelsea FC",
+    "Liverpool FC",
+    "Moises Caicedo",
+    "Premier League",
+    "Romeo Lavia"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-21T19:06:17.218159Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/21/chef-ordered-pay-money-exists-universe-29858542/",
+   "title": "Chef ordered to pay more money than exists in the universe",
+   "published": "2026-12-21T15:42:58Z",
+   "author": "Josh Milton",
+   "categories": [
+    "News",
+    "UK",
+    "Cornwall"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-21T19:06:17.218159Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/21/tv-show-branded-the-worst-ever-returning-a-new-series-next-year-29858499/",
+   "title": "TV show branded ‘the worst ever’ is returning for a new series next year",
+   "published": "2026-12-21T15:23:00Z",
+   "author": "Tom Percival",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Mrs Brown's Boys"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-21T19:06:17.218159Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/21/frozen-pigs-head-unfit-eat-buckets-blood-found-mini-market-29857785/",
+   "title": "Frozen pig’s head ‘unfit to eat’ and buckets of blood found at mini market",
+   "published": "2026-12-21T14:44:48Z",
+   "author": "Davina Jethwa",
+   "categories": [
+    "News",
+    "UK",
+    "Health News",
+    "Kent"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-21T19:06:17.218159Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/21/police-hunt-man-santa-hat-shocking-fight-outside-london-pub-29858429/",
+   "title": "Police hunt man in Santa hat after ‘shocking’ fight outside London pub",
+   "published": "2026-12-21T14:39:10Z",
+   "author": "John Dunne",
+   "categories": [
+    "News",
+    "UK",
+    "Christmas",
+    "Crime News",
+    "London",
+    "Metropolitan Police"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-21T19:06:17.218159Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/21/ai-agents-go-rogue-get-married-a-daughter-29858332/",
+   "title": "AI agents go rogue, get married and have a daughter – how much further will they go?",
+   "published": "2026-12-21T14:38:42Z",
+   "author": "Luke Alsford",
+   "categories": [
+    "News",
+    "Tech",
+    "Artificial Intelligence"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-21T19:06:17.218159Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/21/women-say-controlling-periods-like-urine-possible-29857909/",
+   "title": "Women say they’re ‘controlling’ their periods like urine — but is it possible?",
+   "published": "2026-12-21T13:47:06Z",
+   "author": "Charlie Sawyer",
+   "categories": [
+    "Health",
+    "Lifestyle",
+    "Health Advice",
+    "TikTok",
+    "Women"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-21T19:06:17.218159Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/21/british-families-trusting-family-cooking-secrets-ai-this-christmas-29858385/",
+   "title": "How British families are trusting family cooking secrets over AI this Christmas",
+   "published": "2026-12-21T13:25:42Z",
+   "author": "Sarah Ingram",
+   "categories": [
+    "News",
+    "Tech",
+    "Christmas",
+    "cooking",
+    "Sainsbury's"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-21T19:06:17.218159Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/21/katherine-ryans-daughter-tamzin-outhwaites-trans-son-confirm-relationship-29858348/",
+   "title": "Katherine Ryan’s daughter and Tamzin Outhwaite’s trans son confirm relationship: ‘Love you!’",
+   "published": "2026-12-21T13:20:15Z",
+   "author": "Adam Miller",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Katherine Ryan",
+    "Tamzin Outhwaite",
+    "Tom Ellis"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-21T19:06:17.218159Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/21/serious-crash-multiple-casualties-closes-part-m5-29858356/",
+   "title": "Major motorway closed for hours after serious crash with ‘multiple casualties’",
+   "published": "2026-12-21T13:14:35Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News",
+    "UK",
+    "Crash",
+    "National Highways"
+   ],
+   "summary": "One witness described as the crash as 'absolute carnage.'",
+   "image": null,
+   "first_seen": "2026-12-21T19:06:17.218159Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/21/feederism-forbidden-sexual-fetish-nearly-a-fifth-us-appetite-29858034/",
+   "title": "Feederism is the ‘forbidden’ sexual fetish nearly a fifth of us have an appetite for",
+   "published": "2026-12-21T13:06:30Z",
+   "author": "Alice Giddings",
+   "categories": [
+    "Lifestyle",
+    "Sex",
+    "fetish",
+    "Sex work"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-21T19:06:17.218159Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/21/joanne-young-became-pregnant-husband-drugged-let-strangers-rape-29857850/",
+   "title": "Husband who drugged Joanne Young and got strangers to rape her jailed for life",
+   "published": "2026-12-21T12:52:21Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "UK",
+    "Crime News"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-21T19:06:17.218159Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/21/son-ordered-remove-christmas-decorations-parents-memorial-bench-one-complaint-29857849/",
+   "title": "Son ordered to remove Christmas decorations from parents’ memorial bench after ‘one complaint’",
+   "published": "2026-12-21T12:43:06Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News",
+    "UK",
+    "London"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-21T19:06:17.218159Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/21/new-jab-gives-hope-alzheimers-cure-work-get-29857908/",
+   "title": "New jab gives hope for Alzheimer’s cure – how does it work and who could get it?",
+   "published": "2026-12-21T12:27:44Z",
+   "author": "Josh Milton",
+   "categories": [
+    "News",
+    "UK",
+    "Health News"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-21T19:06:17.218159Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/21/aston-villa-make-final-decision-signing-chelsea-loanee-alejandro-garnacho-29858132/",
+   "title": "Aston Villa make final decision on signing Chelsea loanee Alejandro Garnacho",
+   "published": "2026-12-21T12:19:06Z",
+   "author": "Callum McAvoy",
+   "categories": [
+    "Football",
+    "Sport",
+    "Alejandro Garnacho",
+    "Aston Villa",
+    "Aston Villa Transfer News",
+    "Chelsea FC",
+    "Chelsea transfer news",
+    "Premier League",
+    "Transfer News and Rumours",
+    "Xabi Alonso"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-21T19:06:17.218159Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/21/3-45-supermarket-emergency-kit-save-christmas-dinner-disaster-29858128/",
+   "title": "The £3.45 supermarket ’emergency’ kit that could save your Christmas dinner disaster",
+   "published": "2026-12-21T12:16:45Z",
+   "author": "Courtney Pochin",
+   "categories": [
+    "Food",
+    "Lifestyle",
+    "Christmas",
+    "Foodie",
+    "Hacks",
+    "Recipes"
+   ],
+   "summary": "You only need five items.",
+   "image": null,
+   "first_seen": "2026-12-21T19:06:17.218159Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/21/taskmaster-star-amy-gledhill-emotional-revealing-incredible-results-breast-reduction-29858025/",
+   "title": "Taskmaster star Amy Gledhill ’emotional’ revealing incredible results of breast reduction",
+   "published": "2026-12-21T11:55:43Z",
+   "author": "Adam Miller",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Last One Laughing",
+    "Taskmaster"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-21T19:06:17.218159Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/21/naga-munchettys-bbc-breakfast-replacement-finally-confirmed-i-cant-wait-29858089/",
+   "title": "Naga Munchetty’s BBC Breakfast replacement finally confirmed: ‘I can’t wait!’",
+   "published": "2026-12-21T11:32:56Z",
+   "author": "Adam Miller",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "BBC Breakfast",
+    "Naga Munchetty",
+    "Sally Nugent"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-21T19:06:17.218159Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/21/man-utd-hope-signing-richarlison-10m-trabzonspor-deal-29857963/",
+   "title": "Man Utd given hope of signing Richarlison despite £10m Trabzonspor deal",
+   "published": "2026-12-21T11:23:37Z",
+   "author": "Callum McAvoy",
+   "categories": [
+    "Football",
+    "Sport",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Premier League",
+    "Richarlison",
+    "Tottenham Hotspur",
+    "Tottenham Hotspur transfer news",
+    "Trabzonspor",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-21T19:06:17.218159Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/21/family-cheeky-autistic-boy-found-dead-parents-wedding-day-pays-tribute-29857990/",
+   "title": "Family of ‘cheeky’ autistic boy found dead on parents’ wedding day pays tribute",
+   "published": "2026-12-21T11:20:46Z",
+   "author": "Josh Milton",
+   "categories": [
+    "News",
+    "UK"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-21T19:06:17.218159Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/21/wayne-rooney-disagrees-bruno-fernandes-man-utd-relegation-prediction-29857841/",
+   "title": "Wayne Rooney disagrees with Bruno Fernandes over Man Utd relegation prediction",
+   "published": "2026-12-21T10:13:58Z",
+   "author": "Callum McAvoy",
+   "categories": [
+    "Football",
+    "Sport",
+    "Alan Shearer",
+    "Bruno Fernandes",
+    "Crystal Palace",
+    "Fulham FC",
+    "Ipswich Town",
+    "Manchester United",
+    "Premier League",
+    "Sunderland FC",
+    "Wayne Rooney"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-21T19:06:17.218159Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/21/russell-brands-gets-stark-complaint-daughter-ahead-first-christmas-behind-bars-29857877/",
+   "title": "Russell Brand gets stark complaint from daughter ahead of first Christmas behind bars",
+   "published": "2026-12-21T10:07:59Z",
+   "author": "Adam Miller",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Russell Brand"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-21T19:06:17.218159Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/21/bbc-star-leaves-role-for-last-time-26-years-29857809/",
+   "title": "BBC star leaves role ‘for the very last time’ after 26 years",
+   "published": "2026-12-21T09:51:36Z",
+   "author": "Tom Percival",
+   "categories": [
+    "Entertainment",
+    "TV"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-21T19:06:17.218159Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/21/ross-kicked-tyrone-jake-exposes-evil-long-awaited-coronation-street-twist-29856561/",
+   "title": "Ross kicked out by Tyrone as Jake exposes his evil in long-awaited Coronation Street twist",
+   "published": "2026-12-21T09:44:47Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Alan Halsall",
+    "Fiz Dobbs",
+    "Gary Windass",
+    "Ian Burfield",
+    "Ross Wilkes",
+    "Tyrone Dobbs"
+   ],
+   "summary": "Caught out at last!",
+   "image": null,
+   "first_seen": "2026-12-21T19:06:17.218159Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/21/eamonn-holmes-made-heartbreaking-prediction-death-came-true-29857812/",
    "title": "Eamonn Holmes made heartbreaking prediction about his death that came true",
