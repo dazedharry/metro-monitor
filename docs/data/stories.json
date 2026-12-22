@@ -1,10 +1,499 @@
 {
- "generated_at": "2026-12-22T09:01:45.883134Z",
+ "generated_at": "2026-12-22T16:53:08.129985Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 1674,
+ "count": 1704,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/22/diego-maradonas-doctor-sentenced-10-years-prison-argentine-icons-death-29860174/",
+   "title": "Diego Maradona’s doctor sentenced to 10 years in prison over Argentine icon’s death",
+   "published": "2026-12-22T16:19:25Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Football",
+    "Sport",
+    "Argentina",
+    "Argentina football team",
+    "Diego Maradona"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-22T16:53:08.129985Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/22/best-statement-flats-women-m-s-kurt-geiger-mango-29844091/",
+   "title": "Best embellished ballet flats to shop now from M&S, Topshop and Kurt Geiger",
+   "published": "2026-12-22T16:00:00Z",
+   "author": "Louise Whitbread",
+   "categories": [
+    "Lifestyle",
+    "Shopping",
+    "Fashion",
+    "High Street",
+    "Metro newspaper"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-22T16:53:08.129985Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/22/london-tube-strike-announced-new-years-eve-lines-affected-29860055/",
+   "title": "London Tube strike announced for New Year’s Eve – which lines are affected?",
+   "published": "2026-12-22T15:57:48Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News",
+    "UK",
+    "London",
+    "London Underground",
+    "Strikes",
+    "Travel News"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-22T16:53:08.129985Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/22/worlds-biggest-lottery-giving-away-nearly-3-000-000-000-today-29860081/",
+   "title": "The world’s biggest lottery is giving away nearly £3,000,000,000 today",
+   "published": "2026-12-22T15:53:34Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "World",
+    "Lottery",
+    "Spain"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-22T16:53:08.129985Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/22/man-utds-relegation-rivals-interested-signing-amad-diallo-29859860/",
+   "title": "Man Utd’s relegation rivals interested in signing Amad Diallo",
+   "published": "2026-12-22T15:24:04Z",
+   "author": "Callum McAvoy",
+   "categories": [
+    "Football",
+    "Sport",
+    "AC Milan",
+    "Amad Diallo",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Premier League",
+    "Sunderland FC",
+    "Sunderland transfer news",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-22T16:53:08.129985Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/22/ian-wright-tells-mikel-arteta-drop-arsenal-star-man-utd-win-29859855/",
+   "title": "Ian Wright tells Mikel Arteta to drop Arsenal star after Manchester United win",
+   "published": "2026-12-22T15:16:07Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Bruno Guimaraes",
+    "Ian Wright",
+    "Mikel Arteta",
+    "Myles Lewis-Skelly",
+    "Premier League"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-22T16:53:08.129985Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/22/katherine-ryan-shared-fears-daughter-violet-new-romance-tamzin-outhwaites-trans-son-29859756/",
+   "title": "Katherine Ryan shared fears for daughter Violet before new romance with Tamzin Outhwaite’s trans son",
+   "published": "2026-12-22T15:07:46Z",
+   "author": "Emily Bashforth",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Katherine Ryan",
+    "Tamzin Outhwaite",
+    "Tom Ellis"
+   ],
+   "summary": "Both mums have given the romance their approval.",
+   "image": null,
+   "first_seen": "2026-12-22T16:53:08.129985Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/22/inside-dark-group-chats-men-teach-drug-rape-partners-29859431/",
+   "title": "The horrifying scale of online forums where men share how to drug and rape their partners",
+   "published": "2026-12-22T15:06:36Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News",
+    "UK",
+    "Crime News",
+    "Sexual Violence",
+    "This is Not Right"
+   ],
+   "summary": "Operations are ongoing across the UK to hunt down more perpetrators.",
+   "image": null,
+   "first_seen": "2026-12-22T16:53:08.129985Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/22/abigail-caught-huge-cast-changes-confirmed-hollyoaks-reveals-big-2027-spoilers-29859762/",
+   "title": "Abigail caught and huge cast changes confirmed as Hollyoaks reveals big 2027 spoilers",
+   "published": "2026-12-22T15:00:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Hollyoaks",
+    "Soaps",
+    "Brooke Vincent",
+    "Frankie Osborne",
+    "Lucas Hay"
+   ],
+   "summary": "It's going to be a New Year to remember in the village!",
+   "image": null,
+   "first_seen": "2026-12-22T16:53:08.129985Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/22/oscar-curtis-exits-hollyoaks-life-changing-4-years-lucas-hay-29859216/",
+   "title": "Hollyoaks star Oscar Curtis quits after ‘life-changing’ 4 years as Lucas Hay",
+   "published": "2026-12-22T15:00:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Hollyoaks",
+    "Soaps",
+    "Dillon Ray",
+    "Lucas Hay",
+    "Nathaniel Dass",
+    "Oscar Curtis",
+    "Ste Hay"
+   ],
+   "summary": "A major goodbye as star Oscar reveals all to Metro.",
+   "image": null,
+   "first_seen": "2026-12-22T16:53:08.129985Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/22/deadly-virus-emerges-china-experts-dont-know-29858963/",
+   "title": "Deadly virus emerges in China – and experts don’t know why",
+   "published": "2026-12-22T14:49:14Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News",
+    "World",
+    "China",
+    "Health News",
+    "World Health Organisation"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-22T16:53:08.129985Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/22/dramatic-moment-car-ploughs-soft-play-cafe-narrowly-misses-cleaner-29859854/",
+   "title": "Dramatic moment car ploughs into soft play cafe and narrowly misses cleaner",
+   "published": "2026-12-22T14:27:51Z",
+   "author": "john-h-dunne",
+   "categories": [
+    "News",
+    "UK",
+    "Christmas",
+    "Crime News",
+    "London"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-22T16:53:08.129985Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/22/marco-pierre-whites-estranged-wife-mati-conejero-dies-pancreatic-cancer-aged-62-29859824/",
+   "title": "Marco Pierre White’s estranged wife Mati Conejero dies from pancreatic cancer aged 62",
+   "published": "2026-12-22T14:12:10Z",
+   "author": "Emily Bashforth",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Celebrity Deaths",
+    "Marco Pierre White"
+   ],
+   "summary": "She and the chef shared three children.",
+   "image": null,
+   "first_seen": "2026-12-22T16:53:08.129985Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/22/major-uk-retailer-cancer-reproductive-warning-gifts-actually-means-29859498/",
+   "title": "Major UK retailer has ‘cancer and reproductive warning’ on gifts — here’s what it actually means",
+   "published": "2026-12-22T13:49:04Z",
+   "author": "Courtney Pochin",
+   "categories": [
+    "Health",
+    "Lifestyle",
+    "Cancer",
+    "Christmas",
+    "Health News",
+    "High Street",
+    "Pregnancy",
+    "United States of America"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-22T16:53:08.129985Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/22/hunt-joanne-youngs-seventh-abuser-ex-husband-five-others-jailed-29859678/",
+   "title": "Net closes on ‘large and hairy’ man still wanted over Joanne Young rape case",
+   "published": "2026-12-22T13:34:46Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "News",
+    "UK",
+    "Crime News",
+    "Swindon"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-22T16:53:08.129985Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/22/sack-stuffers-christmas-commuters-giving-us-sweaty-palms-29859124/",
+   "title": "‘Sack stuffers’ are the Christmas commuters giving us sweaty palms",
+   "published": "2026-12-22T12:15:00Z",
+   "author": "Alice Giddings",
+   "categories": [
+    "Lifestyle",
+    "Travel",
+    "Christmas",
+    "Rail",
+    "Travel Advice",
+    "UK Travel"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-22T16:53:08.129985Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/22/harry-potter-fans-praise-classy-daniel-radcliffe-shady-dig-two-former-co-stars-29859126/",
+   "title": "Harry Potter fans praise ‘classy’ Daniel Radcliffe for shady dig at two former co-stars",
+   "published": "2026-12-22T12:06:46Z",
+   "author": "Emily Bashforth",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Daniel Radcliffe",
+    "Harry Potter",
+    "Ron Weasley",
+    "Rupert Grint",
+    "Tom Felton"
+   ],
+   "summary": "Fans reckon he made a dig at his 'jobless' co-stars.",
+   "image": null,
+   "first_seen": "2026-12-22T16:53:08.129985Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/22/joss-stone-feels-gross-recalls-subjected-hidden-form-abuse-29858896/",
+   "title": "Joss Stone ‘feels gross’ as she recalls being subjected to hidden form of abuse",
+   "published": "2026-12-22T12:00:00Z",
+   "author": "Jess Austin",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Domestic abuse",
+    "Joss Stone",
+    "This is Not Right",
+    "Women"
+   ],
+   "summary": "‘I get a gross feeling when I talk about this’, Joss Stone tells Metro, with an almost-imperceptible quiver in her voice.",
+   "image": null,
+   "first_seen": "2026-12-22T16:53:08.129985Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/22/wallace-gromit-just-dropped-a-new-music-video-fans-calling-perfect-29859022/",
+   "title": "Wallace and Gromit just dropped a new music video and fans are calling it ‘perfect’",
+   "published": "2026-12-22T12:00:00Z",
+   "author": "Tom Percival",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "BBC"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-22T16:53:08.129985Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/22/last-minute-christmas-gifts-scream-i-panicked-29859354/",
+   "title": "The last-minute Christmas gifts that scream ‘I panicked’",
+   "published": "2026-12-22T11:45:00Z",
+   "author": "Rachel Moss",
+   "categories": [
+    "Lifestyle",
+    "Shopping",
+    "Christmas",
+    "Christmas gifts",
+    "Family"
+   ],
+   "summary": "Here's what to buy instead.",
+   "image": null,
+   "first_seen": "2026-12-22T16:53:08.129985Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/22/my-husband-drugged-and-abused-me-after-he-died-i-discovered-his-vile-secret-life-29859494/",
+   "title": "My husband drugged and abused me — after he died I discovered his vile secret life",
+   "published": "2026-12-22T11:44:16Z",
+   "author": "Sarah Ingram",
+   "categories": [
+    "Lifestyle",
+    "Domestic abuse",
+    "Features",
+    "Real Life",
+    "Sexual Violence"
+   ],
+   "summary": "Brandi Hammond says she uncovered emails showing her late husband drugged, raped and filmed her; read how she is sharing her story to heal.",
+   "image": null,
+   "first_seen": "2026-12-22T16:53:08.129985Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/22/sixth-man-jailed-abusing-joanne-young-rapist-ex-husband-drugged-29859365/",
+   "title": "Sixth man jailed for abusing Joanne Young after rapist ex-husband drugged her",
+   "published": "2026-12-22T11:12:54Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "News",
+    "UK",
+    "Crime News"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-22T16:53:08.129985Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/22/four-adorable-capybaras-born-just-christmas-cutest-names-29858956/",
+   "title": "Four adorable capybaras born just before Christmas have the cutest names",
+   "published": "2026-12-22T10:59:35Z",
+   "author": "Cara Simmonds",
+   "categories": [
+    "News",
+    "UK",
+    "Animals",
+    "Cute",
+    "Kent"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-22T16:53:08.129985Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/22/nick-ferrari-diagnosed-cancer-this-morning-staff-find-mark-face-29859325/",
+   "title": "Nick Ferrari diagnosed with cancer after This Morning staff ‘find mark on face’",
+   "published": "2026-12-22T10:45:28Z",
+   "author": "Adam Miller",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "ITV",
+    "This Morning"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-22T16:53:08.129985Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/22/its-not-beautiful-peckham-iconic-london-arch-set-demolished-29859221/",
+   "title": "‘It’s not beautiful but very Peckham’: The iconic London arch facing demolition",
+   "published": "2026-12-22T10:36:56Z",
+   "author": "John Dunne",
+   "categories": [
+    "News",
+    "UK",
+    "London"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-22T16:53:08.129985Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/22/tina-daheley-everything-know-new-bbc-breakfast-presenter-29859139/",
+   "title": "Who is Tina Daheley? Everything we know about the new BBC Breakfast presenter",
+   "published": "2026-12-22T10:21:18Z",
+   "author": "Tom Percival",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "BBC",
+    "BBC Breakfast"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-22T16:53:08.129985Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/22/manchester-united-issued-warning-by-espanyol-over-roberto-fernandez-transfer-in-january-29859000/",
+   "title": "Manchester United issued warning by Espanyol over Roberto Fernandez transfer in January",
+   "published": "2026-12-22T10:15:00Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Football",
+    "Sport",
+    "La Liga",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Premier League",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-22T16:53:08.129985Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/22/grandmother-87-fractured-spine-left-wheelchair-hospital-corridor-13-hours-29857787/",
+   "title": "Grandmother, 87, with fractured spine left in wheelchair in hospital corridor for 13 hours",
+   "published": "2026-12-22T10:12:09Z",
+   "author": "Elli Hodgson",
+   "categories": [
+    "News",
+    "UK",
+    "Kent",
+    "NHS"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-22T16:53:08.129985Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/22/new-footage-shows-parents-pleading-killer-son-murder-lilly-jones-29859069/",
+   "title": "New footage shows parents pleading with killer son over murder of Lilly Jones",
+   "published": "2026-12-22T10:06:40Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "News",
+    "UK",
+    "Crime News"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-22T16:53:08.129985Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/22/paul-scholes-tells-man-utd-sign-football-legend-38-instead-ollie-watkins-29859114/",
+   "title": "Paul Scholes tells Man Utd to sign football legend, 38, instead of Ollie Watkins",
+   "published": "2026-12-22T09:49:21Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Football",
+    "Sport",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Paul Scholes",
+    "Premier League",
+    "Robert Lewandowski",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-22T16:53:08.129985Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/22/man-utd-made-decision-sell-three-stars-raise-funds-january-transfers-29858967/",
    "title": "Man Utd made decision to sell three stars to raise funds for January transfers",
