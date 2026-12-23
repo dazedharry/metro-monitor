@@ -1,10 +1,294 @@
 {
- "generated_at": "2026-12-23T02:29:10.533041Z",
+ "generated_at": "2026-12-23T10:15:27.548042Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 1718,
+ "count": 1735,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/23/vampire-author-arrested-book-inspired-young-womans-murder-29860766/",
+   "title": "Vampire author arrested after his book ‘inspired’ young woman’s murder",
+   "published": "2026-12-23T10:04:51Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "News",
+    "World",
+    "Crime News"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-23T10:15:27.548042Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/23/shoppers-say-christmas-is-going-down-the-drain-amid-biscuit-tin-drama-29860726/",
+   "title": "Shoppers say Christmas is ‘going down the drain’ amid biscuit tin drama",
+   "published": "2026-12-23T10:04:38Z",
+   "author": "Courtney Pochin",
+   "categories": [
+    "Food",
+    "Lifestyle",
+    "Christmas",
+    "Foodie",
+    "Supermarkets"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-23T10:15:27.548042Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/23/ross-defeated-fiz-loses-leverage-rewarding-coronation-street-twist-29858495/",
+   "title": "Ross defeated by Fiz in rewarding Coronation Street twist as the smirk is wiped off his face",
+   "published": "2026-12-23T09:50:25Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Alan Halsall",
+    "Fiz Dobbs",
+    "Ian Burfield",
+    "Jennie McAlpine",
+    "Ross Wilkes",
+    "Tyrone Dobbs"
+   ],
+   "summary": "Ross pays at last.",
+   "image": null,
+   "first_seen": "2026-12-23T10:15:27.548042Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/23/britains-favourite-christmas-car-karaoke-revealed-not-chris-rea-29860680/",
+   "title": "Britain’s favourite Christmas car karaoke revealed… and it’s not Chris Rea",
+   "published": "2026-12-23T09:50:02Z",
+   "author": "Mark Worgan",
+   "categories": [
+    "News",
+    "UK",
+    "Christmas",
+    "Family",
+    "Motoring",
+    "Tesco"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-23T10:15:27.548042Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/23/human-jawbone-found-yards-away-airport-popular-british-tourists-29860719/",
+   "title": "Human ‘jawbone’ found yards away from airport popular with British tourists",
+   "published": "2026-12-23T09:45:39Z",
+   "author": "Natalia Penza",
+   "categories": [
+    "News",
+    "World",
+    "Crime News",
+    "Spain"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-23T10:15:27.548042Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/23/bruce-willis-cant-talk-anymore-drifts-sleep-29860675/",
+   "title": "Bruce Willis ‘can’t talk anymore’ and drifts in and out of sleep",
+   "published": "2026-12-23T09:18:32Z",
+   "author": "Emily Bashforth",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Bruce Willis",
+    "Demi Moore",
+    "US Showbiz news"
+   ],
+   "summary": "It's hard for him to communicate now.",
+   "image": null,
+   "first_seen": "2026-12-23T10:15:27.548042Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/23/cole-palmers-4-5m-home-burgled-chelsea-match-girlfriend-inside-29860727/",
+   "title": "Cole Palmer’s £4.5m home burgled during Chelsea match while girlfriend was inside",
+   "published": "2026-12-23T09:09:27Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Football",
+    "Sport",
+    "Chelsea FC",
+    "Cole Palmer",
+    "Premier League",
+    "Xabi Alonso"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-23T10:15:27.548042Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/23/supermarket-christmas-pudding-officially-crowned-better-than-ms-and-its-5-cheaper-29841877/",
+   "title": "Supermarket Christmas pudding officially crowned better than M&S — and it’s £5 cheaper",
+   "published": "2026-12-23T09:00:00Z",
+   "author": "Courtney Pochin",
+   "categories": [
+    "Food",
+    "Lifestyle",
+    "Aldi",
+    "Asda",
+    "Christmas",
+    "Foodie",
+    "Lidl",
+    "Marks & Spencer",
+    "Morrisons",
+    "Supermarkets",
+    "Tesco",
+    "Waitrose"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-23T10:15:27.548042Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/23/clint-eastwood-shared-time-give-up-death-aged-96-29860645/",
+   "title": "Clint Eastwood shared when it’s time to ‘give it up’ before death aged 96",
+   "published": "2026-12-23T08:13:15Z",
+   "author": "Adam Miller",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Clint Eastwood"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-23T10:15:27.548042Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/23/dark-story-behind-one-towns-wholesome-christmas-tradition-29850418/",
+   "title": "The dark story behind one town’s wholesome Christmas tradition",
+   "published": "2026-12-23T08:00:00Z",
+   "author": "Josh Milton",
+   "categories": [
+    "News",
+    "UK",
+    "Christian",
+    "Christmas",
+    "Yorkshire"
+   ],
+   "summary": "The ringing of the bell - known as Black Tom - in Dewsbury Minster is part of a 600-year-old tradition with a dark legend behind it.",
+   "image": null,
+   "first_seen": "2026-12-23T10:15:27.548042Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/23/23-day-rule-save-300-car-insurance-2027-29856545/",
+   "title": "The ’23-day rule’ could save you up to £300 on your car insurance in 2027",
+   "published": "2026-12-23T08:00:00Z",
+   "author": "Sarah Davidson",
+   "categories": [
+    "Lifestyle",
+    "Money",
+    "Economy",
+    "Insurance",
+    "Money Tips",
+    "Saving"
+   ],
+   "summary": "Compare car insurance quotes 3-4 weeks before renewal; buying on start day averaged £300 more in data, so set a reminder and shop around.",
+   "image": null,
+   "first_seen": "2026-12-23T10:15:27.548042Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/23/urgent-not-drink-warning-vodka-may-contain-chemicals-29860637/",
+   "title": "Vodka pulled from shelves days before Christmas over toxic chemical fears",
+   "published": "2026-12-23T07:45:32Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "News",
+    "Christmas",
+    "Food recalls"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-23T10:15:27.548042Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/23/disturbing-new-tom-king-twist-confirmed-emmerdale-will-leave-screaming-29860524/",
+   "title": "Disturbing new Tom King twist in Emmerdale will leave you screaming",
+   "published": "2026-12-23T07:30:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Belle Dingle",
+    "Cain Dingle",
+    "Eden Taylor-Draper",
+    "James Chase",
+    "Jeff Hordley",
+    "Tom King"
+   ],
+   "summary": "Utterly deplorable.",
+   "image": null,
+   "first_seen": "2026-12-23T10:15:27.548042Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/23/legendary-hollywood-actor-director-clint-eastwood-dies-aged-96-29860556/",
+   "title": "Legendary Hollywood actor and director Clint Eastwood dies aged 96",
+   "published": "2026-12-23T07:03:29Z",
+   "author": "Alana Anderson",
+   "categories": [
+    "Entertainment",
+    "Film",
+    "Clint Eastwood"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-23T10:15:27.548042Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/23/best-christmas-gifts-procrastinators-oliver-bonas-m-s-29842212/",
+   "title": "Christmas delivery deadlines are looming – these last-minute gifts can still arrive in time",
+   "published": "2026-12-23T07:01:00Z",
+   "author": "Louise Whitbread",
+   "categories": [
+    "Lifestyle",
+    "Shopping",
+    "Beauty Products",
+    "Christmas",
+    "Christmas gifts",
+    "Fashion",
+    "High Street",
+    "Metro newspaper"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-23T10:15:27.548042Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/23/everyone-wants-climb-aboard-polar-express-train-conductor-this-christmas-29842890/",
+   "title": "Everyone wants to climb aboard the Polar Express train conductor this Christmas",
+   "published": "2026-12-23T07:00:00Z",
+   "author": "Charlie Sawyer",
+   "categories": [
+    "Lifestyle",
+    "Sex",
+    "Christmas",
+    "Dating",
+    "Metro trends",
+    "Tom Hanks"
+   ],
+   "summary": "You know you see it too.",
+   "image": null,
+   "first_seen": "2026-12-23T10:15:27.548042Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/23/my-wife-ran-show-christmas-now-cant-name-one-exciting-thing-29843013/",
+   "title": "‘My wife used to run the show at Christmas – now she can’t name one thing she’s excited for’",
+   "published": "2026-12-23T07:00:00Z",
+   "author": "Sarah Ingram",
+   "categories": [
+    "Health",
+    "Lifestyle",
+    "Alzheimer's",
+    "Christmas",
+    "Features",
+    "Real Life"
+   ],
+   "summary": "Ken and Wendy face a quieter Christmas as Alzheimer’s reshapes their traditions; donate to help fund dementia support for families.",
+   "image": null,
+   "first_seen": "2026-12-23T10:15:27.548042Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/23/daily-horoscope-december-23-2026-predictions-star-sign-29842562/",
    "title": "Daily horoscope December 23, 2026: Today’s predictions for your star sign",
