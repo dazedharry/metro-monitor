@@ -1,10 +1,134 @@
 {
- "generated_at": "2026-12-23T17:24:18.950029Z",
+ "generated_at": "2026-12-23T23:06:01.327601Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 1763,
+ "count": 1771,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/23/joanne-youngs-case-could-start-six-drug-rape-networks-probed-29861895/",
+   "title": "Joanne Young’s case ‘could be the start’ as six more drug rape networks probed",
+   "published": "2026-12-23T21:08:09Z",
+   "author": "Luke Alsford",
+   "categories": [
+    "News",
+    "UK",
+    "Crime News"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-23T23:06:01.327601Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/23/grandmother-79-fined-150-dropping-tissue-giving-change-rough-sleeper-29861876/",
+   "title": "Grandmother, 79, fined £150 after dropping tissue while giving change to rough sleeper",
+   "published": "2026-12-23T20:24:39Z",
+   "author": "Luke Alsford",
+   "categories": [
+    "News"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-23T23:06:01.327601Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/23/missing-abi-confirmed-bad-news-coronation-street-spoilers-reveal-next-29860509/",
+   "title": "Where missing Abi is confirmed and sadness follows as Coronation Street spoilers reveal what’s next",
+   "published": "2026-12-23T19:30:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Abi Webster",
+    "Carl Webster",
+    "Kevin Webster",
+    "Sally Carman-Duttine"
+   ],
+   "summary": "Abi's whereabouts confirmed.",
+   "image": null,
+   "first_seen": "2026-12-23T23:06:01.327601Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/23/clive-eastenders-plays-lindas-blast-past-explained-29861878/",
+   "title": "Who is Clive in EastEnders and who plays him? Linda’s blast from the past explained",
+   "published": "2026-12-23T19:04:29Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Kellie Bright",
+    "Linda Carter"
+   ],
+   "summary": "A former flame returns.",
+   "image": null,
+   "first_seen": "2026-12-23T23:06:01.327601Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/23/school-worker-crushed-55-hamsters-death-love-hotels-sick-online-videos-29861783/",
+   "title": "School worker crushed 55 hamsters to death at ‘love hotels’ for sick online videos",
+   "published": "2026-12-23T18:06:38Z",
+   "author": "Luke Alsford",
+   "categories": [
+    "News"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-23T23:06:01.327601Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/23/max-caught-dead-mick-lie-huge-return-confirmed-eastenders-spoilers-reveal-next-29860518/",
+   "title": "Max caught out over ‘dead’ Mick lie and huge return confirmed as EastEnders spoilers reveal what’s next",
+   "published": "2026-12-23T18:05:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Danny Dyer",
+    "Jake Wood",
+    "Janine Butcher",
+    "Kellie Bright",
+    "Linda Carter",
+    "Max Branning",
+    "Mick Carter"
+   ],
+   "summary": "Busted Max!",
+   "image": null,
+   "first_seen": "2026-12-23T23:06:01.327601Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/23/man-utd-talks-sign-41m-juventus-star-key-january-transfer-29861785/",
+   "title": "Manchester United in talks to sign £41m Juventus star in key January transfer",
+   "published": "2026-12-23T17:46:24Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Football",
+    "Sport",
+    "Juventus FC",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Mauricio Pochettino",
+    "Premier League",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-23T23:06:01.327601Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/23/mother-henry-nowaks-killer-still-denies-role-covering-murder-29861660/",
+   "title": "Mother of Henry Nowak’s killer ‘still denies her role in covering up murder’",
+   "published": "2026-12-23T17:42:10Z",
+   "author": "Luke Alsford",
+   "categories": [
+    "News",
+    "UK",
+    "Crime News",
+    "Murder"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-23T23:06:01.327601Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/23/jacqueline-wilson-reveals-partner-donated-organ-end-stage-kidney-failure-29861496/",
    "title": "Jacqueline Wilson reveals partner donated an organ to her after ‘end-stage’ kidney failure",
