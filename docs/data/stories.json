@@ -1,10 +1,468 @@
 {
- "generated_at": "2026-12-23T10:15:27.548042Z",
+ "generated_at": "2026-12-23T17:24:18.950029Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 1735,
+ "count": 1763,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/23/jacqueline-wilson-reveals-partner-donated-organ-end-stage-kidney-failure-29861496/",
+   "title": "Jacqueline Wilson reveals partner donated an organ to her after ‘end-stage’ kidney failure",
+   "published": "2026-12-23T16:45:10Z",
+   "author": "Emily Bashforth",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "00s nostalgia",
+    "Jacqueline Wilson"
+   ],
+   "summary": "The Tracy Beaker author now feels 'much fitter'.",
+   "image": null,
+   "first_seen": "2026-12-23T17:24:18.950029Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/23/heart-attacks-spike-christmas-eve-signs-people-ignore-29861210/",
+   "title": "Heart attacks spike on Christmas Eve — these are the signs people ignore",
+   "published": "2026-12-23T16:43:29Z",
+   "author": "Jessica Lindsay",
+   "categories": [
+    "Health",
+    "Lifestyle",
+    "Christmas",
+    "Health Advice",
+    "NHS"
+   ],
+   "summary": "'Symptoms can creep up quietly and feel remarkably like trapped wind, acid reflux, or a bad stomach ache.'",
+   "image": null,
+   "first_seen": "2026-12-23T17:24:18.950029Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/23/mikel-arteta-sends-message-myles-lewis-skelly-cristhian-mosquera-arsenal-situation-29861442/",
+   "title": "Mikel Arteta sends message to Myles Lewis-Skelly and Cristhian Mosquera over Arsenal situation",
+   "published": "2026-12-23T16:39:55Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Cristhian Mosquera",
+    "Mikel Arteta",
+    "Myles Lewis-Skelly",
+    "Premier League"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-23T17:24:18.950029Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/23/author-pressured-name-shame-powerful-celebrity-attacker-assault-29861140/",
+   "title": "Author being pressured to name and shame ‘powerful’ celebrity attacker after assault",
+   "published": "2026-12-23T16:11:58Z",
+   "author": "Adam Miller",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "David Jason",
+    "David Walliams",
+    "Russell Brand"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-23T17:24:18.950029Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/23/katie-price-unveils-devastating-4-000-tribute-late-mum-amy-29861367/",
+   "title": "Katie Price unveils devastating £4,000 tribute to late mum Amy",
+   "published": "2026-12-23T16:00:57Z",
+   "author": "Emily Bashforth",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Katie Price"
+   ],
+   "summary": "Katie said it's a 'very difficult time'.",
+   "image": null,
+   "first_seen": "2026-12-23T17:24:18.950029Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/23/see-decembers-cold-moon-christmas-eve-last-supermoon-2026-29835398/",
+   "title": "Where to see December’s Cold Moon on Christmas Eve – the last supermoon of 2026",
+   "published": "2026-12-23T16:00:00Z",
+   "author": "Fabio Crispim",
+   "categories": [
+    "News",
+    "Tech",
+    "Christmas",
+    "Space",
+    "The Moon",
+    "UK weather"
+   ],
+   "summary": "Star gazers are being treated to a special supermoon on Christmas Eve.",
+   "image": null,
+   "first_seen": "2026-12-23T17:24:18.950029Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/23/londoners-furious-scrooges-axe-long-standing-christmas-tradition-29861068/",
+   "title": "Londoners furious as ‘scrooges’ axe long-standing Christmas tradition",
+   "published": "2026-12-23T15:38:50Z",
+   "author": "Charlie Sawyer",
+   "categories": [
+    "Lifestyle",
+    "Christmas",
+    "London",
+    "Swimming"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-23T17:24:18.950029Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/23/new-details-revealed-hunt-joanne-young-suspect-29861398/",
+   "title": "New details revealed in hunt for Joanne Young suspect",
+   "published": "2026-12-23T15:33:06Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "UK",
+    "Crime News"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-23T17:24:18.950029Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/23/man-utd-make-approach-sign-42m-real-madrid-star-loan-29861357/",
+   "title": "Manchester United make approach to sign £42m Real Madrid star on loan",
+   "published": "2026-12-23T15:30:40Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Football",
+    "Sport",
+    "Jose Mourinho",
+    "La Liga",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Mauricio Pochettino",
+    "Premier League",
+    "Real Madrid",
+    "Real Madrid transfer news",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-23T17:24:18.950029Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/23/virgil-van-dijk-dominik-szoboszlai-injury-update-ahead-liverpool-vs-hull-29861311/",
+   "title": "Virgil van Dijk and Dominik Szoboszlai injury update ahead of Liverpool vs Hull",
+   "published": "2026-12-23T14:39:53Z",
+   "author": "Callum McAvoy",
+   "categories": [
+    "Football",
+    "Sport",
+    "Andoni Iraola",
+    "Dominik Szoboszlai",
+    "Hull City FC",
+    "Liverpool FC",
+    "Premier League",
+    "Virgil van Dijk"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-23T17:24:18.950029Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/23/lottery-winner-scooped-2-400-000-world-pool-champion-treating-table-29861204/",
+   "title": "Lottery winner who scooped £2,400,000 is world pool champion after treating himself to table",
+   "published": "2026-12-23T14:01:00Z",
+   "author": "Luke Alsford",
+   "categories": [
+    "News",
+    "UK",
+    "Lottery"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-23T17:24:18.950029Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/23/cooked-5-unconventional-roast-potato-recipes-find-best-christmas-spud-29859142/",
+   "title": "I cooked 5 unconventional roast potato recipes to find the best Christmas spud",
+   "published": "2026-12-23T14:00:00Z",
+   "author": "Jess Austin",
+   "categories": [
+    "Food",
+    "Lifestyle",
+    "Christmas",
+    "Foodie",
+    "I Tried",
+    "Recipes"
+   ],
+   "summary": "Clotted cream. Miso. Mayonnaise. Mustard. Marmite. The classic flavours of the festive season.",
+   "image": null,
+   "first_seen": "2026-12-23T17:24:18.950029Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/23/bernardo-silva-makes-vinicius-jr-claim-arsenal-transfer-approach-29861214/",
+   "title": "Bernardo Silva makes Vinicius Jr claim after Arsenal transfer link",
+   "published": "2026-12-23T13:58:52Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Arsenal transfer news",
+    "Bernardo Silva",
+    "La Liga",
+    "Mikel Arteta",
+    "Premier League",
+    "Real Madrid",
+    "Vinicius Junior"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-23T17:24:18.950029Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/23/beautiful-kind-woman-30-killed-ferrari-left-carriageway-crashed-tree-29861233/",
+   "title": "‘Beautiful and kind’ woman, 30, killed when Ferrari left carriageway and crashed into tree",
+   "published": "2026-12-23T13:53:25Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "UK",
+    "Death"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-23T17:24:18.950029Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/23/teenager-stabbed-death-just-days-christmas-named-locally-29861127/",
+   "title": "Teenager stabbed to death just days before Christmas is named locally",
+   "published": "2026-12-23T13:39:53Z",
+   "author": "John Dunne",
+   "categories": [
+    "News",
+    "UK",
+    "London",
+    "Metropolitan Police"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-23T17:24:18.950029Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/23/mauricio-pochettino-told-cannot-play-fantastic-man-utd-star-amid-relegation-battle-29861165/",
+   "title": "Mauricio Pochettino told he cannot play ‘fantastic’ Man Utd star amid relegation battle",
+   "published": "2026-12-23T13:24:26Z",
+   "author": "Callum McAvoy",
+   "categories": [
+    "Football",
+    "Sport",
+    "Alan Shearer",
+    "Ayden Heaven",
+    "Manchester United",
+    "Mauricio Pochettino",
+    "Micah Richards",
+    "Premier League"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-23T17:24:18.950029Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/23/budget-airline-returns-uk-59-flights-best-city-europe-29860856/",
+   "title": "Budget airline returns to the UK with £59 flights to ‘best city in Europe’",
+   "published": "2026-12-23T12:41:07Z",
+   "author": "Charlie Sawyer",
+   "categories": [
+    "Lifestyle",
+    "Travel",
+    "Europe Travel",
+    "Gatwick Airport",
+    "Prague"
+   ],
+   "summary": "Get ahead of those January blues and book a flight.",
+   "image": null,
+   "first_seen": "2026-12-23T17:24:18.950029Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/23/bloke-fined-5am-alarm-clock-kept-waking-neighbours-29861067/",
+   "title": "Bloke fined because his 5am alarm clock kept waking up his neighbours",
+   "published": "2026-12-23T12:25:35Z",
+   "author": "Emily Bashforth",
+   "categories": [
+    "News",
+    "World",
+    "Austria",
+    "Crime News"
+   ],
+   "summary": "His neighbours were forced to wake up for work with him.",
+   "image": null,
+   "first_seen": "2026-12-23T17:24:18.950029Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/23/martin-lewis-reveals-4-steps-every-brit-take-a-cyber-attack-29860783/",
+   "title": "Martin Lewis reveals 4 steps every Brit should take after a cyber attack",
+   "published": "2026-12-23T12:01:00Z",
+   "author": "Jessica Lindsay",
+   "categories": [
+    "Lifestyle",
+    "Money",
+    "Banking",
+    "Cybercrime",
+    "Martin Lewis",
+    "Money Tips"
+   ],
+   "summary": "In what's being called the worst hacking year on record, 2026 has so far seen roughly 100 data breaches per week.",
+   "image": null,
+   "first_seen": "2026-12-23T17:24:18.950029Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/23/im-a-doctor-these-cold-and-flu-products-are-a-complete-waste-of-money-29861126/",
+   "title": "I’m a doctor — these cold and flu products are a complete waste of money",
+   "published": "2026-12-23T11:56:16Z",
+   "author": "Courtney Pochin",
+   "categories": [
+    "Health",
+    "Lifestyle",
+    "Health Advice",
+    "Money Tips",
+    "NHS",
+    "Winter"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-23T17:24:18.950029Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/23/nestle-issues-urgent-chocolate-warning-brits-ahead-christmas-29861073/",
+   "title": "Nestlé issues urgent chocolate warning for Brits ahead of Christmas",
+   "published": "2026-12-23T11:52:23Z",
+   "author": "Courtney Pochin",
+   "categories": [
+    "Food",
+    "Lifestyle",
+    "Chocolate",
+    "Christmas",
+    "Foodie"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-23T17:24:18.950029Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/23/fitness-app-tracker-strava-helped-snare-a-serial-sex-offender-29860995/",
+   "title": "How fitness app tracker Strava helped snare a serial sex offender",
+   "published": "2026-12-23T11:49:25Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "News"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-23T17:24:18.950029Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/23/enzo-maresca-gives-erling-haaland-fitness-update-man-city-vs-newcastle-29861031/",
+   "title": "Enzo Maresca gives Erling Haaland fitness update before Man City vs Newcastle",
+   "published": "2026-12-23T11:40:57Z",
+   "author": "Callum McAvoy",
+   "categories": [
+    "Football",
+    "Sport",
+    "Enzo Maresca",
+    "Erling Haaland",
+    "Everton",
+    "Gianluigi Donnarumma",
+    "Manchester City FC",
+    "Newcastle United",
+    "Premier League"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-23T17:24:18.950029Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/23/katherine-ryans-daughter-tamzin-outhwaites-son-celebrate-adorable-relationship-milestone-29860843/",
+   "title": "Katherine Ryan’s daughter and Tamzin Outhwaite’s son celebrate adorable relationship milestone",
+   "published": "2026-12-23T10:53:47Z",
+   "author": "Adam Miller",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Katherine Ryan",
+    "Tamzin Outhwaite"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-23T17:24:18.950029Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/23/emily-atacks-ex-boyfriend-died-suicide-tattoo-parlour-inquest-finds-29860850/",
+   "title": "Emily Atack’s ex-boyfriend died by suicide at his tattoo parlour, inquest finds",
+   "published": "2026-12-23T10:46:05Z",
+   "author": "Emily Bashforth",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Emily Atack",
+    "Mental health"
+   ],
+   "summary": "The actress called him a 'beautiful soul' in her tribute.",
+   "image": null,
+   "first_seen": "2026-12-23T17:24:18.950029Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/23/real-life-love-actually-scenes-will-melt-heart-just-time-christmas-29860950/",
+   "title": "These ‘real life’ Love Actually scenes will melt your heart just in time for Christmas",
+   "published": "2026-12-23T10:37:48Z",
+   "author": "Rory McKeown",
+   "categories": [
+    "News",
+    "UK",
+    "Christmas",
+    "Heathrow Airport",
+    "Hugh Grant",
+    "Marty McFly",
+    "Richard Curtis"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-23T17:24:18.950029Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/23/jessica-biel-responds-justin-timberlake-cheating-scandal-photo-29860761/",
+   "title": "Jessica Biel responds to Justin Timberlake cheating scandal after that photo",
+   "published": "2026-12-23T10:18:54Z",
+   "author": "Adam Miller",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Jessica Biel",
+    "Justin Timberlake"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-23T17:24:18.950029Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/23/we-invited-a-homeless-man-for-dinner-he-stayed-for-45-years-29860897/",
+   "title": "We invited a homeless man for dinner — he stayed for 45 years",
+   "published": "2026-12-23T10:15:49Z",
+   "author": "Sarah Ingram",
+   "categories": [
+    "Lifestyle",
+    "Family",
+    "Features",
+    "Homelessness",
+    "Real Life"
+   ],
+   "summary": "The man was only meant to stay for a day.",
+   "image": null,
+   "first_seen": "2026-12-23T17:24:18.950029Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/23/vampire-author-arrested-book-inspired-young-womans-murder-29860766/",
    "title": "Vampire author arrested after his book ‘inspired’ young woman’s murder",
