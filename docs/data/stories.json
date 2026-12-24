@@ -1,10 +1,128 @@
 {
- "generated_at": "2026-12-24T17:47:25.120864Z",
+ "generated_at": "2026-12-24T23:00:13.720523Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 1815,
+ "count": 1822,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/24/teenager-18-hit-killed-police-car-hours-christmas-eve-29863103/",
+   "title": "Teenager, 18, hit and killed by police car hours before Christmas Eve",
+   "published": "2026-12-24T20:23:03Z",
+   "author": "Luke Alsford",
+   "categories": [
+    "News",
+    "UK",
+    "Death",
+    "Metropolitan Police"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-24T23:00:13.720523Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/24/first-picture-teenager-17-found-stabbed-death-car-man-19-arrested-29863081/",
+   "title": "First picture of teenager, 17, found stabbed to death in car as man, 19, arrested",
+   "published": "2026-12-24T20:13:08Z",
+   "author": "Luke Alsford",
+   "categories": [
+    "News",
+    "UK",
+    "Crime News",
+    "Death"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-24T23:00:13.720523Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/24/maria-takes-sarah-christmas-day-revenge-coronation-street-spoilers-reveals-next-29861191/",
+   "title": "Maria takes Sarah down in brutal Christmas Day revenge as Coronation Street spoilers reveals what’s next",
+   "published": "2026-12-24T19:30:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Bethany Platt",
+    "Kit Green",
+    "Maria Connor",
+    "Samia Longchambon",
+    "Sarah Platt",
+    "Tina O'Brien"
+   ],
+   "summary": "Revenge is a dish served up by Maria Connor.",
+   "image": null,
+   "first_seen": "2026-12-24T23:00:13.720523Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/24/cain-death-fears-belles-tom-danger-emmerdale-spoilers-reveal-happens-christmas-29861887/",
+   "title": "Cain death fears and Tom danger as Emmerdale spoilers reveal what happens on Christmas Day",
+   "published": "2026-12-24T19:15:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Belle Dingle",
+    "Cain Dingle",
+    "Eden Taylor-Draper",
+    "James Chase",
+    "Jeff Hordley",
+    "Tom King"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-24T23:00:13.720523Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/24/moment-santa-arrested-drunk-driving-after-crashing-heavy-snow-29863066/",
+   "title": "Moment ‘Santa’ is arrested for drunk driving ‘after crashing in heavy snow’",
+   "published": "2026-12-24T18:15:24Z",
+   "author": "Luke Alsford",
+   "categories": [
+    "News",
+    "US",
+    "Crime News"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-24T23:00:13.720523Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/24/max-dead-zoe-shocker-eastenders-spoilers-reveal-happens-christmas-day-29861652/",
+   "title": "Max ‘dead’ after Zoe shocker as EastEnders spoilers reveal what happens on Christmas Day",
+   "published": "2026-12-24T18:05:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Alfie Moon",
+    "Jake Wood",
+    "Jessie Wallace",
+    "Kat Slater",
+    "Max Branning",
+    "Shane Richie"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-24T23:00:13.720523Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/24/thought-latex-mrs-claus-underwear-sexy-made-one-painful-error-29859811/",
+   "title": "I thought latex Mrs Claus underwear would be sexy — but I made one painful error",
+   "published": "2026-12-24T18:00:00Z",
+   "author": "Sydney Summers",
+   "categories": [
+    "Lifestyle",
+    "Sex",
+    "Christmas",
+    "Dating",
+    "fetish",
+    "Relationships"
+   ],
+   "summary": "I felt a pinch, and started to panic...",
+   "image": null,
+   "first_seen": "2026-12-24T23:00:13.720523Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/24/russell-brand-shuts-business-despite-3-000-000-profit-29862624/",
    "title": "Russell Brand shuts down his business despite £3,000,000 profit",
@@ -38,7 +156,7 @@
   },
   {
    "link": "https://metro.co.uk/2026/12/24/london-tube-strike-new-years-eve-cancelled-lines-affected-29862973/",
-   "title": "London Tube strike on New Year’s Eve cancelled – which lines are affected?",
+   "title": "London Tube strike on New Year’s Eve cancelled",
    "published": "2026-12-24T16:53:31Z",
    "author": "Luke Alsford",
    "categories": [
