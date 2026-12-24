@@ -1,10 +1,407 @@
 {
- "generated_at": "2026-12-24T10:42:00.003575Z",
+ "generated_at": "2026-12-24T17:47:25.120864Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 1790,
+ "count": 1815,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/24/russell-brand-shuts-business-despite-3-000-000-profit-29862624/",
+   "title": "Russell Brand shuts down his business despite £3,000,000 profit",
+   "published": "2026-12-24T17:00:00Z",
+   "author": "Tom Percival",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Russell Brand"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-24T17:47:25.120864Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/24/adam-peaty-makes-fresh-dig-vowing-family-will-never-meet-baby-daughter-29862896/",
+   "title": "Adam Peaty makes fresh dig after vowing family will never meet baby daughter",
+   "published": "2026-12-24T16:54:00Z",
+   "author": "Emily Bashforth",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Adam Peaty",
+    "Gordon Ramsay",
+    "Holly Ramsay",
+    "Tana Ramsay"
+   ],
+   "summary": "He'll spend Christmas far away from his parents.",
+   "image": null,
+   "first_seen": "2026-12-24T17:47:25.120864Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/24/london-tube-strike-new-years-eve-cancelled-lines-affected-29862973/",
+   "title": "London Tube strike on New Year’s Eve cancelled – which lines are affected?",
+   "published": "2026-12-24T16:53:31Z",
+   "author": "Luke Alsford",
+   "categories": [
+    "News",
+    "UK",
+    "London",
+    "London Underground"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-24T17:47:25.120864Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/24/anti-immigration-protestors-mistake-police-football-drill-coaches-full-migrants-29862911/",
+   "title": "Anti-immigration protesters mistake police football drill for coaches full of migrants",
+   "published": "2026-12-24T16:25:39Z",
+   "author": "Luke Alsford",
+   "categories": [
+    "News"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-24T17:47:25.120864Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/24/how-did-zoe-die-in-eastenders-and-why-did-she-leave-michelle-ryan-exit-explained-29862307/",
+   "title": "How did Zoe die in EastEnders and why did she leave? Michelle Ryan exit explained",
+   "published": "2026-12-24T16:00:00Z",
+   "author": "Joshua Halm",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Michelle Ryan",
+    "Soaps Showbiz",
+    "Zoe Slater"
+   ],
+   "summary": "What happened to Zoe?",
+   "image": null,
+   "first_seen": "2026-12-24T17:47:25.120864Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/24/thought-christmas-ruined-without-doctor-spoke-steven-moffat-29859958/",
+   "title": "I thought Christmas was ruined without Doctor Who until I spoke to Steven Moffat",
+   "published": "2026-12-24T16:00:00Z",
+   "author": "Tom Percival",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "A Christmas Carol",
+    "BBC",
+    "Christmas",
+    "David Tennant",
+    "Doctor Who",
+    "Exclusive",
+    "Steven Moffat"
+   ],
+   "summary": "All is not lost.",
+   "image": null,
+   "first_seen": "2026-12-24T17:47:25.120864Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/24/apple-finally-made-a-folding-iphone-im-just-not-convinced-needed-one-29844603/",
+   "title": "Apple’s first folding iPhone felt revolutionary right up until I opened some apps",
+   "published": "2026-12-24T16:00:00Z",
+   "author": "Henry Burrell",
+   "categories": [
+    "News",
+    "Tech",
+    "Apple",
+    "Google",
+    "iPhone",
+    "Metro newspaper",
+    "Tech reviews"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-24T17:47:25.120864Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/24/gruesome-details-christa-pikes-botched-execution-injuries-revealed-29862879/",
+   "title": "Gruesome details about Christa Pike’s botched execution injuries revealed",
+   "published": "2026-12-24T15:39:03Z",
+   "author": "Luke Alsford",
+   "categories": [
+    "News",
+    "US",
+    "Christa Pike",
+    "Crime News"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-24T17:47:25.120864Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/24/paul-scholes-reveals-man-utds-worst-ever-signing-he-couldnt-kick-a-ball-29853475/",
+   "title": "Paul Scholes reveals Manchester United’s worst-ever signing: ‘He couldn’t kick a ball’",
+   "published": "2026-12-24T15:00:00Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Football",
+    "Sport",
+    "Manchester United",
+    "Mark Bosnich",
+    "Paul Scholes",
+    "Premier League"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-24T17:47:25.120864Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/24/boy-riding-a-bike-dies-colliding-car-a-day-christmas-eve-29862723/",
+   "title": "Boy riding a bike dies after colliding with car a day before Christmas Eve",
+   "published": "2026-12-24T14:51:24Z",
+   "author": "Emily Bashforth",
+   "categories": [
+    "News",
+    "UK",
+    "Cardiff",
+    "Crime News",
+    "Wales"
+   ],
+   "summary": "The schoolboy, 15, died at the scene.",
+   "image": null,
+   "first_seen": "2026-12-24T17:47:25.120864Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/24/six-incredible-revelations-wedding-year-created-ai-agents-29862661/",
+   "title": "Six incredible revelations from the ‘wedding of the year’ created by AI agents",
+   "published": "2026-12-24T14:17:20Z",
+   "author": "Luke Alsford",
+   "categories": [
+    "News"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-24T17:47:25.120864Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/24/dead-loved-ones-visit-us-christmas-psychic-reveals-signs-29862052/",
+   "title": "Do our dead loved ones visit us at Christmas? Psychic reveals the signs",
+   "published": "2026-12-24T14:00:27Z",
+   "author": "Sarah Ingram",
+   "categories": [
+    "News",
+    "Weird",
+    "Christmas"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-24T17:47:25.120864Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/24/poo-every-week-running-wont-stop-2-29841048/",
+   "title": "I poo myself every week while running – but I won’t stop",
+   "published": "2026-12-24T14:00:00Z",
+   "author": "Jess Austin",
+   "categories": [
+    "Health",
+    "Lifestyle",
+    "Fitness",
+    "Health News",
+    "Running"
+   ],
+   "summary": "Tiffani jogs almost every day, and almost once a week, she will experience the runs during one of those runs.",
+   "image": null,
+   "first_seen": "2026-12-24T17:47:25.120864Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/24/lonely-planet-co-founder-reveals-4-london-attractions-even-locals-rarely-visit-29862319/",
+   "title": "Lonely Planet co-founder reveals 4 London attractions even locals rarely visit",
+   "published": "2026-12-24T14:00:00Z",
+   "author": "Charlie Sawyer",
+   "categories": [
+    "Lifestyle",
+    "Travel",
+    "Banksy",
+    "London",
+    "Travel Inspiration"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-24T17:47:25.120864Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/24/angie-best-74-reveals-liver-cancer-returned-just-six-months-remission-29862741/",
+   "title": "Angie Best, 74, reveals liver cancer has returned after just six months in remission",
+   "published": "2026-12-24T13:46:11Z",
+   "author": "Emily Bashforth",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Calum Best",
+    "Cancer"
+   ],
+   "summary": "She's in hospital for Christmas Eve.",
+   "image": null,
+   "first_seen": "2026-12-24T17:47:25.120864Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/24/lucas-bravo-i-wanted-rewatch-emily-paris-way-depressing-29856988/",
+   "title": "Lucas Bravo: ‘I wanted to rewatch Emily in Paris – it’s way too depressing’",
+   "published": "2026-12-24T13:00:00Z",
+   "author": "Rebecca Cook",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Emily In Paris",
+    "Lucien Laviscount",
+    "Netflix"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-24T17:47:25.120864Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/24/call-twisted-wait-open-christmas-presents-29860317/",
+   "title": "Some call it ‘twisted’, but should you wait to open your Christmas presents?",
+   "published": "2026-12-24T13:00:00Z",
+   "author": "Charlie Sawyer",
+   "categories": [
+    "Lifestyle",
+    "Christmas",
+    "Metro trends",
+    "Reader's Feature"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-24T17:47:25.120864Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/24/eamonn-holmes-son-shares-emotional-statement-first-christmas-without-dad-29862547/",
+   "title": "Eamonn Holmes’ son shares emotional statement on first Christmas without dad",
+   "published": "2026-12-24T12:12:39Z",
+   "author": "Tom Percival",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Eamonn Holmes"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-24T17:47:25.120864Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/24/moment-domestic-abuse-victim-alerts-stranger-danger-hand-signal-29862517/",
+   "title": "Brave domestic abuse victim’s hand signal that alerted stranger she was in danger",
+   "published": "2026-12-24T12:01:40Z",
+   "author": "Emily Bashforth",
+   "categories": [
+    "News",
+    "Crime News",
+    "Domestic abuse"
+   ],
+   "summary": "Her abuser has been jailed for 11 years.",
+   "image": null,
+   "first_seen": "2026-12-24T17:47:25.120864Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/24/festive-sperm-stronger-truth-behind-christmas-baby-boom-29862338/",
+   "title": "Is festive sperm stronger? Unwrapping the ‘Christmas baby boom’",
+   "published": "2026-12-24T12:00:43Z",
+   "author": "Jessica Lindsay",
+   "categories": [
+    "Health",
+    "Lifestyle",
+    "Christmas",
+    "Fertility",
+    "Health Advice",
+    "Sexual health"
+   ],
+   "summary": "More babies are conceived this week than any other time of year.",
+   "image": null,
+   "first_seen": "2026-12-24T17:47:25.120864Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/24/size-really-matter-brits-cant-stop-buying-sex-toys-this-length-29861455/",
+   "title": "Size really does matter — this is the most popular dildo length among horny Brits",
+   "published": "2026-12-24T12:00:00Z",
+   "author": "Courtney Pochin",
+   "categories": [
+    "Lifestyle",
+    "Sex",
+    "Essex",
+    "Sex toys",
+    "Trends"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-24T17:47:25.120864Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/24/hedgehog-no-prickles-captured-hearts-around-world-dies-daily-massage-29862050/",
+   "title": "Hedgehog with no prickles who captured hearts around the world dies during his daily massage",
+   "published": "2026-12-24T11:41:12Z",
+   "author": "Charlotte Ramsdale",
+   "categories": [
+    "News",
+    "UK",
+    "Animals"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-24T17:47:25.120864Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/24/im-a-landlord-making-100000-a-month-young-people-have-no-excuse-to-be-poor-29842047/",
+   "title": "I’m a landlord making £100,000 a month — young people have no excuse to be poor",
+   "published": "2026-12-24T11:00:00Z",
+   "author": "Jessica Lindsay",
+   "categories": [
+    "Lifestyle",
+    "Money",
+    "Cost of Living",
+    "Investing",
+    "Me and My Money",
+    "Mortgages",
+    "Property Prices",
+    "Real Life",
+    "Renting",
+    "Saving"
+   ],
+   "summary": "Samuel bought his first home aged 17 with a 100% mortgage.",
+   "image": null,
+   "first_seen": "2026-12-24T17:47:25.120864Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/24/cancelled-man-city-medical-join-arsenal-man-utd-i-couldnt-say-no-29853504/",
+   "title": "I cancelled Man City medical to join Arsenal from Man Utd: ‘I couldn’t say no’",
+   "published": "2026-12-24T11:00:00Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Arsenal transfer news",
+    "Arsene Wenger",
+    "Manchester City FC",
+    "Manchester City Transfer News",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Mikael Silvestre",
+    "Premier League"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-24T17:47:25.120864Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/24/russell-brands-very-difficult-christmas-day-prison-will-look-like-29859153/",
+   "title": "What Russell Brand’s ‘very difficult’ Christmas Day in prison will look like",
+   "published": "2026-12-24T11:00:00Z",
+   "author": "Alana Anderson",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Exclusive",
+    "Russell Brand"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-24T17:47:25.120864Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/24/towie-star-38-suspended-filming-kissing-16-year-old-night-29862333/",
    "title": "Towie star, 38, suspended from filming after ‘kissing 16-year-old’ on night out",
