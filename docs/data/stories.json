@@ -1,10 +1,36 @@
 {
- "generated_at": "2026-12-24T23:00:13.720523Z",
+ "generated_at": "2026-12-25T03:11:01.611002Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 1822,
+ "count": 1823,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/25/daily-horoscope-december-25-2026-predictions-star-sign-29842577/",
+   "title": "Daily horoscope December 25, 2026: Today’s predictions for your star sign",
+   "published": "2026-12-25T00:01:00Z",
+   "author": "Patrick Arundell",
+   "categories": [
+    "Horoscopes",
+    "Lifestyle",
+    "Aquarius",
+    "Aries",
+    "Astrology",
+    "Cancer (star sign)",
+    "Capricorn",
+    "Gemini",
+    "Leo",
+    "Libra",
+    "Pisces",
+    "Sagittarius",
+    "Scorpio",
+    "Taurus",
+    "Virgo"
+   ],
+   "summary": "Find your December 25, 2026 horoscope for every star sign, with guidance on healing, confidence, love and money—read your forecast now.",
+   "image": null,
+   "first_seen": "2026-12-25T03:11:01.611002Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/24/teenager-18-hit-killed-police-car-hours-christmas-eve-29863103/",
    "title": "Teenager, 18, hit and killed by police car hours before Christmas Eve",
