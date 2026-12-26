@@ -1,10 +1,228 @@
 {
- "generated_at": "2026-12-26T03:05:34.305718Z",
+ "generated_at": "2026-12-26T10:10:27.638212Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 1859,
+ "count": 1871,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/26/nimbu-soda-bomb-will-help-hangover-actually-tastes-nice-29861619/",
+   "title": "The Nimbu Soda Bomb will help your hangover — and it actually tastes nice",
+   "published": "2026-12-26T10:00:00Z",
+   "author": "Robertson Buckhaven",
+   "categories": [
+    "Food",
+    "Lifestyle",
+    "Alcohol",
+    "Boxing Day",
+    "Christmas",
+    "Drink Up",
+    "Drinks",
+    "New Year's Day",
+    "Recipes"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-26T10:10:27.638212Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/26/invisible-jet-of-radioactive-goo-is-heading-for-earth-should-we-be-worried-29859059/",
+   "title": "Invisible jet of radioactive goo is heading for Earth – should we be worried?",
+   "published": "2026-12-26T10:00:00Z",
+   "author": "Josh Milton",
+   "categories": [
+    "News",
+    "Tech",
+    "Science",
+    "Space"
+   ],
+   "summary": "'I have always been impressed by Mother Nature.'",
+   "image": null,
+   "first_seen": "2026-12-26T10:10:27.638212Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/26/significance-song-used-mick-lindas-last-dance-eastenders-will-make-sob-29863319/",
+   "title": "The special significance of the song used for Mick and Linda’s last dance in EastEnders will make you sob",
+   "published": "2026-12-26T09:30:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Danny Dyer",
+    "Kellie Bright",
+    "Linda Carter",
+    "Mick Carter"
+   ],
+   "summary": "The real reason why this particular track was chosen.",
+   "image": null,
+   "first_seen": "2026-12-26T10:10:27.638212Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/26/man-utd-told-make-january-bid-arsenal-star-22-despite-mikel-arteta-warning-29862663/",
+   "title": "Man Utd told to make January bid for Arsenal star, 22, despite Mikel Arteta warning",
+   "published": "2026-12-26T09:00:00Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Arsenal transfer news",
+    "Cristhian Mosquera",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Mikel Arteta",
+    "Premier League"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-26T10:10:27.638212Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/26/coronation-street-jake-stars-real-life-sister-plays-key-role-show-2-29862854/",
+   "title": "Coronation Street Jake star’s real-life sister plays key role in the show",
+   "published": "2026-12-26T09:00:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Catherine Tyldesley",
+    "Eva Price",
+    "Gary Windass",
+    "Soaps Showbiz"
+   ],
+   "summary": "A family connection.",
+   "image": null,
+   "first_seen": "2026-12-26T10:10:27.638212Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/26/oops-eastenders-accidentally-leaks-biggest-twist-year-29863378/",
+   "title": "Oops! EastEnders accidentally leaks their biggest twist of the year",
+   "published": "2026-12-26T08:05:33Z",
+   "author": "Duncan Lindsay",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Danny Dyer",
+    "Kellie Bright",
+    "Linda Carter",
+    "Mick Carter"
+   ],
+   "summary": "Awkward!",
+   "image": null,
+   "first_seen": "2026-12-26T10:10:27.638212Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/26/rent-im-50s-trying-intergenerational-living-london-29858674/",
+   "title": "What I Rent: I’m in my 50s and trying out intergenerational living in London",
+   "published": "2026-12-26T08:00:00Z",
+   "author": "Eleanor Noyce",
+   "categories": [
+    "Lifestyle",
+    "Property",
+    "Housing",
+    "London",
+    "Renting",
+    "What I Rent"
+   ],
+   "summary": "'Some of my best friends are in their early 30s.'",
+   "image": null,
+   "first_seen": "2026-12-26T10:10:27.638212Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/26/inside-amanda-holdens-big-holiday-yas-island-29847105/",
+   "title": "Inside Amanda Holden’s Big Holiday on Yas Island – and she did it all",
+   "published": "2026-12-26T08:00:00Z",
+   "author": "Sarah Gordon",
+   "categories": [
+    "Lifestyle",
+    "Travel"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-26T10:10:27.638212Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/26/sephora-tesco-boots-28-items-a-shopping-expert-buying-29851103/",
+   "title": "From Sephora to Tesco and Boots – here’s 28 items a shopping expert is buying",
+   "published": "2026-12-26T07:00:00Z",
+   "author": "Sarah Bradbury",
+   "categories": [
+    "Lifestyle",
+    "Shopping",
+    "Beauty Products",
+    "Christmas",
+    "Fashion",
+    "Hair and Beauty",
+    "Haircare",
+    "High Street",
+    "Metro newspaper",
+    "Skincare"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-26T10:10:27.638212Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/26/william-gallas-predicts-arsenal-star-will-leave-next-summer-its-perfect-time-29854855/",
+   "title": "William Gallas predicts Arsenal star will leave next summer: ‘It’s the perfect time’",
+   "published": "2026-12-26T07:00:00Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Arsenal transfer news",
+    "Mikel Arteta",
+    "Real Madrid",
+    "William Gallas",
+    "William Saliba"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-26T10:10:27.638212Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/26/supermarket-opening-hours-boxing-day-2026-including-tesco-29838400/",
+   "title": "Supermarket opening hours for Boxing Day 2026, including Tesco and more",
+   "published": "2026-12-26T07:00:00Z",
+   "author": "Fabio Crispim",
+   "categories": [
+    "News",
+    "UK",
+    "Aldi",
+    "Asda",
+    "Boxing Day",
+    "Christmas",
+    "Co-op",
+    "Lidl",
+    "Marks & Spencer",
+    "Morrisons",
+    "Sainsbury's",
+    "Supermarkets",
+    "Tesco",
+    "Waitrose"
+   ],
+   "summary": "Are you planning on hitting the shops this Boxing Day?",
+   "image": null,
+   "first_seen": "2026-12-26T10:10:27.638212Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/26/2027-isnt-year-brooklyn-beckham-reconciles-victoria-david-29858497/",
+   "title": "Why 2027 isn’t the year Brooklyn Beckham reconciles with Victoria and David",
+   "published": "2026-12-26T06:00:00Z",
+   "author": "Alana Anderson",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Brooklyn Beckham",
+    "David Beckham",
+    "Exclusive",
+    "Victoria Beckham"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-26T10:10:27.638212Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/26/daily-horoscope-december-26-2026-predictions-star-sign-29842582/",
    "title": "Daily horoscope December 26, 2026: Today’s predictions for your star sign",
