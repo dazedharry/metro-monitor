@@ -1,10 +1,180 @@
 {
- "generated_at": "2026-12-26T10:10:27.638212Z",
+ "generated_at": "2026-12-26T16:28:02.895663Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 1871,
+ "count": 1881,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/26/uk-player-wins-44-800-000-euromillions-jackpot-29863527/",
+   "title": "UK player wins £44,800,000 EuroMillions jackpot",
+   "published": "2026-12-26T14:59:09Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News",
+    "UK",
+    "EuroMillions",
+    "Lottery"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-26T16:28:02.895663Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/26/ive-been-in-two-air-crashes-and-died-three-times-but-somehow-lived-to-tell-the-tale-29860708/",
+   "title": "I’ve been in two air crashes and died three times – but somehow lived to tell the tale",
+   "published": "2026-12-26T14:00:00Z",
+   "author": "Sarah Ingram",
+   "categories": [
+    "Lifestyle",
+    "Death",
+    "Features",
+    "Real Life"
+   ],
+   "summary": "After his first crash, David died for 25 minutes",
+   "image": null,
+   "first_seen": "2026-12-26T16:28:02.895663Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/26/two-men-40-52-die-christmas-day-house-fire-29863507/",
+   "title": "Two men, 40 and 52, die in Christmas Day house fire",
+   "published": "2026-12-26T13:17:08Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News",
+    "UK",
+    "Fire",
+    "Lincolnshire"
+   ],
+   "summary": "It is being treated as unexplained.",
+   "image": null,
+   "first_seen": "2026-12-26T16:28:02.895663Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/26/casualty-back-latest-explained-bbc-one-dramas-return-strictly-ends-29862887/",
+   "title": "When is Casualty back on? Latest explained on BBC One drama’s return as Strictly ends",
+   "published": "2026-12-26T13:00:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Casualty",
+    "Soaps",
+    "BBC",
+    "Elinor Lawless",
+    "Flynn Byron",
+    "Olly Rix",
+    "Stevie Nash"
+   ],
+   "summary": "The wait continues!",
+   "image": null,
+   "first_seen": "2026-12-26T16:28:02.895663Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/26/nato-boost-defences-suspected-russian-missile-shot-finland-29863454/",
+   "title": "Nato to boost defences after suspected Russian missile shot down in Finland",
+   "published": "2026-12-26T12:14:18Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News",
+    "World",
+    "Finland",
+    "NATO",
+    "Russia",
+    "Russia-Ukraine war",
+    "Vladimir Putin"
+   ],
+   "summary": "The drone missile was carrying explosives.",
+   "image": null,
+   "first_seen": "2026-12-26T16:28:02.895663Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/26/perfect-date-put-a-graphic-podcast-29822800/",
+   "title": "It was the perfect date – until he put on a very graphic podcast",
+   "published": "2026-12-26T12:00:00Z",
+   "author": "Hermione Blandford",
+   "categories": [
+    "Lifestyle",
+    "Dating",
+    "First Person",
+    "Real Life",
+    "Relationships",
+    "Romance",
+    "So, How Did It Go?"
+   ],
+   "summary": "I started rethinking the entire date; what had seemed romantic less than an hour ago suddenly seemed suspicious.",
+   "image": null,
+   "first_seen": "2026-12-26T16:28:02.895663Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/26/max-forced-choose-dies-eastenders-delivers-lauren-oscar-twist-29863396/",
+   "title": "Max ‘forced to choose who dies’ as EastEnders delivers Lauren and Oscar twist",
+   "published": "2026-12-26T11:05:56Z",
+   "author": "Duncan Lindsay",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Jacqueline Jossa",
+    "Jake Wood",
+    "Lauren Branning",
+    "Max Branning",
+    "Oscar Branning",
+    "Pierre Counihan-Moullier"
+   ],
+   "summary": "Absolutely impossible.",
+   "image": null,
+   "first_seen": "2026-12-26T16:28:02.895663Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/26/christmas-dinner-leftover-recipes-dont-just-taste-like-another-roast-29860014/",
+   "title": "Christmas dinner leftover recipes that don’t just taste like another roast",
+   "published": "2026-12-26T11:00:00Z",
+   "author": "Alice Giddings",
+   "categories": [
+    "Food",
+    "Lifestyle",
+    "Christmas",
+    "Foodie",
+    "Recipes"
+   ],
+   "summary": "Say bah-humbug and get creative with your leftovers.",
+   "image": null,
+   "first_seen": "2026-12-26T16:28:02.895663Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/26/dwight-yorke-names-forgotten-man-utd-star-underrated-teammate-29854868/",
+   "title": "Dwight Yorke names forgotten Man Utd star as most ‘underrated’ teammate",
+   "published": "2026-12-26T11:00:00Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Football",
+    "Sport",
+    "Dwight Yorke",
+    "Manchester United",
+    "Premier League",
+    "Sir Alex Ferguson"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-26T16:28:02.895663Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/26/queen-camilla-misses-sandringham-church-due-flu-29863391/",
+   "title": "Camilla misses Sandringham church due to flu",
+   "published": "2026-12-26T10:27:04Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News",
+    "UK",
+    "Catherine, Princess of Wales",
+    "Christmas",
+    "King Charles III",
+    "Prince William, Prince of Wales",
+    "Queen Camilla",
+    "Royal Family"
+   ],
+   "summary": "She was 'greatly disappointed' to miss the tradition.",
+   "image": null,
+   "first_seen": "2026-12-26T16:28:02.895663Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/26/nimbu-soda-bomb-will-help-hangover-actually-tastes-nice-29861619/",
    "title": "The Nimbu Soda Bomb will help your hangover — and it actually tastes nice",
