@@ -1,10 +1,75 @@
 {
- "generated_at": "2026-12-26T20:56:42.082864Z",
+ "generated_at": "2026-12-27T00:53:23.674977Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 1886,
+ "count": 1889,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/27/man-utd-get-green-light-sign-juventus-star-25m-january-transfer-window-29863664/",
+   "title": "Manchester United get green light to sign Juventus star for £25m in January transfer window",
+   "published": "2026-12-27T00:26:53Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Football",
+    "Sport",
+    "Juventus FC",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Premier League",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-27T00:53:23.674977Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/27/daily-horoscope-december-27-2026-predictions-star-sign-29842583/",
+   "title": "Daily horoscope December 27, 2026: Today’s predictions for your star sign",
+   "published": "2026-12-27T00:01:00Z",
+   "author": "Patrick Arundell",
+   "categories": [
+    "Horoscopes",
+    "Lifestyle",
+    "Aquarius",
+    "Aries",
+    "Astrology",
+    "Cancer (star sign)",
+    "Capricorn",
+    "Gemini",
+    "Leo",
+    "Libra",
+    "Pisces",
+    "Sagittarius",
+    "Scorpio",
+    "Taurus",
+    "Virgo"
+   ],
+   "summary": "Find your December 27, 2026 horoscope for every star sign, with guidance on healing, confidence, love and money—read your forecast now.",
+   "image": null,
+   "first_seen": "2026-12-27T00:53:23.674977Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/26/chelsea-respond-alejandro-garnacho-asking-leave-aston-villa-29863659/",
+   "title": "Chelsea respond to Alejandro Garnacho asking to leave Aston Villa",
+   "published": "2026-12-26T22:33:50Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Football",
+    "Sport",
+    "Alejandro Garnacho",
+    "Aston Villa",
+    "Aston Villa Transfer News",
+    "Chelsea FC",
+    "Chelsea transfer news",
+    "Premier League",
+    "Transfer News and Rumours",
+    "Xabi Alonso"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-27T00:53:23.674977Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/26/roberto-de-zerbi-slams-axed-spurs-star-bournemouth-win-he-not-enough-29863651/",
    "title": "Roberto De Zerbi slams axed Spurs star after Bournemouth win: ‘He is not doing enough’",
