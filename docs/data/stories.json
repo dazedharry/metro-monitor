@@ -1,10 +1,66 @@
 {
- "generated_at": "2026-12-27T19:50:42.305057Z",
+ "generated_at": "2026-12-27T23:58:45.018318Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 1919,
+ "count": 1922,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/27/mikel-arteta-issues-myles-lewis-skelly-update-arsenal-draw-vs-crystal-palace-29864207/",
+   "title": "Mikel Arteta issues Myles Lewis-Skelly update after Arsenal draw vs Crystal Palace",
+   "published": "2026-12-27T22:12:32Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Mikel Arteta",
+    "Myles Lewis-Skelly",
+    "Premier League"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-27T23:58:45.018318Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/27/kai-havertzs-goal-allowed-stand-arsenal-draw-crystal-palace-29864191/",
+   "title": "Why Kai Havertz’s goal was allowed to stand as Arsenal draw at Crystal Palace",
+   "published": "2026-12-27T21:21:56Z",
+   "author": "Callum McAvoy",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Crystal Palace",
+    "Kai Havertz",
+    "Premier League",
+    "Thomas Frank"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-27T23:58:45.018318Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/27/mauricio-pochettino-sends-message-bayern-munich-marcus-rashford-transfer-29864185/",
+   "title": "Mauricio Pochettino sends message to Bayern Munich over Marcus Rashford transfer",
+   "published": "2026-12-27T20:15:26Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Football",
+    "Sport",
+    "Bayern Munich FC",
+    "Bundesliga",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Marcus Rashford",
+    "Mauricio Pochettino",
+    "Premier League",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-27T23:58:45.018318Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/27/sam-aston-welcomes-baby-wife-briony-reveals-adorable-name-29864168/",
    "title": "Coronation Street’s Sam Aston welcomes baby with wife Briony and reveals adorable name",
