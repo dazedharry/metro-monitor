@@ -1,10 +1,105 @@
 {
- "generated_at": "2026-12-27T00:53:23.674977Z",
+ "generated_at": "2026-12-27T07:19:31.271123Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 1889,
+ "count": 1894,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/27/benefit-victoria-beckham-beauty-stains-worth-hype-29844766/",
+   "title": "Beauty stains are the low-maintenance makeup trend I’m taking into 2027",
+   "published": "2026-12-27T07:00:00Z",
+   "author": "Louise Whitbread",
+   "categories": [
+    "Beauty",
+    "Lifestyle",
+    "Beauty Products",
+    "Metro newspaper",
+    "Skincare",
+    "Victoria Beckham"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-27T07:19:31.271123Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/27/blind-mystic-baba-vangas-predictions-2027-29851972/",
+   "title": "Which Baba Vanga predictions came true this year – and what’s in store for 2027?",
+   "published": "2026-12-27T06:00:00Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News",
+    "Weird",
+    "New Year"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-27T07:19:31.271123Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/27/clueless-starting-a-dominatrix-one-man-changed-everything-2-29862696/",
+   "title": "I was clueless starting out as a dominatrix — one man changed everything",
+   "published": "2026-12-27T05:00:00Z",
+   "author": "Melissa Todd",
+   "categories": [
+    "Lifestyle",
+    "Sex",
+    "Making Money",
+    "On Call",
+    "Sex toys",
+    "Sex work"
+   ],
+   "summary": "'I bluffed as much as I dared, taking a strict, threatening tone at first.'",
+   "image": null,
+   "first_seen": "2026-12-27T07:19:31.271123Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/27/weekly-tarot-horoscope-reading-december-28-2026-january-3-2027-29862775/",
+   "title": "Your star sign’s weekly tarot horoscope reading for December 28 to January 3",
+   "published": "2026-12-27T04:00:00Z",
+   "author": "Kerry King",
+   "categories": [
+    "Horoscopes",
+    "Lifestyle",
+    "Aquarius",
+    "Aries",
+    "Astrology",
+    "Cancer (star sign)",
+    "Capricorn",
+    "Gemini",
+    "Leo",
+    "Libra",
+    "Pisces",
+    "Sagittarius",
+    "Scorpio",
+    "Tarot",
+    "Taurus",
+    "Virgo"
+   ],
+   "summary": "Get ready for a new week.",
+   "image": null,
+   "first_seen": "2026-12-27T07:19:31.271123Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/27/psg-begin-talks-sign-arsenal-target-70m-bid-29863686/",
+   "title": "PSG begin talks to sign Arsenal target with £70m bid",
+   "published": "2026-12-27T01:41:10Z",
+   "author": "Chris Davie",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Arsenal transfer news",
+    "Juventus FC",
+    "Mikel Arteta",
+    "Paris Saint-Germain",
+    "Premier League",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-27T07:19:31.271123Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/27/man-utd-get-green-light-sign-juventus-star-25m-january-transfer-window-29863664/",
    "title": "Manchester United get green light to sign Juventus star for £25m in January transfer window",
