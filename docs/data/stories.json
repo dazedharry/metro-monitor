@@ -1,10 +1,501 @@
 {
- "generated_at": "2026-12-28T06:48:11.497390Z",
+ "generated_at": "2026-12-28T17:53:32.766137Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 1927,
+ "count": 1955,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/28/the-number-of-sit-ups-you-should-be-able-to-do-according-to-your-age-29865198/",
+   "title": "The number of sit-ups you should be able to do, according to your age",
+   "published": "2026-12-28T17:24:33Z",
+   "author": "Courtney Pochin",
+   "categories": [
+    "Health",
+    "Lifestyle",
+    "exercise",
+    "Fitness",
+    "Health Advice"
+   ],
+   "summary": "How many you can do may vary based on your age and health.",
+   "image": null,
+   "first_seen": "2026-12-28T17:53:32.766137Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/28/amad-diallos-stance-leaving-man-utd-psg-ac-milan-approach-29865108/",
+   "title": "Amad Diallo’s stance on leaving Man Utd after PSG and AC Milan approach",
+   "published": "2026-12-28T17:06:16Z",
+   "author": "Callum McAvoy",
+   "categories": [
+    "Football",
+    "Sport",
+    "AC Milan",
+    "Amad Diallo",
+    "Atletico Madrid",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Paris Saint-Germain",
+    "Sunderland FC",
+    "Sunderland transfer news",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-28T17:53:32.766137Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/28/millions-brits-urged-complete-five-minute-energy-task-risk-overcharged-29865107/",
+   "title": "Millions of Brits urged to complete five-minute energy task or risk being ‘overcharged’",
+   "published": "2026-12-28T16:43:44Z",
+   "author": "Courtney Pochin",
+   "categories": [
+    "Lifestyle",
+    "Money",
+    "Cost of Living",
+    "Money Tips"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-28T17:53:32.766137Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/28/rio-ferdinand-urges-man-utd-not-make-stupid-marcus-rashford-decision-29865070/",
+   "title": "Rio Ferdinand urges Man Utd not to make ‘stupid’ Marcus Rashford transfer decision",
+   "published": "2026-12-28T16:10:50Z",
+   "author": "James Goldman",
+   "categories": [
+    "Football",
+    "Sport",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Marcus Rashford",
+    "Rio Ferdinand",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-28T17:53:32.766137Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/28/unhappy-chelsea-star-makes-transfer-decision-latest-xabi-alonso-snub-29864955/",
+   "title": "‘Unhappy’ Chelsea star makes transfer decision after latest Xabi Alonso snub",
+   "published": "2026-12-28T15:36:49Z",
+   "author": "Callum McAvoy",
+   "categories": [
+    "Football",
+    "Sport",
+    "Chelsea FC",
+    "Chelsea transfer news",
+    "Geovany Quenda",
+    "Strasbourg Football Club",
+    "Transfer News and Rumours",
+    "Xabi Alonso"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-28T17:53:32.766137Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/28/man-charged-attacking-partner-murdering-friend-christmas-day-29864933/",
+   "title": "Man charged with attacking partner and murdering her friend on Christmas Day",
+   "published": "2026-12-28T15:01:32Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "UK"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-28T17:53:32.766137Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/28/strictly-come-dancing-host-asks-second-chance-return-show-29864851/",
+   "title": "Strictly Come Dancing host ‘asks for second chance’ to return to show",
+   "published": "2026-12-28T14:24:48Z",
+   "author": "Rebecca Cook",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "BBC",
+    "Josh Widdicombe",
+    "Strictly Come Dancing"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-28T17:53:32.766137Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/28/leigh-anne-pinnock-says-brutal-final-words-cut-celebrity-traitors-29864924/",
+   "title": "Leigh-Anne Pinnock says damning final words were ‘cut’ from Celebrity Traitors",
+   "published": "2026-12-28T14:04:07Z",
+   "author": "Alana Anderson",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Celebrity Traitors",
+    "Leigh-Anne Pinnock"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-28T17:53:32.766137Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/28/security-expert-reveals-dangerous-cuban-drones-really-29864601/",
+   "title": "Security expert reveals how dangerous ‘Cuban drones’ really are",
+   "published": "2026-12-28T13:13:55Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News",
+    "World",
+    "Cuba",
+    "Donald Trump"
+   ],
+   "summary": "Trump posted images of alleged Cuban drones, but how risky are they to the US?",
+   "image": null,
+   "first_seen": "2026-12-28T17:53:32.766137Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/28/mauricio-pochettino-urged-play-man-utd-duo-position-hes-a-beast-29864682/",
+   "title": "Mauricio Pochettino urged to play Man Utd duo out of position: ‘He’s a beast!’",
+   "published": "2026-12-28T12:34:48Z",
+   "author": "Callum McAvoy",
+   "categories": [
+    "Football",
+    "Sport",
+    "Luke Shaw",
+    "Manchester United",
+    "Martin Keown",
+    "Mauricio Pochettino",
+    "Nottingham Forest",
+    "Patrick Dorgu",
+    "Premier League"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-28T17:53:32.766137Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/28/restaurant-tipping-rules-changing-across-uk-january-2-29864724/",
+   "title": "Restaurant tipping rules are changing across the UK in January",
+   "published": "2026-12-28T12:33:31Z",
+   "author": "Courtney Pochin",
+   "categories": [
+    "Lifestyle",
+    "Money",
+    "British Government",
+    "Cost of Living",
+    "Foodie",
+    "Money Tips",
+    "Pubs",
+    "Restaurants"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-28T17:53:32.766137Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/28/arsenal-transfer-stance-on-50million-chelsea-and-man-utd-target-29864694/",
+   "title": "Arsenal transfer stance on £50million Chelsea and Man Utd target",
+   "published": "2026-12-28T12:33:11Z",
+   "author": "Metro Transfer News Reporter",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Arsenal transfer news",
+    "Chelsea FC",
+    "Chelsea transfer news",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Myles Lewis-Skelly",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-28T17:53:32.766137Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/28/lily-collins-addresses-poorly-edited-emily-paris-scene-fans-cringe-stunt-dummy-29864596/",
+   "title": "Lily Collins addresses poorly edited Emily in Paris scene after fans cringe at ‘stunt dummy’",
+   "published": "2026-12-28T11:42:15Z",
+   "author": "Rebecca Cook",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Emily In Paris",
+    "Lily Collins",
+    "Netflix"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-28T17:53:32.766137Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/28/man-utd-change-transfer-plan-30m-star-impresses-mauricio-pochettino-29864517/",
+   "title": "Man Utd change January transfer plan after £30m star impresses Mauricio Pochettino",
+   "published": "2026-12-28T11:19:41Z",
+   "author": "Metro Transfer News Reporter",
+   "categories": [
+    "Football",
+    "Sport",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Mauricio Pochettino",
+    "Patrick Dorgu",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-28T17:53:32.766137Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/28/ian-wright-slams-three-not-great-arsenal-stars-crystal-palace-draw-29864438/",
+   "title": "Ian Wright slams three ‘not great’ Arsenal stars after Crystal Palace draw",
+   "published": "2026-12-28T11:02:10Z",
+   "author": "Callum McAvoy",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Crystal Palace",
+    "Eberechi Eze",
+    "Ian Wright",
+    "Kai Havertz",
+    "Noni Madueke",
+    "Premier League"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-28T17:53:32.766137Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/28/made-chelsea-star-maeva-dascanio-overwhelmed-support-cancer-diagnosis-29864527/",
+   "title": "Made In Chelsea star Maeva D’Ascanio ‘overwhelmed’ by support after cancer diagnosis",
+   "published": "2026-12-28T10:50:42Z",
+   "author": "Adam Miller",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Demi Jones",
+    "Made in Chelsea"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-28T17:53:32.766137Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/28/arsenal-star-warned-hurting-crystal-palace-setback-29864394/",
+   "title": "Arsenal star warned he should be ‘hurting’ after Crystal Palace setback",
+   "published": "2026-12-28T10:15:33Z",
+   "author": "James Goldman",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Kai Havertz",
+    "Mikel Arteta"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-28T17:53:32.766137Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/28/safest-countries-world-war-three-breaks-29864504/",
+   "title": "Safest countries to be in if World War Three breaks out",
+   "published": "2026-12-28T10:11:06Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "World",
+    "Antarctica",
+    "Argentina",
+    "Chile",
+    "Cuba",
+    "Donald Trump",
+    "Fiji",
+    "Hawaii",
+    "Iceland (country)",
+    "Indonesia",
+    "New Zealand",
+    "South Africa",
+    "Switzerland",
+    "World War 3"
+   ],
+   "summary": "With the US launching an airstrike on Cuba, we take a look at where you might want to head if the conflict escalates.",
+   "image": null,
+   "first_seen": "2026-12-28T17:53:32.766137Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/28/tom-orders-petrified-belle-submit-horror-emmerdale-plot-pays-off-29864452/",
+   "title": "Tom orders petrified Belle to ‘submit’ as his horrific Emmerdale plot pays off",
+   "published": "2026-12-28T10:00:15Z",
+   "author": "Duncan Lindsay",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Belle Dingle",
+    "Eden Taylor-Draper",
+    "James Chase",
+    "Tom King"
+   ],
+   "summary": "Tom closes in as Belle is in serious danger",
+   "image": null,
+   "first_seen": "2026-12-28T17:53:32.766137Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/28/james-cordens-co-star-declared-i-will-never-speak-again-awards-show-joke-29864413/",
+   "title": "James Corden’s co-star declared ‘I will never speak to you again’ after awards show joke",
+   "published": "2026-12-28T09:51:31Z",
+   "author": "Rebecca Cook",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "James Corden",
+    "National Television Awards",
+    "Ruth Jones"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-28T17:53:32.766137Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/28/aj-odudu-hits-back-accused-punching-gladiators-star-29864403/",
+   "title": "AJ Odudu hits back at Gladiators star: ‘She was telling a big fib!’",
+   "published": "2026-12-28T09:44:03Z",
+   "author": "Adam Miller",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "AJ Odudu",
+    "BBC",
+    "Gladiators"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-28T17:53:32.766137Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/28/emmerdale-finally-confirms-robert-aaron-wedding-details-29864384/",
+   "title": "Emmerdale finally confirms Robert and Aaron wedding details – and when it happens",
+   "published": "2026-12-28T09:12:02Z",
+   "author": "Duncan Lindsay",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Aaron Dingle",
+    "Danny Miller",
+    "Robert Sugden",
+    "Ryan Hawley"
+   ],
+   "summary": "Buy your hat, pronto!",
+   "image": null,
+   "first_seen": "2026-12-28T17:53:32.766137Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/28/harry-potters-mystery-voldemort-actor-revealed-behind-scenes-photo-29864351/",
+   "title": "Harry Potter’s mystery Voldemort actor ‘revealed’ in behind the scenes photo",
+   "published": "2026-12-28T08:24:57Z",
+   "author": "Adam Miller",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Harry Potter",
+    "HBO",
+    "Ralph Fiennes"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-28T17:53:32.766137Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/28/trump-announces-precision-strike-cuba-explosions-heard-havana-29864278/",
+   "title": "Trump launches ‘precision strike’ against Cuba – why are the countries enemies?",
+   "published": "2026-12-28T07:39:12Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News",
+    "World",
+    "Cuba",
+    "Donald Trump"
+   ],
+   "summary": "Trump said US will launch 'a much more powerful and severe attack' if Cuba makes 'any offensive moves.'",
+   "image": null,
+   "first_seen": "2026-12-28T17:53:32.766137Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/28/best-shapewear-shop-now-new-years-eve-beyond-29845089/",
+   "title": "The best shapewear to shop now for New Year’s Eve and beyond",
+   "published": "2026-12-28T07:00:00Z",
+   "author": "Louise Whitbread",
+   "categories": [
+    "Lifestyle",
+    "Shopping",
+    "Fashion",
+    "High Street",
+    "Metro newspaper"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-28T17:53:32.766137Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/28/eastenders-kellie-bright-confirms-mick-still-alive-29864266/",
+   "title": "EastEnders’ Kellie Bright ‘confirms’ that Mick is still alive in biggest hint yet",
+   "published": "2026-12-28T07:00:00Z",
+   "author": "Duncan Lindsay",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Danny Dyer",
+    "Kellie Bright",
+    "Linda Carter",
+    "Mick Carter"
+   ],
+   "summary": "The plot doth thicken",
+   "image": null,
+   "first_seen": "2026-12-28T17:53:32.766137Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/28/kinksmithing-2027-sex-trend-uncovering-deepest-desires-29850921/",
+   "title": "‘Kinksmithing’ is the 2027 sex trend uncovering your deepest desires",
+   "published": "2026-12-28T07:00:00Z",
+   "author": "Alice Giddings",
+   "categories": [
+    "Lifestyle",
+    "Sex",
+    "Artificial Intelligence",
+    "Relationships",
+    "Sex tips"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-28T17:53:32.766137Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/28/supermarket-opening-hours-boxing-day-bank-holiday-2026-including-tesco-29835691/",
+   "title": "Supermarket opening hours for Boxing Day bank holiday 2026, including Tesco and more",
+   "published": "2026-12-28T07:00:00Z",
+   "author": "Fabio Crispim",
+   "categories": [
+    "News",
+    "UK",
+    "Aldi",
+    "Asda",
+    "Boxing Day",
+    "Christmas",
+    "Co-op",
+    "Lidl",
+    "Marks & Spencer",
+    "Morrisons",
+    "Sainsbury's",
+    "Supermarkets",
+    "Tesco",
+    "Waitrose"
+   ],
+   "summary": "Are you planning on hitting the shops this Boxing Day bank holiday?",
+   "image": null,
+   "first_seen": "2026-12-28T17:53:32.766137Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/28/mcdonalds-bringing-back-8-most-requested-menu-items-including-chicken-legend-29861742/",
    "title": "McDonald’s is bringing back 8 of its most-requested menu items — including the Chicken Legend",
