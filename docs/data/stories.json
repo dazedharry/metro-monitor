@@ -1,10 +1,501 @@
 {
- "generated_at": "2026-12-29T09:41:40.082389Z",
+ "generated_at": "2026-12-29T18:07:02.222308Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 1978,
+ "count": 2008,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/29/buyers-flocking-this-rare-uk-region-200-000-average-house-prices-29865959/",
+   "title": "Buyers are flocking to this ‘rare’ UK region with £200,000 average house prices",
+   "published": "2026-12-29T18:00:00Z",
+   "author": "Jessica Lindsay",
+   "categories": [
+    "Lifestyle",
+    "Property",
+    "Housing",
+    "Property Prices",
+    "Scotland"
+   ],
+   "summary": "'I love it here.'",
+   "image": null,
+   "first_seen": "2026-12-29T18:07:02.222308Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/arsenal-told-sign-man-utd-transfer-target-viktor-gyokeres-replacement-29866235/",
+   "title": "Arsenal told to sign Man Utd transfer target as Viktor Gyokeres replacement",
+   "published": "2026-12-29T17:50:06Z",
+   "author": "James Goldman",
+   "categories": [
+    "Sport",
+    "Arsenal",
+    "Arsenal transfer news",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Ollie Watkins",
+    "Transfer News and Rumours",
+    "Viktor Gyokeres"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-29T18:07:02.222308Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/beautiful-mum-41-murdered-friends-partner-christmas-day-pictured-29866242/",
+   "title": "‘Beautiful’ mum, 41, ‘murdered by friend’s on-off partner’ on Christmas Day pictured",
+   "published": "2026-12-29T17:09:19Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "News",
+    "UK",
+    "Crime News",
+    "Hartlepool"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-29T18:07:02.222308Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/greggs-increasing-prices-tomorrow-making-changes-meal-deal-29866153/",
+   "title": "Greggs is increasing its prices tomorrow — and making changes to the meal deal",
+   "published": "2026-12-29T16:42:50Z",
+   "author": "Courtney Pochin",
+   "categories": [
+    "Food",
+    "Lifestyle",
+    "Fast food",
+    "Foodie",
+    "Greggs"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-29T18:07:02.222308Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/pierce-brosnan-73-set-x-rated-sex-scenes-new-series-mobland-29866094/",
+   "title": "Pierce Brosnan, 73, ‘set for X-rated sex scenes’ in new series of MobLand",
+   "published": "2026-12-29T16:22:48Z",
+   "author": "Rebecca Cook",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Guy Ritchie",
+    "MobLand",
+    "Pierce Brosnan"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-29T18:07:02.222308Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/poison-resistant-rats-running-riot-can-keep-home-safe-29866098/",
+   "title": "Poison-resistant rats are running riot across London and the south – how can you keep homes safe?",
+   "published": "2026-12-29T16:01:23Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "UK",
+    "Animals",
+    "London"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-29T18:07:02.222308Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/florian-wirtz-injury-update-ahead-aston-villa-vs-liverpool-29866093/",
+   "title": "Florian Wirtz injury update ahead of Aston Villa vs Liverpool",
+   "published": "2026-12-29T15:53:13Z",
+   "author": "James Goldman",
+   "categories": [
+    "Football",
+    "Sport",
+    "Florian Wirtz",
+    "Liverpool FC",
+    "Premier League"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-29T18:07:02.222308Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/former-fetish-club-suspended-people-ceiling-reopen-a-church-29866088/",
+   "title": "Former fetish club which suspended people from the ceiling could reopen as a church",
+   "published": "2026-12-29T15:28:40Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "UK",
+    "Bristol"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-29T18:07:02.222308Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/matheus-cunha-update-four-man-utd-stars-miss-training-ahead-sunderland-clash-29866076/",
+   "title": "Matheus Cunha update as four Man Utd stars miss training ahead of Sunderland clash",
+   "published": "2026-12-29T15:15:42Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Football",
+    "Sport",
+    "Joshua Zirkzee",
+    "Manchester United",
+    "Mason Mount",
+    "Matheus Cunha",
+    "Matthijs de Ligt",
+    "Premier League"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-29T18:07:02.222308Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/wire-star-addresses-woman-called-police-cast-reunion-photoshoot-29865651/",
+   "title": "The Wire star addresses woman who called police over cast reunion photoshoot",
+   "published": "2026-12-29T14:47:38Z",
+   "author": "Rebecca Cook",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "HBO",
+    "New York",
+    "The Wire"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-29T18:07:02.222308Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/well-known-man-english-cricket-faces-sexual-assault-spiking-charges-29866004/",
+   "title": "Well-known man in English cricket faces sexual assault and spiking charges",
+   "published": "2026-12-29T14:26:49Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "Cricket",
+    "Sport",
+    "Crime News",
+    "England cricket team",
+    "Sexual Violence"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-29T18:07:02.222308Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/wayne-rooney-names-62m-star-man-utd-try-swap-marcus-rashford-29865763/",
+   "title": "Wayne Rooney names £62m star Man Utd should try swap Marcus Rashford for",
+   "published": "2026-12-29T14:21:12Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Football",
+    "Sport",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Marcus Rashford",
+    "Premier League",
+    "Transfer News and Rumours",
+    "Victor Osimhen"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-29T18:07:02.222308Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/best-countries-brits-live-work-abroad-2027-ranked-experts-29865718/",
+   "title": "The best countries for Brits to live and work abroad in 2027, ranked by experts",
+   "published": "2026-12-29T14:15:00Z",
+   "author": "Rachel Moss",
+   "categories": [
+    "Lifestyle",
+    "Travel",
+    "Travel Advice",
+    "Travel Inspiration",
+    "Work"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-29T18:07:02.222308Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/tess-daly-supports-ex-vernon-kay-despite-joke-marriage-stage-29865967/",
+   "title": "Tess Daly supports ex Vernon Kay after joke about their marriage on stage",
+   "published": "2026-12-29T14:07:18Z",
+   "author": "Alana Anderson",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Tess Daly",
+    "Vernon Kay"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-29T18:07:02.222308Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/wesley-fofana-breaks-silence-xabi-alonso-orders-chelsea-star-apologise-29865969/",
+   "title": "Wesley Fofana breaks silence after Xabi Alonso orders Chelsea star to apologise",
+   "published": "2026-12-29T14:06:38Z",
+   "author": "James Goldman",
+   "categories": [
+    "Football",
+    "Sport",
+    "Chelsea FC",
+    "Premier League",
+    "Wesley Fofana",
+    "Xabi Alonso"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-29T18:07:02.222308Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/man-flies-off-135ft-water-slide-60mph-hair-raising-death-experience-29865962/",
+   "title": "Man ‘flies off’ 135ft water slide at 60mph in hair-raising ‘death experience’",
+   "published": "2026-12-29T14:03:00Z",
+   "author": "Natalia Penza",
+   "categories": [
+    "News",
+    "World",
+    "Brazil"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-29T18:07:02.222308Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/ferris-wheel-spins-out-of-control-people-inside-cable-snaps-29865944/",
+   "title": "Ferris wheel spins out-of-control with people inside after cable snaps",
+   "published": "2026-12-29T13:50:17Z",
+   "author": "Rory McKeown",
+   "categories": [
+    "News",
+    "Weird",
+    "Brazil"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-29T18:07:02.222308Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/internet-girlies-a-new-obsession-incredibly-wholesome-29865777/",
+   "title": "The internet girlies have a new obsession, and it’s incredibly wholesome",
+   "published": "2026-12-29T13:26:22Z",
+   "author": "Courtney Pochin",
+   "categories": [
+    "Lifestyle",
+    "Instagram",
+    "Interiors",
+    "Social Media",
+    "Trends",
+    "Women"
+   ],
+   "summary": "'Small things like this are amazing.'",
+   "image": null,
+   "first_seen": "2026-12-29T18:07:02.222308Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/bmw-convertible-driver-rescued-heavy-flooding-submerges-cars-29865400/",
+   "title": "BMW convertible driver rescued after heavy flooding submerges cars",
+   "published": "2026-12-29T13:25:24Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News",
+    "UK",
+    "Essex",
+    "Flood",
+    "Motoring",
+    "UK weather",
+    "Weather"
+   ],
+   "summary": "Wet and mild Christmas weather led to flooding.",
+   "image": null,
+   "first_seen": "2026-12-29T18:07:02.222308Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/wayne-rooney-names-three-players-man-utd-must-sell-january-including-60m-flop-29865833/",
+   "title": "Wayne Rooney names three players Man Utd must sell in January including £60m flop",
+   "published": "2026-12-29T13:25:08Z",
+   "author": "James Goldman",
+   "categories": [
+    "Football",
+    "Sport",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Mason Mount",
+    "Transfer News and Rumours",
+    "Wayne Rooney"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-29T18:07:02.222308Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/james-bond-frontrunner-insists-no-animosity-robert-pattinson-winning-role-29865767/",
+   "title": "James Bond frontrunner insists he has no ‘animosity’ for Robert Pattinson after winning role",
+   "published": "2026-12-29T13:03:39Z",
+   "author": "Rebecca Cook",
+   "categories": [
+    "Entertainment",
+    "Film",
+    "Aaron Taylor-Johnson",
+    "James Bond",
+    "Robert Pattinson"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-29T18:07:02.222308Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/chelsea-may-pressure-75m-star-leave-january-xabi-alonso-demand-29865738/",
+   "title": "Chelsea may pressure £75m star to leave in January after Xabi Alonso demand",
+   "published": "2026-12-29T12:05:50Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Football",
+    "Sport",
+    "Chelsea FC",
+    "Chelsea transfer news",
+    "Premier League",
+    "Transfer News and Rumours",
+    "Wesley Fofana"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-29T18:07:02.222308Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/inside-graffiti-covered-soho-flat-sex-pistols-lived-punk-toilet-ever-seen-29862077/",
+   "title": "Inside the graffiti-covered Soho flat where Sex Pistols lived – with most punk toilet you’ve ever seen",
+   "published": "2026-12-29T12:02:29Z",
+   "author": "John Dunne",
+   "categories": [
+    "News",
+    "UK",
+    "Danny Boyle",
+    "London",
+    "Soho"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-29T18:07:02.222308Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/three-shock-reasons-arsenal-decide-signing-100m-star-29865585/",
+   "title": "The three reasons Arsenal could decide against signing Antonio Nusa in January",
+   "published": "2026-12-29T11:39:51Z",
+   "author": "Metro Transfer News Reporter",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Arsenal transfer news",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-29T18:07:02.222308Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/man-helped-run-mayfair-celebrity-haunt-dies-getting-facelift-christmas-present-29865563/",
+   "title": "Man who helped run Mayfair celebrity haunt dies after getting facelift as Christmas present",
+   "published": "2026-12-29T11:05:37Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "World",
+    "Death",
+    "London"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-29T18:07:02.222308Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/multiple-women-sexually-assaulted-five-minutes-canary-wharf-29865591/",
+   "title": "Multiple women ‘sexually assaulted in five minutes’ in Canary Wharf",
+   "published": "2026-12-29T11:01:15Z",
+   "author": "Noora Mykkanen",
+   "categories": [
+    "News",
+    "UK",
+    "Canary Wharf",
+    "London",
+    "Metropolitan Police",
+    "Sexual harassment",
+    "This is Not Right"
+   ],
+   "summary": "Detectives are trying to trace all the victims.",
+   "image": null,
+   "first_seen": "2026-12-29T18:07:02.222308Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/joao-pedro-injury-update-ahead-ipswich-vs-chelsea-major-scare-29865596/",
+   "title": "Joao Pedro injury update ahead of Ipswich vs Chelsea after major scare",
+   "published": "2026-12-29T10:45:42Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Sport",
+    "Chelsea FC",
+    "Joao Pedro",
+    "Premier League",
+    "Xabi Alonso"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-29T18:07:02.222308Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/london-home-bedside-swimming-pool-goes-sale-10-000-000-divides-internet-29865486/",
+   "title": "London home with bedside swimming pool goes on sale for £10,000,000 — and divides the internet",
+   "published": "2026-12-29T10:37:44Z",
+   "author": "Metro Lifestyle reporter",
+   "categories": [
+    "Lifestyle",
+    "Property",
+    "London",
+    "Property Prices"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-29T18:07:02.222308Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/beloved-emmerdale-dingle-serious-danger-police-called-29865567/",
+   "title": "The most beloved Emmerdale Dingle is placed in serious danger and police are involved",
+   "published": "2026-12-29T10:32:07Z",
+   "author": "Duncan Lindsay",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Belle Dingle",
+    "Eden Taylor-Draper",
+    "James Chase",
+    "Tom King"
+   ],
+   "summary": "Hands off, Tom!",
+   "image": null,
+   "first_seen": "2026-12-29T18:07:02.222308Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/putin-forced-a-rare-apology-nuclear-capable-missile-blunder-nato-territory-29865546/",
+   "title": "Putin forced into a rare apology over nuclear-capable missile blunder in Nato territory",
+   "published": "2026-12-29T10:13:21Z",
+   "author": "Rory McKeown",
+   "categories": [
+    "News",
+    "World",
+    "NATO",
+    "Russia-Ukraine war",
+    "Ukraine",
+    "Vladimir Putin",
+    "Volodymyr Zelensky"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-29T18:07:02.222308Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/29/murder-investigation-woman-found-dead-one-londons-wealthiest-areas-29865454/",
    "title": "Murder investigation after woman found dead in one of London’s wealthiest areas",
