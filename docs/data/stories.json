@@ -1,10 +1,90 @@
 {
- "generated_at": "2026-12-29T18:07:02.222308Z",
+ "generated_at": "2026-12-29T23:43:52.365065Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 2008,
+ "count": 2013,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/29/darts-legend-bobby-georges-amputated-toe-sells-5-000-auction-29866313/",
+   "title": "Darts legend Bobby George’s amputated toe that he kept in a jar of vodka sells for £5,000 at auction",
+   "published": "2026-12-29T20:21:51Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "News",
+    "UK",
+    "Darts",
+    "Weird news"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-29T23:43:52.365065Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/claudia-winkleman-this-series-traitors-feels-different-29865641/",
+   "title": "Claudia Winkleman: ‘This series of The Traitors feels very different’",
+   "published": "2026-12-29T20:01:00Z",
+   "author": "Alana Anderson",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "BBC",
+    "Claudia Winkleman",
+    "Ed Gamble",
+    "The Traitors"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-29T23:43:52.365065Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/britains-worst-learner-driver-failed-theory-test-a-record-176-times-29866303/",
+   "title": "Britain’s worst learner driver wasted £4,000 failing the theory test 176 times",
+   "published": "2026-12-29T19:54:43Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "News",
+    "UK",
+    "Driver and Vehicle Standards Agency"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-29T23:43:52.365065Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/coronation-street-reveals-idris-secret-spoilers-reveal-happens-next-29866017/",
+   "title": "Coronation Street reveals tragic secret about Idris as spoilers reveal what happens next",
+   "published": "2026-12-29T19:30:00Z",
+   "author": "Duncan Lindsay",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Debbie Webster",
+    "Idris Nazir",
+    "Junade Khan"
+   ],
+   "summary": "A different side to the businessman",
+   "image": null,
+   "first_seen": "2026-12-29T23:43:52.365065Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/lydia-takes-graham-emmerdale-spoilers-reveal-happens-next-29865938/",
+   "title": "Fierce Lydia takes down Graham as Emmerdale spoilers reveal what happens next",
+   "published": "2026-12-29T18:30:00Z",
+   "author": "Duncan Lindsay",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Andrew Scarborough",
+    "Claire King",
+    "DS Thea Ramsden",
+    "Graham Foster",
+    "Kim Tate"
+   ],
+   "summary": "It prompts action from Graham.",
+   "image": null,
+   "first_seen": "2026-12-29T23:43:52.365065Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/29/buyers-flocking-this-rare-uk-region-200-000-average-house-prices-29865959/",
    "title": "Buyers are flocking to this ‘rare’ UK region with £200,000 average house prices",
@@ -57,7 +137,7 @@
   },
   {
    "link": "https://metro.co.uk/2026/12/29/greggs-increasing-prices-tomorrow-making-changes-meal-deal-29866153/",
-   "title": "Greggs is increasing its prices tomorrow — and making changes to the meal deal",
+   "title": "Greggs is increasing its prices — and making changes to the meal deal",
    "published": "2026-12-29T16:42:50Z",
    "author": "Courtney Pochin",
    "categories": [
