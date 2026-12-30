@@ -1,10 +1,461 @@
 {
- "generated_at": "2026-12-30T06:40:51.419261Z",
+ "generated_at": "2026-12-30T15:15:20.660002Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 2015,
+ "count": 2043,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/30/tottenham-open-25m-transfer-talks-sign-arsenal-man-utd-target-29867111/",
+   "title": "Tottenham open £25m transfer talks to sign Arsenal and Man Utd target",
+   "published": "2026-12-30T15:04:35Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Arsenal transfer news",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Tottenham Hotspur",
+    "Tottenham Hotspur transfer news",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-30T15:15:20.660002Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/30/mark-wrights-mum-risks-family-fallout-sharing-photo-granddaughter-29866657/",
+   "title": "Mark Wright’s mum risks family fallout after sharing rare photo of Michelle Keegan’s daughter",
+   "published": "2026-12-30T14:04:51Z",
+   "author": "Tom Percival",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Mark Wright",
+    "Michelle Keegan"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-30T15:15:20.660002Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/30/rb-leipzig-set-new-conditions-arsenal-sign-antonio-nusa-january-transfer-window-29866937/",
+   "title": "RB Leipzig set new conditions for Arsenal to sign Antonio Nusa in January transfer window",
+   "published": "2026-12-30T13:50:25Z",
+   "author": "James Goldman",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Arsenal transfer news",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-30T15:15:20.660002Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/30/can-buy-a-crypt-metres-marilyn-monroes-grave-150-000-29866375/",
+   "title": "You can buy a crypt metres from Marilyn Monroe’s grave for £150,000",
+   "published": "2026-12-30T13:48:45Z",
+   "author": "Mark Worgan",
+   "categories": [
+    "News",
+    "Weird",
+    "Hugh Hefner",
+    "Los Angeles",
+    "Marilyn Monroe"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-30T15:15:20.660002Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/30/major-fire-breaks-block-flats-wealthy-london-neighbourhood-29866951/",
+   "title": "More than 100 people evacuated after fire at block of flats in wealthy London area",
+   "published": "2026-12-30T13:40:49Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "News",
+    "UK",
+    "Fire",
+    "London",
+    "London Fire Brigade"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-30T15:15:20.660002Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/30/millennials-losing-cool-walls-just-teased-return-calippo-shots-29866735/",
+   "title": "Millennials are losing their cool as Wall’s just teased the return of Calippo Shots",
+   "published": "2026-12-30T12:52:03Z",
+   "author": "Courtney Pochin",
+   "categories": [
+    "Food",
+    "Lifestyle",
+    "00s nostalgia",
+    "Foodie"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-30T15:15:20.660002Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/30/full-list-16-morrisons-daily-stores-shutting-2027-29866414/",
+   "title": "Full list of 16 Morrisons Daily stores shutting in 2027",
+   "published": "2026-12-30T12:27:58Z",
+   "author": "Fabio Crispim",
+   "categories": [
+    "News",
+    "UK",
+    "Morrisons",
+    "Post Office",
+    "Store Closures"
+   ],
+   "summary": "Post Office closure notices has confirmed that 16 Morrisons Daily shops are closing in 2027.",
+   "image": null,
+   "first_seen": "2026-12-30T15:15:20.660002Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/30/mum-henry-nowaks-killer-will-make-bid-stay-uk-days-deportation-29866712/",
+   "title": "Mum of Henry Nowak’s killer will make bid to stay in UK days before deportation",
+   "published": "2026-12-30T12:22:44Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "UK",
+    "Crime News"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-30T15:15:20.660002Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/30/tourists-flocked-a-majestic-uk-attraction-find-a-hoax-29866474/",
+   "title": "Tourists flocked to a ‘majestic’ UK attraction – only to find out it was a hoax",
+   "published": "2026-12-30T12:08:34Z",
+   "author": "Charlie Sawyer",
+   "categories": [
+    "Lifestyle",
+    "Travel",
+    "Manchester",
+    "UK Travel"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-30T15:15:20.660002Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/30/haunting-last-photo-missing-goalkeeper-boat-crash-killed-baby-son-mum-29866702/",
+   "title": "Missing goalkeeper found dead after boat crash killed his baby son and mum",
+   "published": "2026-12-30T12:06:29Z",
+   "author": "Rory McKeown",
+   "categories": [
+    "Football",
+    "Sport",
+    "Brazil",
+    "Neymar",
+    "Rio De Janeiro",
+    "Santos"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-30T15:15:20.660002Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/30/popular-hour-year-hire-escort-fast-approaching-29866490/",
+   "title": "The most popular hour of the year to hire an escort is fast approaching",
+   "published": "2026-12-30T12:06:07Z",
+   "author": "Alice Giddings",
+   "categories": [
+    "Lifestyle",
+    "Sex",
+    "New Year's Day",
+    "New Year's Eve",
+    "Relationships",
+    "Sex work"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-30T15:15:20.660002Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/30/blue-peter-star-splits-co-star-husband-22-years-secret-heartache-29866652/",
+   "title": "Blue Peter star splits from co-host husband of 22 years after secret heartache",
+   "published": "2026-12-30T11:23:35Z",
+   "author": "Adam Miller",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Blue Peter"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-30T15:15:20.660002Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/30/mr-tumble-stars-girlfriend-34-says-couple-very-happy-first-joint-post-29866653/",
+   "title": "Mr Tumble star’s girlfriend, 34, says couple are ‘very happy’ in first joint post",
+   "published": "2026-12-30T11:22:10Z",
+   "author": "Rebecca Cook",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Children's TV",
+    "Dating"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-30T15:15:20.660002Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/30/seinfeld-star-barry-cutler-dies-sepsis-aged-79-29866462/",
+   "title": "Seinfeld star Barry Cutler dies from sepsis aged 79",
+   "published": "2026-12-30T10:03:20Z",
+   "author": "Tom Percival",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Celebrity Deaths",
+    "US TV news"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-30T15:15:20.660002Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/30/search-man-sex-assault-butlins-skegness-29866423/",
+   "title": "Search for man after ‘sex assault’ at Butlin’s in Skegness",
+   "published": "2026-12-30T10:00:32Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "UK",
+    "Crime News",
+    "Lincolnshire"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-30T15:15:20.660002Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/30/snow-ice-coming-weeks-mild-weather-prepare-garden-now-29866544/",
+   "title": "Snow and ice are coming after weeks of mild weather — prepare your garden now",
+   "published": "2026-12-30T09:54:10Z",
+   "author": "Maicey Navarro Griffiths",
+   "categories": [
+    "Lifestyle",
+    "Property",
+    "Gardening",
+    "Met Office",
+    "Plants",
+    "UK weather",
+    "Weather"
+   ],
+   "summary": "You won't have to spend much time out in the cold, but come springtime, you'll be glad you made the effort.",
+   "image": null,
+   "first_seen": "2026-12-30T15:15:20.660002Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/30/seth-rogens-mum-defends-son-author-branded-star-thoroughly-unattractive-29866479/",
+   "title": "Seth Rogen’s mum defends son from author who branded star ‘thoroughly unattractive’",
+   "published": "2026-12-30T09:49:51Z",
+   "author": "Rebecca Cook",
+   "categories": [
+    "Entertainment",
+    "Film",
+    "Seth Rogen",
+    "US Showbiz news"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-30T15:15:20.660002Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/30/man-charged-murder-lovely-tennis-club-chairman-found-dead-wealthy-london-neighbourhood-29866488/",
+   "title": "Son of tennis club chair charged with murdering his mum",
+   "published": "2026-12-30T09:38:11Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "UK",
+    "Crime News",
+    "Death",
+    "London"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-30T15:15:20.660002Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/30/utterly-heartbreaking-bbc-drama-saves-christmas-tv-leaves-viewers-weeping-29866434/",
+   "title": "‘Utterly heartbreaking’ BBC drama saves Christmas TV and leaves viewers weeping",
+   "published": "2026-12-30T09:12:51Z",
+   "author": "Adam Miller",
+   "categories": [
+    "Entertainment",
+    "Film",
+    "BBC",
+    "Laura Linney"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-30T15:15:20.660002Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/30/police-come-calling-tom-finally-caught-long-awaited-emmerdale-twist-29866339/",
+   "title": "The police come calling for Tom as he’s finally caught out in long-awaited Emmerdale twist",
+   "published": "2026-12-30T08:48:54Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Belle Dingle",
+    "Eden Taylor-Draper",
+    "James Chase",
+    "Tom King"
+   ],
+   "summary": "Justice at last.",
+   "image": null,
+   "first_seen": "2026-12-30T15:15:20.660002Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/30/will-snow-today-will-hit-london-29866404/",
+   "title": "Where will it snow today – and will it hit London?",
+   "published": "2026-12-30T08:21:34Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "UK",
+    "London",
+    "Met Office",
+    "Scotland",
+    "Snow",
+    "Weather"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-30T15:15:20.660002Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/30/00s-popstar-confirms-children-secret-roles-harry-potter-29866378/",
+   "title": "00s popstar confirms both children have secret roles in Harry Potter",
+   "published": "2026-12-30T08:17:05Z",
+   "author": "Adam Miller",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Harry Potter",
+    "Michelle Heaton",
+    "Ron Weasley"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-30T15:15:20.660002Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/30/mark-labbett-remains-seriously-unwell-rush-intensive-care-29866376/",
+   "title": "Mark Labbett’s girlfriend shares update on ‘seriously unwell’ The Chase star",
+   "published": "2026-12-30T08:07:25Z",
+   "author": "Tom Percival",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "mark labbett",
+    "The Chase"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-30T15:15:20.660002Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/30/5-reasons-yas-island-abu-dhabi-ultimate-family-holiday-upgrade-29848429/",
+   "title": "New year, new getaway: 5 reasons Yas Island Abu Dhabi is the ultimate family holiday upgrade",
+   "published": "2026-12-30T08:00:00Z",
+   "author": "Sarah Gordon",
+   "categories": [
+    "Lifestyle",
+    "Travel"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-30T15:15:20.660002Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/30/often-people-sex-according-age-29865468/",
+   "title": "How often people have sex, according to their age",
+   "published": "2026-12-30T08:00:00Z",
+   "author": "Jessica Lindsay",
+   "categories": [
+    "Lifestyle",
+    "Sex",
+    "Penis",
+    "Sex tips",
+    "Sexual health",
+    "Vagina"
+   ],
+   "summary": "It's probably less than you think.",
+   "image": null,
+   "first_seen": "2026-12-30T15:15:20.660002Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/30/m-s-tala-loungewear-sets-worth-buying-now-29845950/",
+   "title": "The elevated loungewear sets that look far more expensive than they are",
+   "published": "2026-12-30T07:00:00Z",
+   "author": "Emma North",
+   "categories": [
+    "Lifestyle",
+    "Shopping",
+    "Christmas",
+    "Fashion",
+    "High Street",
+    "Metro newspaper"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-30T15:15:20.660002Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/30/coronation-street-child-deaths-door-collapsing-sepsis-29851147/",
+   "title": "Coronation Street child at death’s door after collapsing with sepsis",
+   "published": "2026-12-30T07:00:00Z",
+   "author": "Joshua Halm",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Alan Halsall",
+    "Fiz Dobbs",
+    "Ian Burfield",
+    "Jennie McAlpine",
+    "Ross Wilkes",
+    "Tyrone Dobbs"
+   ],
+   "summary": "Has Fiz and Ross’ war claimed a victim?",
+   "image": null,
+   "first_seen": "2026-12-30T15:15:20.660002Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/30/major-emmerdale-star-confirms-death-unless-duped-29865378/",
+   "title": "Major Emmerdale star confirms his death – unless we’ve been duped",
+   "published": "2026-12-30T07:00:00Z",
+   "author": "Duncan Lindsay",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Belle Dingle",
+    "Charles Anderson",
+    "Eden Taylor-Draper",
+    "James Chase",
+    "Kevin Mathurin",
+    "Tom King"
+   ],
+   "summary": "Has the star leaked his own fate?",
+   "image": null,
+   "first_seen": "2026-12-30T15:15:20.660002Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/30/daily-horoscope-december-30-2026-predictions-star-sign-29842588/",
    "title": "Daily horoscope December 30, 2026: Today’s predictions for your star sign",
