@@ -1,10 +1,292 @@
 {
- "generated_at": "2026-12-30T15:15:20.660002Z",
+ "generated_at": "2026-12-30T21:27:43.209599Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 2043,
+ "count": 2060,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/30/family-pays-tribute-devoted-mum-of-five-killed-christmas-day-crash-29867610/",
+   "title": "Family pays tribute to ‘devoted’ mum-of-five killed in Christmas Day crash",
+   "published": "2026-12-30T21:05:53Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "News",
+    "UK",
+    "Crime News"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-30T21:27:43.209599Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/30/delirious-teen-trapped-mountain-rescued-royal-marines-heard-cries-help-29867595/",
+   "title": "‘Delirious’ teen trapped on mountain rescued by Royal Marines who heard cries for help",
+   "published": "2026-12-30T20:27:44Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "News",
+    "UK",
+    "Royal Marines",
+    "Wales"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-30T21:27:43.209599Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/30/family-kept-84-dogs-filth-squalor-spared-jail-29867581/",
+   "title": "Family who kept 84 dogs in ‘filth and squalor’ at their secluded home spared jail",
+   "published": "2026-12-30T19:52:01Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "News",
+    "UK",
+    "Animals",
+    "Crime News",
+    "Dogs"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-30T21:27:43.209599Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/30/idris-finally-thwarted-a-twist-follows-coronation-street-spoilers-reveal-next-29866328/",
+   "title": "Idris ‘finally thwarted’ and a shock twist follows as Coronation Street spoilers reveal what happens next",
+   "published": "2026-12-30T19:30:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Alison King",
+    "Carla Connor-Swain",
+    "Idris Nazir",
+    "Junade Khan"
+   ],
+   "summary": "The moment we've waited for.",
+   "image": null,
+   "first_seen": "2026-12-30T21:27:43.209599Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/30/inside-professor-hannah-frys-life-cancer-treatment-gold-star-divorce-29866997/",
+   "title": "Inside Professor Hannah Fry’s life after cancer treatment and ‘gold-star’ divorce",
+   "published": "2026-12-30T19:00:00Z",
+   "author": "Tom Percival",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Professor Hannah Fry",
+    "The Traitors"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-30T21:27:43.209599Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/30/man-utd-stance-january-move-endrick-revealed-striker-search-continues-29867532/",
+   "title": "Man Utd stance on January move for Endrick revealed as striker search continues",
+   "published": "2026-12-30T18:13:25Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Football",
+    "Sport",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Premier League",
+    "Real Madrid",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-30T21:27:43.209599Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/30/max-exit-confirmed-dark-kat-gun-twist-eastenders-spoilers-reveal-happens-next-29866542/",
+   "title": "Max exit ‘confirmed’ in dark Kat gun twist as EastEnders spoilers reveal what happens next",
+   "published": "2026-12-30T18:05:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Cindy Beale",
+    "Jake Wood",
+    "Jessie Wallace",
+    "Kat Slater",
+    "Max Branning",
+    "Ravi Gulati"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-30T21:27:43.209599Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/30/rights-work-going-change-uk-january-29867438/",
+   "title": "Your rights at work are going to change in January",
+   "published": "2026-12-30T17:59:02Z",
+   "author": "Courtney Pochin",
+   "categories": [
+    "Lifestyle",
+    "British Government",
+    "Careers",
+    "New Year"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-30T21:27:43.209599Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/30/beth-eastenders-nicola-investigates-ned-mystery-solved-29867455/",
+   "title": "Who is Beth in EastEnders as Nicola investigates Ned? The mystery solved",
+   "published": "2026-12-30T17:46:37Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Jamie Bamber",
+    "Laura Doddington",
+    "Ned Hawkins",
+    "Nicola Mitchell"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-30T21:27:43.209599Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/30/real-madrid-respond-manchester-united-move-ex-chelsea-star-29867447/",
+   "title": "Real Madrid respond to Manchester United move for ex-Chelsea star",
+   "published": "2026-12-30T17:22:47Z",
+   "author": "Metro Transfer News Reporter",
+   "categories": [
+    "Football",
+    "Sport",
+    "Antonio Rudiger",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-30T21:27:43.209599Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/30/granddad-rekindles-romance-daughter-in-law-he-tried-drown-29867304/",
+   "title": "Granddad rekindles romance with daughter-in-law ‘he tried to drown’",
+   "published": "2026-12-30T17:14:31Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "UK",
+    "Crime News"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-30T21:27:43.209599Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/30/eastenders-pays-tribute-phillip-casson-michael-keating-derek-martin-died-2026-29867237/",
+   "title": "EastEnders pays tribute to Phillip Casson, Michael Keating, Derek Martin and all who died in 2026",
+   "published": "2026-12-30T17:05:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "BBC"
+   ],
+   "summary": "A tribute to those who died in 2026.",
+   "image": null,
+   "first_seen": "2026-12-30T21:27:43.209599Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/30/simple-sexy-walk-men-making-women-go-feral-29866943/",
+   "title": "The simple sexy walk some men do that is making women go ‘feral’",
+   "published": "2026-12-30T17:00:00Z",
+   "author": "Alice Giddings",
+   "categories": [
+    "Lifestyle",
+    "Sex",
+    "Men",
+    "Sex tips",
+    "Women"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-30T21:27:43.209599Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/30/jason-flemyng-i-never-felt-confident-seeing-daniel-craig-get-kit-off-29867264/",
+   "title": "Jason Flemyng: ‘I never felt confident after seeing Daniel Craig get his kit off’",
+   "published": "2026-12-30T16:52:26Z",
+   "author": "Rebecca Cook",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Daniel Craig",
+    "Exclusive",
+    "Guy Ritchie",
+    "Matthew Vaughn"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-30T21:27:43.209599Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/30/arsenal-target-rejects-two-transfer-offers-rival-premier-league-clubs-29867397/",
+   "title": "Arsenal target rejects two transfer offers from rival Premier League clubs",
+   "published": "2026-12-30T16:51:46Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Arsenal transfer news",
+    "Everton",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Newcastle United Transfer News",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-30T21:27:43.209599Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/30/80m-man-utd-arsenal-target-shocked-jose-mourinho-transfer-rejection-29867106/",
+   "title": "€80m Man Utd and Arsenal target shocked Jose Mourinho with transfer rejection",
+   "published": "2026-12-30T16:10:33Z",
+   "author": "Metro Transfer News Reporter",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Arsenal transfer news",
+    "Jose Mourinho",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-30T21:27:43.209599Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/30/best-currys-sale-deals-shop-now-air-fryers-coffee-machines-29866419/",
+   "title": "Currys’ post-Christmas sale includes Dyson and Ninja deals, but these are our top picks",
+   "published": "2026-12-30T16:00:00Z",
+   "author": "Scott Da Silva-Wells",
+   "categories": [
+    "Lifestyle",
+    "Shopping",
+    "Christmas",
+    "Coffee",
+    "Currys",
+    "Deals",
+    "High Street",
+    "Metro newspaper"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-30T21:27:43.209599Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/30/tottenham-open-25m-transfer-talks-sign-arsenal-man-utd-target-29867111/",
    "title": "Tottenham open £25m transfer talks to sign Arsenal and Man Utd target",
@@ -27,7 +309,7 @@
   },
   {
    "link": "https://metro.co.uk/2026/12/30/mark-wrights-mum-risks-family-fallout-sharing-photo-granddaughter-29866657/",
-   "title": "Mark Wright’s mum risks family fallout after sharing rare photo of Michelle Keegan’s daughter",
+   "title": "Mark Wright’s mum deletes rare photo of Michelle Keegan’s daughter",
    "published": "2026-12-30T14:04:51Z",
    "author": "Tom Percival",
    "categories": [
@@ -90,7 +372,7 @@
   },
   {
    "link": "https://metro.co.uk/2026/12/30/millennials-losing-cool-walls-just-teased-return-calippo-shots-29866735/",
-   "title": "Millennials are losing their cool as Wall’s just teased the return of Calippo Shots",
+   "title": "Millennials are losing their cool as Wall’s just teased the return of a 00s favourite",
    "published": "2026-12-30T12:52:03Z",
    "author": "Courtney Pochin",
    "categories": [
