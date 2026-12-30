@@ -1,10 +1,53 @@
 {
- "generated_at": "2026-12-29T23:43:52.365065Z",
+ "generated_at": "2026-12-30T06:40:51.419261Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 2013,
+ "count": 2015,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/30/daily-horoscope-december-30-2026-predictions-star-sign-29842588/",
+   "title": "Daily horoscope December 30, 2026: Today’s predictions for your star sign",
+   "published": "2026-12-30T00:01:00Z",
+   "author": "Patrick Arundell",
+   "categories": [
+    "Horoscopes",
+    "Lifestyle",
+    "Aquarius",
+    "Aries",
+    "Astrology",
+    "Cancer (star sign)",
+    "Capricorn",
+    "Gemini",
+    "Leo",
+    "Libra",
+    "Pisces",
+    "Sagittarius",
+    "Scorpio",
+    "Taurus",
+    "Virgo"
+   ],
+   "summary": "Find your December 30, 2026 horoscope for every star sign, with guidance on healing, confidence, love and money—read your forecast now.",
+   "image": null,
+   "first_seen": "2026-12-30T06:40:51.419261Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/29/belle-attacks-tom-a-knife-horror-emmerdale-spoiler-videos-29865847/",
+   "title": "Belle attacks Tom with a knife in horror Emmerdale spoiler videos",
+   "published": "2026-12-29T23:59:00Z",
+   "author": "Duncan Lindsay",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Belle Dingle",
+    "Eden Taylor-Draper",
+    "James Chase",
+    "Tom King"
+   ],
+   "summary": "The first look at the Seven Deadly Sins week",
+   "image": null,
+   "first_seen": "2026-12-30T06:40:51.419261Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/29/darts-legend-bobby-georges-amputated-toe-sells-5-000-auction-29866313/",
    "title": "Darts legend Bobby George’s amputated toe that he kept in a jar of vodka sells for £5,000 at auction",
