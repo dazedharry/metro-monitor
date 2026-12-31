@@ -1,13 +1,328 @@
 {
- "generated_at": "2026-12-31T02:48:06.473917Z",
+ "generated_at": "2026-12-31T11:08:35.314141Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 2068,
+ "count": 2086,
  "stories": [
   {
+   "link": "https://metro.co.uk/2026/12/31/comedian-claims-david-walliams-chatted-up-wife-right-beside-29867880/",
+   "title": "Comedian claims David Walliams chatted his wife up right beside him",
+   "published": "2026-12-31T10:59:12Z",
+   "author": "Adam Miller",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "David Walliams"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-31T11:08:35.314141Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/31/rio-ferdinand-makes-prediction-man-utds-tough-assignment-brighton-29867923/",
+   "title": "Rio Ferdinand makes prediction for Man Utd’s ‘tough assignment’ against Brighton",
+   "published": "2026-12-31T10:57:19Z",
+   "author": "James Goldman",
+   "categories": [
+    "Football",
+    "Sport",
+    "Manchester United",
+    "Premier League",
+    "Rio Ferdinand"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-31T11:08:35.314141Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/31/tui-customers-warned-passport-banking-details-may-accessed-hackers-29867903/",
+   "title": "TUI customers warned passport and banking details may have been accessed by hackers",
+   "published": "2026-12-31T10:39:55Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "UK",
+    "Cybercrime",
+    "TUI"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-31T11:08:35.314141Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/31/traitors-star-apologises-getting-kicked-pub-ridiculous-reason-29867778/",
+   "title": "The Traitors star apologises after getting kicked out of pub for ‘ridiculous reason’",
+   "published": "2026-12-31T10:18:04Z",
+   "author": "Tom Percival",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "BBC",
+    "The Traitors"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-31T11:08:35.314141Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/31/xabi-alonso-explains-shock-decision-leave-estevao-chelsea-squad-29867807/",
+   "title": "Xabi Alonso explains shock decision to leave Estevao out of Chelsea squad",
+   "published": "2026-12-31T10:10:40Z",
+   "author": "James Goldman",
+   "categories": [
+    "Football",
+    "Sport",
+    "Chelsea FC",
+    "Chelsea transfer news",
+    "Estêvão Willian",
+    "Premier League",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-31T11:08:35.314141Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/31/gregg-wallace-accidentally-shares-deletes-video-penis-29867813/",
+   "title": "Gregg Wallace accidentally shares then deletes ‘video of his penis’",
+   "published": "2026-12-31T10:02:01Z",
+   "author": "Rebecca Cook",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Gregg Wallace",
+    "Social Media",
+    "Youtube"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-31T11:08:35.314141Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/31/harry-potter-fans-spot-the-obvious-hagrid-blunder-29867806/",
+   "title": "Harry Potter fans spot ‘the most obvious’ Hagrid blunder – did you?",
+   "published": "2026-12-31T09:29:52Z",
+   "author": "Adam Miller",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "Harry Potter",
+    "Nick Frost"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-31T11:08:35.314141Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/31/kaleb-cooper-stern-words-new-neighbours-david-victoria-beckham-29867715/",
+   "title": "Kaleb Cooper has stern words for new neighbours David and Victoria Beckham",
+   "published": "2026-12-31T08:44:30Z",
+   "author": "Tom Percival",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Clarkson's Farm",
+    "David Beckham",
+    "Kaleb Cooper",
+    "Victoria Beckham"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-31T11:08:35.314141Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/31/woody-allen-91-hits-back-foolish-claims-married-daughter-56-29867745/",
+   "title": "Woody Allen, 91, hits back at ‘foolish’ claims he married his daughter, 56",
+   "published": "2026-12-31T08:42:15Z",
+   "author": "Adam Miller",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Mia Farrow",
+    "Woody Allen"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-31T11:08:35.314141Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/31/snow-forecast-overnight-london-will-actually-settle-29867742/",
+   "title": "Snow is forecast overnight in London – will it actually settle?",
+   "published": "2026-12-31T08:33:07Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "UK",
+    "London",
+    "Met Office",
+    "New Year's Day",
+    "Snow",
+    "UK weather",
+    "Weather"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-31T11:08:35.314141Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/31/vile-new-ross-fiz-twist-coronation-street-will-leave-disgusted-29866793/",
+   "title": "Vile new Ross and Fiz twist in Coronation Street that will leave you disgusted",
+   "published": "2026-12-31T08:00:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Fiz Dobbs",
+    "Ian Burfield",
+    "Jennie McAlpine",
+    "Ross Wilkes"
+   ],
+   "summary": "Truly twisted.",
+   "image": null,
+   "first_seen": "2026-12-31T11:08:35.314141Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/31/two-major-eastenders-returns-confirmed-pregnant-woman-mystery-solved-29867566/",
+   "title": "Two major EastEnders returns confirmed as pregnant woman mystery is solved",
+   "published": "2026-12-31T08:00:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Charlie Brooks",
+    "Jake Wood",
+    "Janine Butcher",
+    "Max Branning",
+    "Priya Nandra-Hart",
+    "Sophie Khan Levy"
+   ],
+   "summary": "Not one but two New Year's Eve comebacks!",
+   "image": null,
+   "first_seen": "2026-12-31T11:08:35.314141Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/31/remembering-women-killed-2026-29855258/",
+   "title": "Remembering the 107 women and girls killed in 2026",
+   "published": "2026-12-31T08:00:00Z",
+   "author": "Isabel Fraser",
+   "categories": [
+    "News",
+    "UK",
+    "Ann Widdecombe",
+    "Crime News",
+    "Knife crime",
+    "This is Not Right",
+    "Women"
+   ],
+   "summary": "At least 107 women and girls have allegedly been killed by men and boys in 2026.",
+   "image": null,
+   "first_seen": "2026-12-31T11:08:35.314141Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/31/m-s-abercrombie-puffer-coats-worth-money-29846186/",
+   "title": "British weather is back on its worst behaviour – these coats can handle it",
+   "published": "2026-12-31T07:00:00Z",
+   "author": "Scott Da Silva-Wells",
+   "categories": [
+    "Lifestyle",
+    "Shopping",
+    "Fashion",
+    "High Street",
+    "Metro newspaper",
+    "UK weather"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-31T11:08:35.314141Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/31/coronation-streets-daniel-a-mystery-girlfriend-someone-know-well-29851228/",
+   "title": "Coronation Street’s Daniel has a mystery girlfriend – and it’s someone we know well",
+   "published": "2026-12-31T07:00:00Z",
+   "author": "Joshua Halm",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Daniel Osbourne",
+    "Jodie Ramsey",
+    "Olivia Frances-Brown",
+    "Rob Mallard"
+   ],
+   "summary": "Out of the frying pan, into the fire?",
+   "image": null,
+   "first_seen": "2026-12-31T11:08:35.314141Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/31/belle-forced-marry-unhinged-tom-emmerdale-terrifying-consequences-29854807/",
+   "title": "Belle forced to marry unhinged Tom again in Emmerdale with terrifying consequences",
+   "published": "2026-12-31T07:00:00Z",
+   "author": "Joshua Halm",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Belle Dingle",
+    "Eden Taylor-Draper",
+    "James Chase",
+    "Tom King"
+   ],
+   "summary": "The groom from hell!",
+   "image": null,
+   "first_seen": "2026-12-31T11:08:35.314141Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/31/theres-a-sneaky-reason-uk-supermarkets-sell-easter-eggs-straight-after-christmas-29866904/",
+   "title": "There’s a sneaky reason UK supermarkets sell Easter eggs straight after Christmas",
+   "published": "2026-12-31T06:00:00Z",
+   "author": "Courtney Pochin",
+   "categories": [
+    "Food",
+    "Lifestyle",
+    "Asda",
+    "B&M",
+    "Chocolate",
+    "Christmas",
+    "Co-op",
+    "Easter",
+    "Foodie",
+    "Marks & Spencer",
+    "Supermarkets"
+   ],
+   "summary": "The shops are full of Creme Eggs, Mini Eggs, and more.",
+   "image": null,
+   "first_seen": "2026-12-31T11:08:35.314141Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/31/2027-horoscope-tarot-card-defines-star-signs-year-29845443/",
+   "title": "Your New Year tarot horoscope reveals each star sign’s defining moment of 2027",
+   "published": "2026-12-31T04:00:00Z",
+   "author": "Kerry King",
+   "categories": [
+    "Horoscopes",
+    "Lifestyle",
+    "Aquarius",
+    "Aries",
+    "Astrology",
+    "Cancer (star sign)",
+    "Capricorn",
+    "Gemini",
+    "Leo",
+    "Libra",
+    "New Year",
+    "Pisces",
+    "Sagittarius",
+    "Scorpio",
+    "Tarot",
+    "Taurus",
+    "Virgo"
+   ],
+   "summary": "Mark your calendars, folks.",
+   "image": null,
+   "first_seen": "2026-12-31T11:08:35.314141Z"
+  },
+  {
    "link": "https://metro.co.uk/2026/12/31/traitors-boss-reveals-one-thing-holding-back-all-stars-series-29866856/",
-   "title": "The Traitors boss reveals one thing holding back all-stars series",
+   "title": "The Traitors’ first all-star series with ‘iconic’ players gets promising update",
    "published": "2026-12-31T00:01:00Z",
    "author": "Adam Miller",
    "categories": [
@@ -24,7 +339,7 @@
   },
   {
    "link": "https://metro.co.uk/2026/12/31/psychic-who-predicted-covid-foresees-major-royal-bombshell-29867495/",
-   "title": "Psychic ‘who predicted Covid’ foresees major royal bombshell",
+   "title": "Psychic ‘who predicted Covid’ foresees royal bombshell and ‘civil unrest’ in 2027",
    "published": "2026-12-31T00:01:00Z",
    "author": "Sam Corbishley",
    "categories": [
