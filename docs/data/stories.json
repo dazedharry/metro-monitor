@@ -1,10 +1,284 @@
 {
- "generated_at": "2026-12-31T11:08:35.314141Z",
+ "generated_at": "2026-12-31T18:50:50.493536Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 2086,
+ "count": 2103,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/31/neighbours-describe-traumatising-scene-teenager-dies-crash-bus-29868492/",
+   "title": "Neighbours describe ‘traumatising’ scene after teenager dies in crash with bus",
+   "published": "2026-12-31T18:10:14Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "News",
+    "UK",
+    "Crime News",
+    "West Midlands Police"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-31T18:50:50.493536Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/31/maxs-new-year-end-sealed-gun-showdown-eastenders-spoilers-reveal-happens-next-29867609/",
+   "title": "Max’s New Year end sealed in gun showdown as EastEnders spoilers reveal what happens next",
+   "published": "2026-12-31T18:05:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Cindy Beale",
+    "Jake Wood",
+    "Kellie Bright",
+    "Linda Carter",
+    "Max Branning",
+    "Michelle Collins",
+    "Ravi Gulati"
+   ],
+   "summary": "The moment we've all waited for!",
+   "image": null,
+   "first_seen": "2026-12-31T18:50:50.493536Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/31/beautiful-mum-dies-suffering-head-injuries-man-47-charged-29868409/",
+   "title": "‘Beautiful’ mum dies after suffering head injuries with man, 47, charged",
+   "published": "2026-12-31T17:30:47Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "UK",
+    "Crime News",
+    "Death",
+    "Merseyside Police"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-31T18:50:50.493536Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/31/dark-tom-twist-belle-trapped-emmerdale-spoilers-reveal-happens-next-29867143/",
+   "title": "Dark Tom twist and Belle trapped as Emmerdale spoilers reveal what happens next",
+   "published": "2026-12-31T17:30:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Belle Dingle",
+    "Eden Taylor-Draper",
+    "James Chase",
+    "Tom King"
+   ],
+   "summary": "A grim start to the New Year in the village.",
+   "image": null,
+   "first_seen": "2026-12-31T18:50:50.493536Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/31/man-utd-stance-signing-danny-welbeck-chelsea-january-window-29868321/",
+   "title": "Manchester United stance on signing Danny Welbeck from Chelsea in January window",
+   "published": "2026-12-31T16:08:40Z",
+   "author": "Metro Transfer News Reporter",
+   "categories": [
+    "Football",
+    "Sport",
+    "Chelsea FC",
+    "Chelsea transfer news",
+    "Danny Welbeck",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-31T18:50:50.493536Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/31/comedian-claims-very-famous-producer-offered-1-000-000-sex-29867821/",
+   "title": "Comedian claims ‘very famous’ producer offered her $1,000,000 to have sex with him",
+   "published": "2026-12-31T16:00:00Z",
+   "author": "Tom Percival",
+   "categories": [
+    "Entertainment",
+    "Showbiz"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-31T18:50:50.493536Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/31/this-unassuming-mens-clothing-item-leaving-women-mesmerised-29866753/",
+   "title": "This unassuming men’s clothing item is leaving women ‘mesmerised’",
+   "published": "2026-12-31T16:00:00Z",
+   "author": "Charlie Sawyer",
+   "categories": [
+    "Lifestyle",
+    "Dating",
+    "Fashion",
+    "Metro trends",
+    "Relationships",
+    "Social Media",
+    "TikTok",
+    "Trends"
+   ],
+   "summary": "Some are calling it 'men’s “make up”' for its transformative attraction-boosting powers.",
+   "image": null,
+   "first_seen": "2026-12-31T18:50:50.493536Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/31/shark-prada-boots-sale-bargains-seriously-tempting-29866533/",
+   "title": "Christmas might be over but Boots is still delivering the goods with these beauty bargains",
+   "published": "2026-12-31T16:00:00Z",
+   "author": "Scott Da Silva-Wells",
+   "categories": [
+    "Lifestyle",
+    "Shopping",
+    "Beauty Products",
+    "Boots",
+    "Christmas",
+    "Deals",
+    "Hair and Beauty",
+    "Haircare",
+    "Metro newspaper",
+    "Skincare"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-31T18:50:50.493536Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/31/londoners-banned-watching-fireworks-29868066/",
+   "title": "Where are Londoners banned from watching the fireworks?",
+   "published": "2026-12-31T15:18:19Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "UK",
+    "London",
+    "New Year's Day",
+    "New Year's Eve",
+    "Tower Bridge",
+    "Westminster Bridge"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-31T18:50:50.493536Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/31/ricky-gervais-slates-new-year-honours-list-sarah-millican-receives-mbe-29868096/",
+   "title": "Ricky Gervais slates New Year Honours list after Sarah Millican receives MBE",
+   "published": "2026-12-31T15:07:40Z",
+   "author": "Tom Percival",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Ricky Gervais",
+    "Sarah Millican"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-31T18:50:50.493536Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/31/family-tennis-chairwoman-killed-wealthy-london-neighbourhood-pay-tribute-29868217/",
+   "title": "Family of tennis chairwoman killed in wealthy London neighbourhood pay tribute with son arrested",
+   "published": "2026-12-31T14:13:06Z",
+   "author": "Brooke Davies",
+   "categories": [
+    "News",
+    "UK",
+    "Crime News",
+    "Death",
+    "London"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-31T18:50:50.493536Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/31/joao-pedro-sends-warning-chelsea-star-xabi-alonso-snub-29868139/",
+   "title": "Joao Pedro sends warning to Chelsea star after Xabi Alonso snub",
+   "published": "2026-12-31T13:25:57Z",
+   "author": "James Goldman",
+   "categories": [
+    "Football",
+    "Sport",
+    "Chelsea FC",
+    "Estêvão Willian",
+    "Joao Pedro",
+    "Premier League"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-31T18:50:50.493536Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/31/uk-streets-plagued-great-british-neighbour-wait-29867771/",
+   "title": "UK streets are being plagued by The Great British Neighbour Wait",
+   "published": "2026-12-31T13:24:26Z",
+   "author": "Alice Giddings",
+   "categories": [
+    "Lifestyle",
+    "Mental health",
+    "Metro trends",
+    "TikTok"
+   ],
+   "summary": "'I just don't want them to look at me. Think of me. Know that I exist.'",
+   "image": null,
+   "first_seen": "2026-12-31T18:50:50.493536Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/31/iceland-worker-sacked-telling-boss-keep-d-pants-29868138/",
+   "title": "Iceland worker sacked for telling boss to ‘keep his d*** in his pants’",
+   "published": "2026-12-31T13:18:44Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "News",
+    "UK",
+    "Iceland (supermarket)"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-31T18:50:50.493536Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/31/uks-20p-recycling-refund-scheme-already-branded-a-complete-racket-29866679/",
+   "title": "The UK’s 20p recycling refund scheme has already been branded ‘a complete racket’",
+   "published": "2026-12-31T11:48:33Z",
+   "author": "Courtney Pochin",
+   "categories": [
+    "Lifestyle",
+    "Money",
+    "British Government",
+    "Drinks",
+    "Environment",
+    "Instagram",
+    "Money Tips",
+    "Recycling",
+    "Supermarkets",
+    "X (Twitter)"
+   ],
+   "summary": "The new rules will also apply to aluminium cans and steel single-use containers.",
+   "image": null,
+   "first_seen": "2026-12-31T18:50:50.493536Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/31/arsenal-set-hijack-chelsea-move-100million-transfer-target-29867964/",
+   "title": "Arsenal set to hijack Chelsea move for £100million transfer target",
+   "published": "2026-12-31T11:39:18Z",
+   "author": "James Goldman",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Arsenal transfer news",
+    "Chelsea FC",
+    "Chelsea transfer news",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-31T18:50:50.493536Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/31/comedian-claims-david-walliams-chatted-up-wife-right-beside-29867880/",
    "title": "Comedian claims David Walliams chatted his wife up right beside him",
@@ -49,6 +323,24 @@
    "summary": "",
    "image": null,
    "first_seen": "2026-12-31T11:08:35.314141Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/31/sinister-history-mogging-humorous-teen-craze-sweeps-britain-29867895/",
+   "title": "The sinister history of mogging, as ‘humorous’ teen craze sweeps Britain",
+   "published": "2026-12-31T10:18:29Z",
+   "author": "Charlie Sawyer",
+   "categories": [
+    "Lifestyle",
+    "Body Image",
+    "Gen Z",
+    "Parenting",
+    "Sexism",
+    "Teenager",
+    "Trends"
+   ],
+   "summary": "While some online have called it 'harmless', highlighting that participants are 'not causing nuisance or hurting anyone', the reality is far more complicated.",
+   "image": null,
+   "first_seen": "2026-12-31T18:50:50.493536Z"
   },
   {
    "link": "https://metro.co.uk/2026/12/31/traitors-star-apologises-getting-kicked-pub-ridiculous-reason-29867778/",
