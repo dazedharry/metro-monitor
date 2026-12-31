@@ -1,10 +1,167 @@
 {
- "generated_at": "2026-12-30T21:27:43.209599Z",
+ "generated_at": "2026-12-31T02:48:06.473917Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 2060,
+ "count": 2068,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2026/12/31/traitors-boss-reveals-one-thing-holding-back-all-stars-series-29866856/",
+   "title": "The Traitors boss reveals one thing holding back all-stars series",
+   "published": "2026-12-31T00:01:00Z",
+   "author": "Adam Miller",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "BBC",
+    "Claudia Winkleman",
+    "Richard E Grant",
+    "The Traitors"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-31T02:48:06.473917Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/31/psychic-who-predicted-covid-foresees-major-royal-bombshell-29867495/",
+   "title": "Psychic ‘who predicted Covid’ foresees major royal bombshell",
+   "published": "2026-12-31T00:01:00Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "News",
+    "UK",
+    "Adele",
+    "Brexit",
+    "Brooklyn Beckham",
+    "Donald Trump",
+    "Harry Styles",
+    "Katy Perry",
+    "Nigel Farage",
+    "Orlando Bloom",
+    "Weird news"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-31T02:48:06.473917Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/31/daily-horoscope-december-31-2026-predictions-star-sign-29842591/",
+   "title": "Daily horoscope December 31, 2026: Today’s predictions for your star sign",
+   "published": "2026-12-31T00:01:00Z",
+   "author": "Patrick Arundell",
+   "categories": [
+    "Horoscopes",
+    "Lifestyle",
+    "Aquarius",
+    "Aries",
+    "Astrology",
+    "Cancer (star sign)",
+    "Capricorn",
+    "Gemini",
+    "Leo",
+    "Libra",
+    "Pisces",
+    "Sagittarius",
+    "Scorpio",
+    "Taurus",
+    "Virgo"
+   ],
+   "summary": "Find your December 31, 2026 horoscope for every star sign, with guidance on healing, confidence, love and money—read your forecast now.",
+   "image": null,
+   "first_seen": "2026-12-31T02:48:06.473917Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/30/all-the-celebrities-who-refused-or-returned-honours-from-the-royal-family-29866600/",
+   "title": "All the celebrities who refused or returned honours from the Royal Family",
+   "published": "2026-12-30T23:00:00Z",
+   "author": "Robert Oliver",
+   "categories": [
+    "Entertainment",
+    "Showbiz",
+    "Alan Cumming",
+    "British musicians",
+    "David Bowie",
+    "George Harrison",
+    "Jennifer Saunders",
+    "King Charles III",
+    "New Year Honours list",
+    "Nigella Lawson",
+    "The Beatles"
+   ],
+   "summary": "They all had different reasons.",
+   "image": null,
+   "first_seen": "2026-12-31T02:48:06.473917Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/30/mauricio-pochettino-names-man-utd-star-one-best-world-29867649/",
+   "title": "Mauricio Pochettino names Man Utd star who is ‘one of the best in the world’",
+   "published": "2026-12-30T22:52:51Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Football",
+    "Sport",
+    "Kobbie Mainoo",
+    "Manchester United",
+    "Mauricio Pochettino",
+    "Premier League",
+    "Sunderland FC"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-31T02:48:06.473917Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/30/three-strictly-come-dancing-stars-thrilled-making-new-year-honours-list-29866855/",
+   "title": "Three Strictly Come Dancing stars ‘thrilled’ after making New Year Honours list",
+   "published": "2026-12-30T22:30:00Z",
+   "author": "Rebecca Cook",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "BBC",
+    "New Year Honours list",
+    "Sarah Storey",
+    "Shirley Ballas",
+    "Strictly Come Dancing",
+    "Tabby Stoecker"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-31T02:48:06.473917Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/30/mikel-arteta-sends-clear-message-myles-lewis-skelly-latest-arsenal-snub-29867638/",
+   "title": "Mikel Arteta sends clear message to Myles Lewis-Skelly after latest Arsenal snub",
+   "published": "2026-12-30T22:25:33Z",
+   "author": "James Goldman",
+   "categories": [
+    "Football",
+    "Sport",
+    "Arsenal",
+    "Arsenal transfer news",
+    "Myles Lewis-Skelly"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-31T02:48:06.473917Z"
+  },
+  {
+   "link": "https://metro.co.uk/2026/12/30/man-utd-target-watches-sunderland-match-directors-box-club-hopeful-deal-29867626/",
+   "title": "Man Utd target watches Sunderland match from director’s box with club hopeful of transfer",
+   "published": "2026-12-30T22:01:21Z",
+   "author": "Tony Mogan",
+   "categories": [
+    "Football",
+    "Sport",
+    "Manchester United",
+    "Manchester United Transfer News",
+    "Premier League",
+    "Transfer News and Rumours"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2026-12-31T02:48:06.473917Z"
+  },
   {
    "link": "https://metro.co.uk/2026/12/30/family-pays-tribute-devoted-mum-of-five-killed-christmas-day-crash-29867610/",
    "title": "Family pays tribute to ‘devoted’ mum-of-five killed in Christmas Day crash",
