@@ -1,10 +1,178 @@
 {
- "generated_at": "2027-01-01T17:30:52.939058Z",
+ "generated_at": "2027-01-01T23:46:42.724733Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 2144,
+ "count": 2154,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2027/01/01/doctor-foster-back-a-berserk-season-3-far-better-last-29868760/",
+   "title": "Doctor Foster is back for a berserk season 3 that’s far better than the last",
+   "published": "2027-01-01T22:30:00Z",
+   "author": "Rebecca Cook",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "BBC",
+    "Suranne Jones",
+    "TV reviews"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2027-01-01T23:46:42.724733Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/witches-battle-developers-want-turn-magic-hq-houses-29869176/",
+   "title": "‘Witches’ in battle with developers who want to turn their ‘magic’ HQ into houses",
+   "published": "2027-01-01T21:19:27Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "News",
+    "UK",
+    "Weird news"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2027-01-01T23:46:42.724733Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/traitors-danger-came-favourite-player-yet-29868208/",
+   "title": "The Traitors was in danger – and then came my favourite player yet",
+   "published": "2027-01-01T21:05:00Z",
+   "author": "Adam Miller",
+   "categories": [
+    "Entertainment",
+    "TV",
+    "BBC",
+    "Claudia Winkleman",
+    "The Traitors"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2027-01-01T23:46:42.724733Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/special-coronation-street-ronnie-episode-will-destroy-debbies-end-looms-29864690/",
+   "title": "Special Coronation Street Ronnie episode will destroy you as Debbie’s end looms",
+   "published": "2027-01-01T21:00:00Z",
+   "author": "Jon Boam",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Debbie Webster",
+    "Ronnie Bailey",
+    "Sue Devaney",
+    "Vinta Morgan"
+   ],
+   "summary": "Corrie's boss reveals all on a pivotal episode",
+   "image": null,
+   "first_seen": "2027-01-01T23:46:42.724733Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/shots-fired-amid-sean-gun-shocker-eastenders-spoilers-reveal-happens-next-29868348/",
+   "title": "‘Shots fired’ amid Sean gun shocker as EastEnders spoilers reveal what happens next",
+   "published": "2027-01-01T19:58:21Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Jacqueline Jossa",
+    "Jake Wood",
+    "Lauren Branning",
+    "Max Branning",
+    "Oscar Branning",
+    "Pierre Counihan-Moullier",
+    "Rob Kazinsky",
+    "Sean Slater"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2027-01-01T23:46:42.724733Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/lacey-turner-returns-stacey-slater-major-eastenders-new-years-day-twist-29868277/",
+   "title": "Lacey Turner returns as Stacey Slater for major EastEnders New Year’s Day twist",
+   "published": "2027-01-01T19:57:17Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "EastEnders",
+    "Soaps",
+    "Jake Wood",
+    "Lacey Turner",
+    "Max Branning",
+    "Sean Slater",
+    "Stacey Slater"
+   ],
+   "summary": "What a comeback!",
+   "image": null,
+   "first_seen": "2027-01-01T23:46:42.724733Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/dorin-unwell-gets-worse-due-ross-coronation-street-spoilers-reveal-next-29868105/",
+   "title": "Dorin very unwell and it gets worse due to Ross as Coronation Street spoilers reveal what’s next",
+   "published": "2027-01-01T19:00:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Alan Halsall",
+    "Fiz Dobbs",
+    "Ian Burfield",
+    "Ross Wilkes",
+    "Tyrone Dobbs"
+   ],
+   "summary": "Ross sinks to a grim new low.",
+   "image": null,
+   "first_seen": "2027-01-01T23:46:42.724733Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/tom-run-a-dark-twist-follows-emmerdale-spoilers-reveal-happens-next-29867962/",
+   "title": "Tom on the run and a very dark twist follows as Emmerdale spoilers reveal what happens next",
+   "published": "2027-01-01T18:30:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Belle Dingle",
+    "Eden Taylor-Draper",
+    "James Chase",
+    "Tom King"
+   ],
+   "summary": "A very dark twist confirmed.",
+   "image": null,
+   "first_seen": "2027-01-01T23:46:42.724733Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/eight-month-old-baby-among-five-seriously-hurt-new-years-day-crash-29869130/",
+   "title": "Eight-month-old baby among five seriously hurt in New Year’s Day crash",
+   "published": "2027-01-01T18:11:41Z",
+   "author": "Sam Corbishley",
+   "categories": [
+    "News",
+    "UK",
+    "Crime News"
+   ],
+   "summary": "",
+   "image": null,
+   "first_seen": "2027-01-01T23:46:42.724733Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/made-a-new-years-eve-sex-resolution-ended-relationship-29864956/",
+   "title": "We made a New Year’s Eve sex resolution — it ended our relationship",
+   "published": "2027-01-01T18:00:00Z",
+   "author": "Sydney Summers",
+   "categories": [
+    "Lifestyle",
+    "Sex",
+    "Dating",
+    "New Year's Day",
+    "New Year's Eve",
+    "Relationships"
+   ],
+   "summary": "It was the final straw.",
+   "image": null,
+   "first_seen": "2027-01-01T23:46:42.724733Z"
+  },
   {
    "link": "https://metro.co.uk/2027/01/01/tom-king-leaving-emmerdale-die-latest-explained-29868930/",
    "title": "Is Tom King leaving Emmerdale and does he die? Latest explained",
