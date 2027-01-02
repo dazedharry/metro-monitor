@@ -1,10 +1,129 @@
 {
- "generated_at": "2027-01-01T23:46:42.724733Z",
+ "generated_at": "2027-01-02T06:35:03.912443Z",
  "feeds": [
   "https://metro.co.uk/feed"
  ],
- "count": 2154,
+ "count": 2160,
  "stories": [
+  {
+   "link": "https://metro.co.uk/2027/01/02/busy-london-tube-station-failing-escalators-undergoes-major-change-today-29865646/",
+   "title": "Busy London Tube station with ‘failing escalators’ undergoes major change from today",
+   "published": "2027-01-02T06:00:00Z",
+   "author": "Lizzie McAllister",
+   "categories": [
+    "News",
+    "UK",
+    "London",
+    "London Underground",
+    "Transport for London"
+   ],
+   "summary": "The bustling transport hub in central London sees almost 12,000,000 visitors each year.",
+   "image": null,
+   "first_seen": "2027-01-02T06:35:03.912443Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/02/star-signs-2027-love-relationship-tarot-horoscope-forecast-29867181/",
+   "title": "Your star sign’s 2027 love and relationship tarot horoscope forecast",
+   "published": "2027-01-02T04:00:00Z",
+   "author": "Kerry King",
+   "categories": [
+    "Horoscopes",
+    "Lifestyle",
+    "Astrology",
+    "Dating",
+    "Love",
+    "Marriage",
+    "New Year",
+    "Relationships",
+    "Tarot"
+   ],
+   "summary": "What, or who, is on the card for you this year?",
+   "image": null,
+   "first_seen": "2027-01-02T06:35:03.912443Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/02/daily-horoscope-january-2-2027-predictions-star-sign-29842606/",
+   "title": "Daily horoscope January 2, 2027: Today’s predictions for your star sign",
+   "published": "2027-01-02T00:01:00Z",
+   "author": "Patrick Arundell",
+   "categories": [
+    "Horoscopes",
+    "Lifestyle",
+    "Aquarius",
+    "Aries",
+    "Astrology",
+    "Cancer (star sign)",
+    "Capricorn",
+    "Gemini",
+    "Leo",
+    "Libra",
+    "Pisces",
+    "Sagittarius",
+    "Scorpio",
+    "Taurus",
+    "Virgo"
+   ],
+   "summary": "Find your January 2, 2027 horoscope for every star sign, with guidance on healing, confidence, love and money—read your forecast now.",
+   "image": null,
+   "first_seen": "2027-01-02T06:35:03.912443Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/two-emmerdale-acts-murder-executed-five-new-spoiler-videos-29869129/",
+   "title": "Two Emmerdale acts of murder executed in five new spoiler videos",
+   "published": "2027-01-01T23:59:00Z",
+   "author": "Duncan Lindsay",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Andrew Scarborough",
+    "Belle Dingle",
+    "Graham Foster",
+    "James Chase",
+    "Kammy Hadiq",
+    "Kim Tate",
+    "Tom King"
+   ],
+   "summary": "Six clips, six spoilers, six clues as to what you can expect...",
+   "image": null,
+   "first_seen": "2027-01-02T06:35:03.912443Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/another-ambulance-summoned-ross-strikes-new-coronation-street-spoiler-videos-29868393/",
+   "title": "Another ambulance summoned as Ross strikes again in new Coronation Street spoiler videos",
+   "published": "2027-01-01T23:59:00Z",
+   "author": "Stephen Patterson",
+   "categories": [
+    "Coronation Street",
+    "Soaps",
+    "Fiz Dobbs",
+    "Ian Burfield",
+    "Jennie McAlpine",
+    "Maggie Driscoll",
+    "Megan Walsh",
+    "Ross Wilkes",
+    "Will Driscoll"
+   ],
+   "summary": "All new videos for next week!",
+   "image": null,
+   "first_seen": "2027-01-02T06:35:03.912443Z"
+  },
+  {
+   "link": "https://metro.co.uk/2027/01/01/emmerdale-star-confirms-toms-death-worst-fate-revealed-29868958/",
+   "title": "Emmerdale star ‘confirms’ Tom King’s death with ‘worst fate’ revealed",
+   "published": "2027-01-01T23:59:00Z",
+   "author": "Duncan Lindsay",
+   "categories": [
+    "Emmerdale",
+    "Soaps",
+    "Belle Dingle",
+    "Eden Taylor-Draper",
+    "James Chase",
+    "Tom King"
+   ],
+   "summary": "End of the line for Tom King",
+   "image": null,
+   "first_seen": "2027-01-02T06:35:03.912443Z"
+  },
   {
    "link": "https://metro.co.uk/2027/01/01/doctor-foster-back-a-berserk-season-3-far-better-last-29868760/",
    "title": "Doctor Foster is back for a berserk season 3 that’s far better than the last",
